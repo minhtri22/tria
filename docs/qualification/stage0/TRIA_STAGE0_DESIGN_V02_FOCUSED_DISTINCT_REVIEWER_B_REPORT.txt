@@ -1,0 +1,710 @@
+# **TRIA — Stage 0 Design V02 Focused Distinct Re-review**
+
+**Operation:** `TRIA_STAGE0_CPU_QUALIFICATION_DESIGN_V02_FOCUSED_DISTINCT_REREVIEW`
+
+**Vai trò:** Distinct Reviewer B — Independent Residual Computational Feasibility Design Adjudication.
+
+Phạm vi nghiệm thu giới hạn ở năm finding S0-R01–S0-R05, tính nhất quán giữa các hợp đồng qualification và việc bảo toàn các nghĩa vụ đã được nghiệm thu ở PRECODE v04.
+
+`EXECUTION_AUTHORIZED = FALSE`
+
+## **I. Independent Evidence Custody**
+
+Đã kiểm tra trực tiếp GitHub, không chỉ dựa trên báo cáo bàn giao của Author.
+
+**Exact successor V02**
+
+`ae6b7b53c2f73fc9682671974bb4eea5c128933e`
+
+**Exact V01 parent**
+
+`fc09f70bfa7ca197453ae74819712593dc0150c4`
+
+PASS — Git lineage
+
+Tệp bổ sung
+
+# **7/7**
+
+Tệp cũ bị sửa hoặc xóa
+
+# **0**
+
+Commits ahead
+
+# **7**
+
+Commits behind
+
+# **0**
+
+Exact merge base
+
+MATCH
+
+Additive-only publication
+
+PASS
+
+V01 artifact preservation
+
+PASS
+
+[Nguồn kiểm chứng trực tiếp: GitHub V01 → V02](https://github.com/minhtri22/tria/compare/fc09f70bfa7ca197453ae74819712593dc0150c4...ae6b7b53c2f73fc9682671974bb4eea5c128933e?utm_source=chatgpt.com)
+
+Kết quả này xác nhận tính toàn vẹn của lineage và publication theo hướng additive-only. **Chưa đồng nghĩa với nghiệm thu nội dung khoa học V02.**
+
+Đã hoàn tất đọc trực tiếp cả bảy tệp được công bố tại exact V02, bao gồm báo cáo Reviewer B gốc, đồng thời đối chiếu các điều khoản liên quan trong PRECODE v04.
+
+| Kiểm tra bổ sung             | Kết quả   |
+| ---------------------------- | --------- |
+| Exact V02 content readback   | 7/7 PASS  |
+| V01 parent Git blob          | 5/5 MATCH |
+| Canonical main               | MATCH     |
+| PRECODE v04 preservation     | PASS      |
+| Reviewer B original findings | 5/5 MATCH |
+| Thao tác thay đổi repository | 0         |
+| Thực nghiệm                  | 0         |
+
+Canonical `main` vẫn ở:
+
+`5d35d3fc76a1c9c16678ef94a51a6f60a4713b83`
+
+## **II. Independent Review Verdict**
+
+# **HOLD — ONE RESIDUAL DESIGN FINDING**
+
+Finding được nghiệm thu
+
+# **4/5**
+
+Finding HIGH còn tồn tại
+
+# **0**
+
+Finding MEDIUM còn tồn tại
+
+# **1**
+
+Execution authorized
+
+# **FALSE**
+
+Tiến độ xử lý finding thiết kế: 80%
+
+| Finding                      | Severity | Independent verdict |
+| ---------------------------- | -------- | ------------------- |
+| S0-R01 — Matched-compute     | HIGH     | PASS SCOPED         |
+| S0-R02 — Admission ordering  | HIGH     | PASS SCOPED         |
+| S0-R03 — Resource projection | HIGH     | PASS SCOPED         |
+| S0-R04 — Timing contract     | MEDIUM   | PARTIAL — HOLD      |
+| S0-R05 — SLA censoring       | MEDIUM   | PASS SCOPED         |
+
+**Kết luận:** V02 đã xử lý được toàn bộ ba finding HIGH. Không cần thay đổi kiến trúc, ngân sách, phương pháp nghiên cứu hoặc PRECODE v04. Chỉ còn một điểm không nhất quán trong hợp đồng số lượt đo overhead cố định.
+
+## **III. Phân xử chi tiết năm finding**
+
+### **1. S0-R01 — Matched-compute error envelope**
+
+PASS SCOPED
+
+Chấp thuận việc phân tách ba hợp đồng:
+
+**BUDGET_COST_ENVELOPE**
+
+\\[ B_j=1.25\max_b c\_{j,b} \\]
+
+Dự toán chi phí tuyệt đối và biên dự phòng ngân sách.
+
+**MATCHED_COMPUTE_ERROR_ENVELOPE**
+
+\\[ a_j=\max(0,\min_b c\_{j,b}-e_j) \\]
+
+\\[ z_j=\max_b c\_{j,b}+e_j \\]
+
+Xác định lịch update nguyên có khả năng đáp ứng đối sánh compute.
+
+**ACTUAL_MATCHED_COMPUTE_VERIFICATION**
+
+\\[ \frac{\max_i C_i}{\min_i C_i}\leq1.05 \\]
+
+Kiểm chứng bằng chi phí CPU thực tế trong operation được cấp quyền sau này.
+
+#### **Kiểm toán số học độc lập**
+
+### **Kiểm tra độ nhạy của matched-compute envelope**
+
+Giả định các stream có cùng chi phí trung tâm 100 CPU-s. Đây là phản ví dụ số học, không phải benchmark.
+
+Sai số mỗi stream
+
+## **±0.5 CPU-s**
+
+0
+
+2.4
+
+5
+
+Max U / Min L
+
+# **1.01005**
+
+Chênh lệch bảo thủ
+
+# **1.01%**
+
+**Điều kiện interval ratio**
+
+PASS
+
+Chưa kiểm tra tính hợp lệ của lịch update, target ceiling hoặc ngân sách toàn chương trình.
+
+Với trường hợp đối xứng trên, sai số tối đa để interval ratio vẫn đạt 1,05 là khoảng ±2,439 CPU-seconds.
+
+Các kiểm tra khác:
+
+| Kiểm tra                                  | Verdict           |
+| ----------------------------------------- | ----------------- |
+| Loại hệ số 1,25 khỏi matched-compute      | PASS              |
+| Khoảng sai số có cận dưới và trên         | PASS              |
+| Chi phí overhead cố định                  | PASS về công thức |
+| Sáu stream A/B/C × real/sham              | PASS              |
+| Tách source và H                          | PASS              |
+| Lịch update nguyên                        | PASS              |
+| Quy tắc lựa chọn lịch xác định            | PASS              |
+| Giữ nguyên ngưỡng 5%                      | PASS              |
+| Tách noninferiority khỏi compute matching | PASS              |
+
+Chấp thuận cách lựa chọn target ceiling và interval ratio bảo thủ của Author. Phương pháp này có thể tạo HOLD do độ bất định, nhưng không được diễn giải HOLD đó thành bằng chứng kiến trúc không khả thi.
+
+Khi lập measurement manifest, vẫn phải khóa phạm vi seed, lịch exposure, checkpoint và cách lan truyền sai số bộ đo.
+
+**Nguồn:** [Workload & Cost Ledger V02, §5](https://github.com/minhtri22/tria/blob/ae6b7b53c2f73fc9682671974bb4eea5c128933e/docs/qualification/stage0/TRIA_STAGE0_WORKLOAD_AND_COST_LEDGER_V02.md?utm_source=chatgpt.com) và [PRECODE v04](https://github.com/minhtri22/tria/blob/5d35d3fc76a1c9c16678ef94a51a6f60a4713b83/docs/precode/PRECODE_v04_VI.md?utm_source=chatgpt.com).
+
+### **2. S0-R02 — Qualification admission ordering**
+
+PASS SCOPED
+
+Phụ thuộc vòng trong V01 đã được loại bỏ.
+
+**A0**
+
+**Focused Distinct Design Review**
+
+Còn residual S0-R04.a
+
+HOLD
+
+**A1**
+
+**Static Implementation Admission**
+
+Owner cấp quyền riêng; kiểm định tĩnh
+
+LOCKED
+
+**A2**
+
+**Non-model Fixture Admission**
+
+Qualification bộ đo bằng cơ chế giới hạn độc lập
+
+LOCKED
+
+**A3**
+
+**Model-path Measurement Admission**
+
+Chỉ sau khi A2 được nghiệm thu
+
+LOCKED
+
+**A4**
+
+**Qualification Settlement**
+
+Independent review và Owner settlement
+
+LOCKED
+
+#### **Kiểm toán ngân sách A2**
+
+Trần qualification fixture phi model
+
+# **900 CPU-seconds**
+
+Fixture: 720 s
+
+Phụ trợ: 180 s
+
+Tối đa fixture
+
+6
+
+Trần mỗi fixture, gồm cleanup
+
+120 CPU-s
+
+Tăng ngân sách Stage 0
+
+0
+
+Chấp thuận các quyết định thiết kế sau: sử dụng cơ chế containment độc lập trước khi kiểm chứng bộ đo, không để supervisor tự chứng nhận chính nó, không tự động retry và cấp trước quyền cleanup bắt buộc.
+
+Ngưỡng đối chiếu bộ đếm được đề xuất:
+
+\\[ \epsilon=\max(0.01,\ 0.01C\_{\mathrm{ref}}) \\]
+
+được chấp thuận như **tiêu chí qualification fixture**, không phải bằng chứng rằng sai số đo thực tế đã được giới hạn ở 1%.
+
+Một lưu ý bắt buộc khi lập admission: 900 CPU-s là trần lấy từ subcap startup/counter hiện hữu. Phải tính phần chi phí startup/counter còn cần cho A3, không được phân bổ cùng 900 CPU-s hai lần.
+
+**Nguồn:** [Hardware & Runtime Contract V02, §3](https://github.com/minhtri22/tria/blob/ae6b7b53c2f73fc9682671974bb4eea5c128933e/docs/qualification/stage0/TRIA_STAGE0_HARDWARE_RUNTIME_CONTRACT_V02.md?utm_source=chatgpt.com) và [Execution Admission Proposal V02, §2](https://github.com/minhtri22/tria/blob/ae6b7b53c2f73fc9682671974bb4eea5c128933e/docs/qualification/stage0/TRIA_STAGE0_EXECUTION_ADMISSION_PROPOSAL_V02.md?utm_source=chatgpt.com).
+
+### **3. S0-R03 — Program-wide resource projection**
+
+PASS SCOPED
+
+RESOURCE_PROJECTION_LEDGER đã đáp ứng yêu cầu đặc tả ở tầng thiết kế.
+
+| Nghĩa vụ                         | Design verdict |
+| -------------------------------- | -------------- |
+| CPU toàn chương trình            | PASS           |
+| Checkpoint source/H              | PASS           |
+| Adaptation checkpoint lifetime   | PASS           |
+| Prediction records               | PASS           |
+| Native/system traces             | PASS           |
+| Statistical ledger               | PASS           |
+| Temporary artifacts              | PASS           |
+| Failed runs                      | PASS           |
+| Cumulative storage               | PASS           |
+| Peak simultaneous storage        | PASS           |
+| RAM theo workload và concurrency | PASS           |
+| Host headroom                    | PASS           |
+| Unknown resource → HOLD          | PASS           |
+
+Chấp thuận cách diễn giải bảo thủ về cumulative output:
+
+\\[ \sum_s O_s\leq20\times2^{30} \\]
+
+đồng thời phải kiểm tra peak live storage riêng. Không dùng việc xóa tệp để làm giảm chi phí output đã phát sinh.
+
+#### **Independent storage sensitivity audit**
+
+Một triệu tham số không có nghĩa chương trình nghiên cứu sẽ có footprint nhỏ. Số lượng checkpoint, prediction và trace mới là các yếu tố có thể chi phối storage.
+
+### **Storage stress analysis — toàn chương trình**
+
+Reviewer B mở rộng ví dụ Author bằng cách tính thêm 360 adaptation weight files của Stage 3, giả định mỗi lượt materialize một file FP32 đầy đủ.
+
+Bytes mỗi T06 prediction record
+
+**512 B**
+
+128
+
+512
+
+1024
+
+Artifact phụ giả định
+
+**3.0 GiB**
+
+210 source/H weights
+
+0.847 GiB
+
+1.800 DEV adaptation weights
+
+7.261 GiB
+
+360 TEST adaptation weights
+
+1.452 GiB
+
+T06 predictions
+
+8.789 GiB
+
+Artifact phụ
+
+3.000 GiB
+
+Tổng minh họa
+
+# **21.35 GiB**
+
+Vượt trần
+
+# **1.35 GiB**
+
+Giới hạn: 20 GiB
+
+PROJECTED OVER CAP — HOLD
+
+**Phát hiện bổ sung về độ nhạy:** với giả định mặc định của Author và bổ sung Stage 3, tổng dung lượng minh họa tăng từ khoảng 19,90 GiB lên 21,35 GiB.
+
+Đây không phải finding thiết kế mới vì V02 đã yêu cầu hạch toán Stage 3 đầy đủ. Tuy nhiên, kết quả cho thấy storage có khả năng trở thành blocker thực sự.
+
+Cần ưu tiên định lượng bytes/record, checkpoint retention và streaming evidence trước khi thực hiện các phép đo model-path tốn nhiều CPU.
+
+**Nguồn:** [Workload & Cost Ledger V02, §6](https://github.com/minhtri22/tria/blob/ae6b7b53c2f73fc9682671974bb4eea5c128933e/docs/qualification/stage0/TRIA_STAGE0_WORKLOAD_AND_COST_LEDGER_V02.md?utm_source=chatgpt.com).
+
+### **4. S0-R04 — Timing stratum measurement contract**
+
+PARTIAL — HOLD
+
+V02 đã giải quyết đúng hầu hết nghĩa vụ của finding này.
+
+| Nghĩa vụ                    | Verdict  |
+| --------------------------- | -------- |
+| Weighted CPU/unit           | PASS     |
+| Homogeneous unit semantics  | PASS     |
+| Exclusive cost accounting   | PASS     |
+| Calibration-only overhead   | PASS     |
+| Production overhead         | PASS     |
+| Failed/incomplete block     | PASS     |
+| Critical W01–W10 coverage   | PASS     |
+| Không selective replacement | PASS     |
+| Fixed-overhead repeat count | **HOLD** |
+
+Công thức tính block cost được nghiệm thu:
+
+\\[ c_b=\frac{\sum\_{r=1}^{5}C\_{b,r}} {\sum\_{r=1}^{5}N\_{b,r}} \\]
+
+#### **S0-R04.a — Residual fixed-overhead measurement ambiguity**
+
+**Severity: MEDIUM**
+
+Phát hiện sự không nhất quán giữa hai tài liệu V02.
+
+**Nguồn A — CPU Qualification Protocol V02, §4:**
+
+> record all 3 independently measured events.
+
+Trong khi đó, **nguồn B — Workload & Cost Ledger V02, §4** quy định:
+
+> 3 blocks ×5 valid measured invocations
+
+Hai điều khoản này tạo ra hai cách hiểu đối với một fixed-overhead stratum.
+
+**Cách hiểu A**
+
+Một event đo mỗi block
+
+Block 1
+
+Block 2
+
+Block 3
+
+# **3**
+
+Measured events/stratum
+
+**Cách hiểu B**
+
+Năm event đo mỗi block
+
+Block 1
+
+Block 2
+
+Block 3
+
+# **15**
+
+Measured events/stratum
+
+Chênh lệch số lượt đo là **5 lần**, chưa tính warm-up.
+
+Điểm này ảnh hưởng trực tiếp tới startup, checkpoint save/load, process initialization và các fixed-cost coefficient đưa vào MCEE cũng như ngân sách Stage 0.
+
+Reviewer không thể tự chọn một trong hai cách hiểu rồi cấp PASS vì việc đó sẽ thay đổi measurement contract do Author đề xuất.
+
+#### **Yêu cầu hiệu chỉnh duy nhất**
+
+Author cần khóa rõ:
+
+- Fixed-overhead stratum sử dụng một hay năm measured events mỗi block.
+- Số warm-up và cách tính \\(c_b\\) tương ứng.
+- Điều kiện invalid block, variability threshold và tổng chi phí đo.
+- Tính nhất quán giữa Protocol, Cost Ledger và Admission Proposal.
+
+**Khuyến nghị:** áp dụng cùng quy tắc 3 block × 5 lượt đo cho mọi critical timing stratum, kể cả fixed overhead, trừ khi một ngoại lệ có căn cứ được đặc tả và nghiệm thu riêng.
+
+Không yêu cầu tăng số block, không yêu cầu thực nghiệm và không mở rộng phạm vi nghiên cứu.
+
+Nguồn: [CPU Qualification Protocol V02, §4](https://github.com/minhtri22/tria/blob/ae6b7b53c2f73fc9682671974bb4eea5c128933e/docs/qualification/stage0/TRIA_STAGE0_CPU_QUALIFICATION_PROTOCOL_V02.md?utm_source=chatgpt.com) và [Workload & Cost Ledger V02, §4](https://github.com/minhtri22/tria/blob/ae6b7b53c2f73fc9682671974bb4eea5c128933e/docs/qualification/stage0/TRIA_STAGE0_WORKLOAD_AND_COST_LEDGER_V02.md?utm_source=chatgpt.com).
+
+### **5. S0-R05 — SLA censored observation**
+
+PASS SCOPED
+
+Đã kiểm định độc lập quy tắc nearest-rank:
+
+\\[ r\_{95}=\lceil0.95\times512\rceil=487 \\]
+
+Phân xử đúng khi sử dụng đủ 512 observation đã khóa.
+
+### **Independent SLA boundary test**
+
+Kiểm tra logic phân xử, không phải kết quả thực nghiệm.
+
+Valid late
+
+**25**
+
+0
+
+25
+
+40
+
+Unknown / censored
+
+**0**
+
+Invalid observations
+
+**0**
+
+Có lỗi đo mang tính hệ thống
+
+Timely
+
+# **487**
+
+Late
+
+# **25**
+
+Unknown
+
+# **0**
+
+Invalid
+
+# **0**
+
+# **PASS SLA**
+
+Đủ 487 observation timely và không có invalid slot.
+
+| Timely | Late | Unknown | Invalid | Verdict                               |
+| ------ | ---- | ------- | ------- | ------------------------------------- |
+| 487    | 25   | 0       | 0       | PASS                                  |
+| 486    | 26   | 0       | 0       | FAIL                                  |
+| 486    | 25   | 1       | 0       | HOLD                                  |
+| 487    | 24   | 0       | 1       | HOLD                                  |
+| 487    | 0    | 25      | 0       | PASS                                  |
+| 485    | 26   | 0       | 1       | FAIL nếu không có systemic invalidity |
+
+Tất cả các trường hợp biên trên đều phù hợp với logic V02.
+
+Chấp thuận giữ invalid observation trong mẫu số, không thay episode bị lỗi, không gán latency giả cho censored observation và không đánh đồng timeout trước SLA với vi phạm SLA.
+
+Ngưỡng 250 ms, 2 giây, 32 warm-up và 512 episode được bảo toàn.
+
+**Nguồn:** [Hardware & Runtime Contract V02, §4](https://github.com/minhtri22/tria/blob/ae6b7b53c2f73fc9682671974bb4eea5c128933e/docs/qualification/stage0/TRIA_STAGE0_HARDWARE_RUNTIME_CONTRACT_V02.md?utm_source=chatgpt.com).
+
+## **IV. Independent Budget Audit**
+
+Trần CPU toàn chương trình
+
+# **224 core-hour**
+
+806.400 CPU-seconds
+
+Stage 0 — Qualification
+
+**8 h**
+
+3.6%
+
+Stage 1 — Screening
+
+**24 h**
+
+10.7%
+
+Stage 2 — Scientific evaluation
+
+**144 h**
+
+64.3%
+
+Stage 3 — Confirmation
+
+**48 h**
+
+21.4%
+
+### **Nút thắt cần ưu tiên khi qualification**
+
+Reviewer B tiếp tục nhận định chi phí đánh giá khoa học là một trong những rủi ro lớn nhất của TRIA, bên cạnh storage.
+
+| Workload                | Số lượng tối đa |
+| ----------------------- | --------------- |
+| Source updates          | 107.520         |
+| H updates               | 6.720           |
+| DEV adaptation updates  | 72.000          |
+| TEST adaptation updates | 14.400          |
+| DEV T06 query-branch    | 15.482.880      |
+| TEST T06 query-branch   | 2.949.120       |
+| DEV P06 branch-packet   | 921.600         |
+| TEST P06 branch-packet  | 307.200         |
+| Standardized serving    | 300.000         |
+
+### **Kiểm tra độ nhạy CPU của DEV evaluation**
+
+Giả định số query bảo thủ, chưa có exact reuse, biên dự phòng 25%.
+
+CPU-ms mỗi query-branch
+
+## **3.00 ms**
+
+Chi phí evaluation phụ đã dự toán
+
+**5.0 h**
+
+T06 dự toán
+
+# **16.13 h**
+
+Tổng evaluation
+
+# **21.13 h**
+
+Chi phí query tối đa trước hệ số 1,25 để vừa ngân sách
+
+# **4.092 CPU-ms/query**
+
+WITHIN ILLUSTRATIVE CAP
+
+Cả phân tích CPU và storage đều chỉ là kiểm toán số học trên workload đã đăng ký. Chưa đủ căn cứ kết luận ba kiến trúc khả thi hoặc không khả thi.
+
+## **V. Phân xử Q00–Q08**
+
+| ID  | Nghĩa vụ                                | V01  | V02         |
+| --- | --------------------------------------- | ---- | ----------- |
+| Q00 | Hardware/runtime custody design         | HOLD | PASS SCOPED |
+| Q01 | Data, oracle, scorer                    | PASS | PRESERVED   |
+| Q02 | Graph/resource inventory                | PASS | PRESERVED   |
+| Q03 | Training-path timing                    | HOLD | HOLD        |
+| Q04 | Inference/evaluation timing             | HOLD | HOLD        |
+| Q05 | Dataflow/overhead accounting            | HOLD | HOLD        |
+| Q06 | Matched-compute design                  | HOLD | PASS SCOPED |
+| Q07 | Full-program resource projection design | HOLD | PASS SCOPED |
+| Q08 | Independent acceptance contract         | PASS | PRESERVED   |
+
+### **Design obligation coverage**
+
+PASS SCOPED
+
+**6**
+
+HOLD
+
+**3**
+
+Ba Q còn HOLD cùng phụ thuộc vào một residual S0-R04.a.
+
+V01
+
+3/9
+
+V02
+
+6/9
+
+Q06 và Q07 được nghiệm thu **phương pháp thiết kế**, không phải kết quả matched-compute hoặc resource feasibility thực tế.
+
+Không được nâng PC-R07 thành PASS dựa trên các phán quyết này.
+
+## **VI. Preservation Audit**
+
+| Nghĩa vụ                         | Independent verdict    |
+| -------------------------------- | ---------------------- |
+| Ba kiến trúc A/B/C               | PRESERVED              |
+| 11 trụ cột                       | PRESERVED              |
+| Scientific thresholds            | PRESERVED              |
+| Statistical Criterion Ledger     | PRESERVED tại baseline |
+| Native/system separation         | PRESERVED              |
+| Learned transfer obligations     | PRESERVED              |
+| Matched-compute noninferiority   | PRESERVED              |
+| Workload và sample counts        | PRESERVED              |
+| Stage 0 — 8 core-hour            | PRESERVED              |
+| Program — 224 core-hour          | PRESERVED              |
+| Không tự động lựa chọn kiến trúc | PASS                   |
+| Không tự cấp quyền execution     | PASS                   |
+
+**Không phát hiện lý do phải mở lại PRECODE v04.**
+
+## **VII. Final Independent Verdict**
+
+REVIEWER B DECISION
+
+## **STAGE0_DESIGN_V02_HOLD_SINGLE_RESIDUAL**
+
+Toàn bộ finding HIGH được nghiệm thu
+
+Bốn finding đã PASS SCOPED
+
+PRECODE v04 được bảo toàn
+
+Canonical main không thay đổi
+
+S0-R04.a cần hiệu chỉnh duy nhất
+
+EXECUTION_AUTHORIZED = FALSE
+
+Giới hạn của lần review: đã kiểm tra trực tiếp nội dung GitHub, Git lineage, Git blob của năm V01 parent và các điều khoản PRECODE liên quan. Chưa tự tính lại SHA-256 toàn bộ bảy tệp, chưa xác minh checkout Machine-1, chưa có bằng chứng đo tài nguyên thực tế và chưa công bố Reviewer B receipt lên repository.
+
+### **Trạng thái quản trị**
+
+| Phase / Gate                      | Trạng thái           |
+| --------------------------------- | -------------------- |
+| PRECODE v04                       | ACCEPTED — PRESERVED |
+| Stage 0 V02 publication           | PASS SCOPED          |
+| Stage 0 independent design review | OPEN — HOLD          |
+| Residual S0-R04.a                 | OPEN                 |
+| Static Implementation Admission   | LOCKED               |
+| Non-model Fixture Admission       | LOCKED               |
+| Model-path Measurement            | LOCKED               |
+| PC-R07 CPU Feasibility            | HOLD                 |
+| PRECODE formal closeout           | LOCKED               |
+| Stage 1                           | UNOPENED             |
+| Training / TEST                   | LOCKED               |
+
+## **Bước thực hiện tiếp theo — duy nhất**
+
+`TRIA_STAGE0_CPU_QUALIFICATION_DESIGN_V02_SINGLE_RESIDUAL_SETTLEMENT`
+
+**Vai trò: Author — Targeted Residual Measurement Contract Settlement.**
+
+Kế thừa exact successor V02:
+
+`ae6b7b53c2f73fc9682671974bb4eea5c128933e`
+
+Hiệu chỉnh duy nhất **S0-R04.a — Fixed-overhead Measurement Ambiguity**.
+
+Khóa số measured events mỗi block, số warm-up, công thức block cost, điều kiện invalid block và tổng chi phí đối với fixed-overhead strata.
+
+Bảo đảm tính nhất quán giữa CPU Qualification Protocol, Workload & Cost Ledger và Execution Admission Proposal.
+
+Ưu tiên một bản residual settlement addendum có thẩm quyền rõ ràng, không cần viết lại toàn bộ năm tài liệu V02.
+
+Bảo toàn S0-R01, S0-R02, S0-R03, S0-R05 đã PASS SCOPED và những phần đã được nghiệm thu của S0-R04.
+
+Công bố exact settlement, readback và trình Focused Distinct Residual Acceptance.
+
+**Không tạo PRECODE v05. Không mở lại các finding đã PASS. Không viết runner. Không benchmark. Không training. Không mở TEST. Không fast-forward main.**
+
+`EXECUTION_AUTHORIZED = FALSE`
+
+**Reuse first — Adapt second — Build only what is missing.**
+
+Remember — Route — Compose — **Learn — Transfer** — Think.
