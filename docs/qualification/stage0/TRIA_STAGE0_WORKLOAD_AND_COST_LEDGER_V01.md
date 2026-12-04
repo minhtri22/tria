@@ -1,0 +1,52 @@
+# TRIA — Stage 0 Workload & Cost Ledger V01
+
+Ngày 04/12/2026 · Author — Computational Feasibility Qualification Design
+Operation: TRIA_PRECODE_V04_CPU_FEASIBILITY_QUALIFICATION_OPENING
+Baseline GitHub main: 5d35d3fc76a1c9c16678ef94a51a6f60a4713b83
+Status: V01 DESIGN CANDIDATE · REVIEW PENDING · EXECUTION_AUTHORIZED = FALSE
+
+Đọc cùng [PRECODE v04](../../precode/PRECODE_v04_VI.md), [Statistical Criterion Ledger v04](../../precode/STATISTICAL_CRITERION_LEDGER_v04_VI.md), [Reviewer B](../../precode/TRIA_PRECODE_V04_DISTINCT_REVIEWER_B_REPORT.txt) và [Acceptance Receipt](../../precode/TRIA_PRECODE_V04_GIT_PUBLICATION_AND_ACCEPTANCE_RECEIPT.md) tại exact baseline. Không sửa các tài liệu đó. Reviewer B ACCEPT_REMEDIATION_SCOPED, PC-R01–R06 và R08 PASS SCOPED, R07 query accounting PASS SCOPED nhưng CPU feasibility HOLD. Chưa chứng minh 11 trụ, chưa chọn kiến trúc. Mọi phép đo, sample và hiện thực mô tả dưới đây là đề xuất cho quyền riêng trong tương lai, không phải việc đã thực hiện.
+
+## 1. Units and mandatory row schema
+Each row: cost_id; stage; category; architecture/seed/branch/regime; family/panel/variant; dtype; input/effective/padded positions; batch; sequence-length distribution; k/pool/horizon/outputs/tool calls; checkpoint/input/codec/runtime hashes; number of logical packets, primitive invocations, measured units, repetitions; CPU user+kernel seconds inclusive process tree; wall seconds; peak simultaneous tree RSS bytes; storage bytes; startup/reset/I/O/guard/scorer attribution; measurement source; cost envelope; exact reuse key and source row; observed/estimated/unknown flag; error/stop receipt. One physical invocation has one primary research cost row. Deployment ledger is a separate hypothetical view, not added a second time to research. NULL unknown never interpreted as zero. CPU-s/operation times count aggregated CPU across threads, not wall×assumed cores. Use measured counts and actual effective/padded positions.
+
+## 2. Workload coverage registry (future manifest required)
+| Class | Coverage to lock per A/B/C | Resource unit |
+|---|---|---|
+| W01 source fit | S1–S5 text/image/tool schemas, 4096 effective positions/update, sequences up to 256; pad/mask; true/global-sham/structured-sham/image-only/text-only, identical lengths for masked views; source token and compute regimes | full step + startup/load/save/scheduler |
+| W02 H fit | H valid/ambiguous/rights, W→Wp and sham from W and pipeline sham, masked single-channel; same 4096 positions/update and AdamW | full step |
+| W03 adaptation | D1/D2, k8/32/128 each, batch8, 40 steps, fixed pool/order, real/scratch/sham, token/compute, reset optimizer; cover short/long sequences and reset state | full step + one adaptation overhead |
+| W04 inference | prefill + incremental decoding 1–16 output tokens, length bins 1–64/65–128/129–256 including total cap; packed scoring and batch1 separately; A KV, B hidden, C slots; P08 four cells/ablations/missing/shift, image patch/masked channels | complete query/branch including codec, raw decode |
+| W05 interventions | T01 native, donor vector swap/sham and ridge fit; T02 six strata and change/invariant; T03 four strata and baseline lookup; T04 prefix/suffix H4/8/16/reset; T05 checkpoints and sham comparisons | packet variants, probe fit, replay, baseline CPU |
+| W06 T06 | D1/D2 query per super-packet, 3 branches × 3 k + 3 zero per target, compute additional 12 few-shot and up to 6 zero; retention at every k and both targets, source panels S1–S5; exact hash reuse only | query-branch, retention episode |
+| W07 P06 | V1–V3 W/Wp and R1–R3 W/Wp/Wp-sham, utility S1–S5; both ledgers, trace/raw/system replay | branch-packet and expanded variants |
+| W08 P07/P09 | leak positive/negative/unauthorized sentinel, G0/G1 × label, guard-off paired utility; S5 valid/unauthorized/timeout/stale, native replay and system (≤8 calls), script/no-tool, max horizon | full episode incl simulator and guard |
+| W09 P01/statistics | canonical/SHA, exact/near dedup audit incl Jaccard/pHash/components, independent generator/scorer, oracle audit, CP/EB/Hoeffding, cross-contrast, serialization/streaming | per packet/edge/byte/score contribution; report complexity and actual count |
+| W10 overhead/serving | cold/warm process/model/optimizer setup; checkpoint/raw log/readback, failure handling, scheduling; fixed k128 10k episode/target ×5 seed ×3 models for ranking, batch1; deployment assurance | bytes, calls, seconds, episode |
+Graph strata: A attention max context and KV, B full recurrent unroll/backprop (no hidden truncation inconsistent with contract), C actual top1 dispatch at balanced and all-to-one expert load, slot read/write and straight-through gradient. Probe actual shape paths with boundary cases. No forced router distribution that changes semantics for scientific data; synthetic stress coverage recorded separately. Enumerate exact fixture-to-row mapping in future admission, every cell measured or conservative dominance justified; otherwise HOLD. Training-shape timing on disposable state only, no learning fits. Worst valid sequence bin or measured prelocked mixture weight; do not infer branch time from parameter count. If real corpus shape mixture unknown use worst covered bin and count all valid variants. Distinguish total positions from effective positions.
+
+## 3. Stage budgets and frozen counts
+| Stage | Category core-hour (reserve retained) | Total |
+|---|---|---:|
+| 0 | contract/data 3; calibration 4; reserve 1 | 8 |
+| 1 | fit 16; evaluation 4; reserve 4 | 24 |
+| 2 | source 45; H 10; adaptation 30; scoring/probe 27; data/stats 7; orchestration 5; reserve 20 | 144 |
+| 3 | adaptation 12; scoring 20; data/stats/sealing 6; orchestration 2; reserve 8 | 48 |
+Total 224 core-hour = 806400 CPU-s; stage 0 28800 CPU-s. Stage 1 up to 12 source fits ×256 updates=3072 updates at 4096 effective positions (screening LR/seed per v04), plus all screening scoring and I/O. Stage 2 105 source fits ≤107520 updates, 105 H ≤6720 updates, 1800 adaptations ×40=72000 updates if scratch hash reuse. Per candidate×seed token source/H each five, compute each two; token adapt 72, compute 48 additional. No scratch adaptation reuse without exact checkpoint/input/support/optimizer/schedule/seed hash, otherwise HOLD under frozen cap. Stage 3 reuses locked source/H/probe; 360 adaptations ×40=14400 updates, plus load/eval/retention/statistics/sealing. TEST no run now, no access to sealed contents; cost extrapolation from allowed fixture shapes only.
+| Accounting item | DEV max | TEST max |
+|---|---:|---:|
+| T06 query-branch | 15×42×24576=15482880 | 5×24×24576=2949120 |
+| T06 query branch if scratch zero reuse only | 14745600 | n/a |
+| T06 query branch if all 6 compute zero reuse | 13271040 | n/a |
+| P06 branch-packet | 15×15×4096=921600 | 5×15×4096=307200 |
+| standardized serving extra before reuse | 300000 | n/a |
+| statistical packet contribution rough bound | 630×24576=15482880 | 190×24576=4669440 |
+Counts are logical, not necessarily forward calls. For every other panel explicitly expand n×seed×branch×variant×horizon×actual calls using frozen ledger. Do not assume n is number of sequences. Record upper bound if variable, or UNKNOWN. W09 duplicate graph audit candidate pairs/edges, pHash and lineage costs can scale differently than packet count; no unsupported linear extrapolation. Count all true/sham/probe/baseline paths including retention at k8/32/128, source before/after, simulator retries, load/serialize and failed work. T06 each target gets one query per super-packet assigned to one pool (not all four); 42 includes both targets. Statistics count coincides numerically with query count but not same unit. Reuse requires exact checkpoint/input/codec/seed/decode/right/simulator/scorer/context; timing also same batch/affinity/workload. Account readback/audit costs even if reuse exact. No reuse merely because same seed or scratch schedule.
+
+## 4. Break-even checks (not measurements)
+Source 162000/107520=1.506697 CPU-s/update, H 36000/6720=5.357143, adaptation 108000/72000=1.5, before overhead. T06 97200/15482880=6.277902 ms/query DEV, TEST 72000/2949120=24.414063 ms/query. Subtract every auxiliary evaluation cost first; e.g. if 5 core-hour other DEV evaluation, break-even =79200/15482880×1000≈5.1153 ms. Screening 57600/3072=18.75 CPU-s/update before overhead, not acceptance threshold.
+Future projection: per stratum cost envelope = 1.25 × max valid block CPU-s/unit (proposed conservative planning factor, not statistical bound), plus all startup/reset/prep/IO categories not included. Fixed shape path equivalence required; if drift or spread max/min >1.20 for any critical measured class, HOLD (do not selectively discard slow blocks). Projection Σ upper planning costs×counts; lower/point estimates also shown; no claiming guaranteed cap from empirical envelope. Do not double count embedded overhead. Reserve full allocations shown separately, not a pool to conceal underestimation. No cross-stage reallocations; category adjustment before DEV only via explicit reviewer and owner record preserving cap/reserve and all obligations. Stage cost unknown if any mandatory row unknown. Do not extrapolate from only FLOP/MAC or memory payload.
+
+## 5. Matched-compute and deployment
+For source/H separately common target <= conservative feasible token-run cost of cheapest representative; freeze integer complete update counts for each A/B/C × true/sham, include same charged timing components as v04, ensure nonzero complete phase and exposure/step checkpoint schedule. Evaluate predicted CPU interval for each run against common target; conservative design check all pair ratios max upper/min lower ≤1.05 within candidate/phase and across candidates (explicit planning choice; actual v04 ±5% criteria unchanged), report possible integer solutions or HOLD if no robust target. Do not choose after DEV. Actual matching only after authorized execution; no MC robustness PASS now. Report update/token count separately.
+Deployment v04 fixed k128: one true source + one true H + mean of 4 pool adaptation costs per target + fixed 10000 serving episodes per target + assurance once; CPU mean 5 seeds; RAM maximum simultaneous tree RSS. Timing for research includes actual measurement/replay cost; no double charge deployed estimates. Distinct category ledger for 224 h and deployment. No architecture ranking in qualification.
