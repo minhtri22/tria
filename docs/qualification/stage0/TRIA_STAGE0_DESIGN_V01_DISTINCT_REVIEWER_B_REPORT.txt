@@ -1,0 +1,439 @@
+TRIA — Stage 0 CPU Feasibility Qualification
+Báo cáo kiểm định QA độc lập — Reviewer B
+Operation: TRIA_STAGE0_CPU_QUALIFICATION_DESIGN_DISTINCT_REVIEW
+
+Vai trò: Distinct Reviewer B — Independent Computational Feasibility Design Adjudication.
+INDEPENDENT REVIEW VERDICTHOLD — TARGETED REMEDIATION REQUIRED
+
+Tài liệu đọc trực tiếp từ GitHub5/5
+
+Tệp baseline bị thay đổi0
+
+Finding HIGH3
+
+Finding MEDIUM2
+
+Benchmark thực hiện0
+
+Execution authorizedFALSE
+
+
+
+Kết luận chính: Thiết kế Stage 0 V01 đi đúng hướng, bảo toàn PRECODE v04 và phân biệt được khả năng triển khai tính toán với năng lực khoa học của model. Tuy nhiên, còn ba nghĩa vụ quan trọng cần hiệu chỉnh trước khi chấp thuận thiết kế: matched-compute, trình tự cấp quyền qualification bộ đo và dự toán tài nguyên ngoài CPU cho toàn chương trình.
+
+Không cần thiết kế lại TRIA, thay đổi kiến trúc hoặc tạo PRECODE v05.
+I. Kiểm định độc lập publication custody
+Exact candidate được kiểm định:
+
+fc09f70bfa7ca197453ae74819712593dc0150c4
+
+Canonical baseline:
+
+5d35d3fc76a1c9c16678ef94a51a6f60a4713b83
+
+Đã sử dụng GitHub connector để đọc trực tiếp nội dung năm tài liệu, kiểm tra quan hệ commit và đối chiếu các điều khoản tài nguyên của PRECODE v04. Không chỉ dựa trên báo cáo Author.
+Kiểm tra	Verdict
+Exact candidate truy cập được	PASS
+Merge base đúng canonical baseline	PASS
+Ahead	5 commits
+Behind	0 commits
+Tệp bổ sung	5
+Tệp sửa đổi	0
+Tệp bị xóa	0
+Exact candidate document readback	5/5 PASS
+Additive-only publication	PASS
+
+Năm tài liệu được kiểm định
+Tài liệu V01	Git blob SHA rút gọn
+CPU Qualification Protocol	a0181136
+Workload & Cost Ledger	7f399f52
+Hardware & Runtime Contract	1cb086d6
+Stop & Acceptance Criteria	0f2b0cc6
+Execution Admission Proposal	f07699cb
+
+Đối chiếu toàn bộ thay đổi trên GitHub
+
+Publication custody: PASS SCOPED, đối với quan hệ commit và nội dung đọc được trên GitHub. Chưa xác minh local checkout Machine-1 hoặc tự tính lại SHA-256 từng tệp baseline.
+II. Những nội dung được chấp thuận
+1. Bảo toàn nguyên tắc khoa học
+Nghĩa vụ	Reviewer B
+Giữ cả ba kiến trúc A/B/C	PASS
+Không thay đổi 11 trụ cột	PASS
+Không giảm workload để vừa ngân sách	PASS
+Không giảm số mẫu và ngưỡng khoa học	PASS
+Không đồng nhất feasibility với learned capability	PASS
+Không dùng số parameters thay chi phí CPU	PASS
+Không mặc định checkpoint reuse	PASS
+Phân biệt dự toán HOLD và hard-cap FAIL	PASS
+Không tự động lựa chọn kiến trúc	PASS
+Không tự cấp quyền execution	PASS
+
+Đây là những kết quả PASS ở cấp thiết kế, không phải PASS thực nghiệm.
+2. Bảo toàn ngân sách 224 core-hour
+Phân bổ ngân sách toàn chương trình
+224 core-hour
+806.400 CPU-seconds
+
+
+
+
+
+Stage 0 — Qualification
+
+8 h
+3.6%
+
+Stage 1 — Screening
+
+24 h
+10.7%
+
+Stage 2 — Scientific evaluation
+
+144 h
+64.3%
+
+Stage 3 — Confirmation
+
+48 h
+21.4%
+
+Đã kiểm tra lại phép cộng các ngân sách tầng, các phân bổ tầng 2 và tầng 3. Không phát hiện sai lệch.
+3. Kiểm toán số học workload
+Hạng mục	Tính lại	Verdict
+Source fits	105	PASS
+H fits	105	PASS
+Source updates tối đa	107.520	PASS
+H updates tối đa	6.720	PASS
+DEV adaptation updates	72.000	PASS
+TEST adaptation updates	14.400	PASS
+T06 DEV query-branch	15.482.880	PASS
+T06 TEST query-branch	2.949.120	PASS
+P06 DEV branch-packet	921.600	PASS
+P06 TEST branch-packet	307.200	PASS
+Standardized serving	300.000	PASS
+
+Đối với 1.800 adaptation DEV, kết quả PASS số học vẫn phụ thuộc vào điều kiện exact scratch reuse đã khóa trong PRECODE v04. Không phải xác nhận reuse đã thành công.
+
+Nguồn đối chiếu: PRECODE v04 tại canonical baseline, §7 và PC-R07.
+III. Các finding yêu cầu hiệu chỉnh
+S0-R01 — Matched-compute interval
+
+HIGH
+
+Chưa xác lập được hợp đồng dự toán matched-compute nhất quán.
+
+Nguồn: Workload & Cost Ledger V01, §4–5.
+
+Author sử dụng đồng thời hai điều kiện:
+
+Dự toán chi phí bảo thủ:
+\[
+\widehat C_i^{upper}=1.25\max_b C_{i,b}
+\]
+
+Kiểm tra matched-compute:
+\[
+\frac{\max_i U_i}{\min_i L_i}\leq1.05
+\]
+
+Tuy nhiên, chưa định nghĩa đầy đủ cách xây dựng \(L_i\) và \(U_i\), cũng như quan hệ giữa khoảng dự toán ngân sách và khoảng sai số đối sánh compute.
+
+Nếu sử dụng chung biên 25% cho hai mục đích, phép kiểm matched-compute có thể không đạt ngay cả khi ba kiến trúc có chi phí đo hoàn toàn giống nhau.
+Minh họa phản ví dụ số học
+Giả định A/B/C đều có chi phí đo 100 CPU-secondsA — Attention
+
+100–125 CPU-s
+
+
+
+
+B — Recurrence
+
+100–125 CPU-s
+
+
+
+
+C — Modular
+
+100–125 CPU-s
+
+
+
+
+● Chi phí đo● Biên dự phòng
+
+Chênh lệch chi phí thực đo giả định0%
+
+Chênh lệch theo khoảng giả định25%
+
+
+
+Đây là phản ví dụ thiết kế, không phải kết quả benchmark.
+
+Yêu cầu remediation: Tách thành hai hợp đồng độc lập:
+- BUDGET_COST_ENVELOPE: dự toán chi phí tuyệt đối có dự phòng.
+- MATCHED_COMPUTE_ERROR_ENVELOPE: sai số tương đối dùng để xác định lịch update nguyên.
+- ACTUAL_MATCHED_COMPUTE_VERIFICATION: kiểm chứng CPU thực đo theo ngưỡng 5% của PRECODE.
+Phải có công thức xây dựng khoảng, điều kiện mẫu hợp lệ, xử lý overhead cố định và ví dụ số học chứng minh phương pháp không tự tạo HOLD giả.
+
+Không thay đổi ngưỡng matched-compute 5%.
+
+S0-R02 — Qualification admission ordering
+
+HIGH
+
+Trình tự cấp quyền kiểm chứng bộ đo chưa khép kín.
+
+Nguồn: Hardware & Runtime Contract §3; Execution Admission Proposal §2.
+
+V01 yêu cầu resource supervisor phải được kiểm chứng trước khi thực hiện measurement. Đồng thời, việc kiểm chứng supervisor cần chạy các fixture phi model để xác nhận bộ đếm CPU, containment, termination và cleanup.
+
+Nhưng quyền chạy những fixture đó chưa được tách thành một admission rõ ràng.
+Trình tự cấp quyền đề xuất để loại bỏ phụ thuộc vòng.
+Yêu cầu remediation: Đặc tả riêng quyền thực hiện fixture phi model, giới hạn CPU, đầu vào, bằng chứng và điều kiện nghiệm thu bộ đo. Chi phí này phải nằm trong 8 core-hour đã đăng ký.
+
+Phải làm rõ cả trường hợp cleanup bắt buộc khi xảy ra lỗi, tránh xung đột giữa nghĩa vụ dừng an toàn và quy định cần Owner phê duyệt trước khi sử dụng phần dự phòng.
+
+Không cần xây dựng thêm framework. Ưu tiên cơ chế containment và kế toán tài nguyên hiện hữu của runtime.
+
+S0-R03 — Program-wide resource projection
+
+HIGH
+
+Dự toán RAM và storage toàn chương trình chưa đầy đủ tương ứng với dự toán CPU.
+
+Nguồn: Hardware & Runtime Contract §3; Workload & Cost Ledger §3–4; Stop Criteria G04–G05.
+
+V01 đã có hợp đồng đo RAM và giới hạn storage, nhưng chưa đặc tả rõ phương pháp ngoại suy để chứng minh chương trình đầy đủ có thể nằm trong các giới hạn đó.
+
+Đặc biệt, giới hạn 20 GiB áp dụng cho toàn chương trình, không chỉ cho các lượt đo Stage 0.
+
+Các thành phần cần được đối chiếu bao gồm:
+Thành phần	Nghĩa vụ còn thiếu
+Checkpoint nguồn/H	Số lượng lưu giữ và kích thước
+Adaptation checkpoint	Chính sách lưu giữ hoặc không lưu
+Prediction records	Bytes/record × số record thực tế
+Native/system traces	Chi phí trace và biến thể
+Statistical ledger	Dung lượng tích lũy và streaming
+Temporary artifacts	Peak simultaneous storage
+Failed runs	Chi phí bằng chứng phải bảo toàn
+RAM	Peak theo workload, batch và concurrency
+
+Ví dụ, nếu chỉ riêng 210 fit nguồn và H của tầng 2 đều lưu một bản weights FP32 đầy đủ, dung lượng weights đã vào khoảng 0,85 GiB, chưa tính optimizer, intermediate checkpoints, logs và kết quả đánh giá.
+
+Đây chỉ là minh họa; V01 chưa chứng minh số checkpoint thực sự phải lưu.
+
+Yêu cầu remediation: Bổ sung RESOURCE_PROJECTION_LEDGER, có dự toán CPU, RAM và storage theo từng tầng, cùng quy tắc lifetime, retention và giới hạn peak. Không xóa bằng chứng bắt buộc chỉ để đạt cap.
+
+S0-R04 — Timing stratum measurement contract
+
+MEDIUM
+
+Đơn vị tính block cost cần được khóa chính xác hơn.
+
+Nguồn: CPU Qualification Protocol §4; Workload & Cost Ledger §4.
+
+Ba block độc lập, mỗi block hai warm-up và năm phép đo, là thiết kế có thể chấp nhận cho dự toán sơ bộ. Tuy nhiên, cần định nghĩa rõ:
+- Chi phí CPU/unit của block được tính theo tổng chi phí chia tổng số đơn vị hợp lệ hay trung bình các lượt đo.
+- Startup, warm-up, reset và cleanup được tính vào envelope hay ledger overhead riêng.
+- Cách xử lý trường hợp lượt đo thất bại, bị dừng hoặc có số đơn vị không đồng nhất.
+- Danh sách workload được coi là trọng yếu khi áp dụng điều kiện max/min > 1.20.
+Không yêu cầu tăng số mẫu hoặc thực hiện phương pháp thống kê phức tạp. Chỉ cần loại bỏ khoảng trống diễn giải và khả năng tính trùng chi phí.
+
+S0-R05 — SLA censored observation
+
+MEDIUM
+
+Chưa khóa đầy đủ cách phân xử timeout và episode không hoàn tất.
+
+Nguồn: Hardware & Runtime Contract §4; Stop Criteria G04.
+
+Cách xác định p95 bằng nearest-rank là đúng:
+\[
+\lceil0.95\times512\rceil=487
+\]
+
+Tuy nhiên, V01 vừa yêu cầu không loại timeout, vừa quy định latency không đầy đủ dẫn đến HOLD. Cần phân biệt rõ timeout do lỗi bộ đo với timeout của workload hợp lệ đã vượt SLA.
+
+Yêu cầu remediation: Định nghĩa việc phân loại observation, điều kiện đủ để kết luận vượt SLA, xử lý right-censored observations và tiêu chí invalid measurement.
+
+Không thay đổi 512 episode, 32 warm-up hoặc ngưỡng latency.
+IV. Kiểm định khả năng thực thi trong ngân sách
+1. Stage 0 — 8 core-hour
+Ngân sách qualification
+28.800 CPU-seconds
+
+
+
+
+
+Contract, data, fixture
+
+10.800 s3 h
+
+
+Calibration
+
+14.400 s4 h
+
+
+Reserve
+
+3.600 s1 h
+
+
+Reviewer B chấp thuận nguyên tắc phân bổ 3/4/1 và các subcap calibration 1,5/1,25/0,5/0,5/0,25 core-hour ở cấp thiết kế.
+
+Tuy nhiên, chưa thể khẳng định ngân sách đủ cho toàn bộ phép đo vì chưa có exact measurement manifest, số timing strata thực tế và chi phí từng fixture.
+
+Đây là điều kiện cần kiểm chứng ở admission tiếp theo, không phải lý do để tự nâng ngân sách.
+2. Break-even analysis độc lập
+Các ngưỡng tính lại từ phân bổ PRECODE:
+Workload	Giới hạn tham chiếu trước chi phí phụ
+Stage 1 source	18,750 CPU-s/update
+Stage 2 source	1,507 CPU-s/update
+Stage 2 H	5,357 CPU-s/update
+Stage 2 adaptation	1,500 CPU-s/update
+Stage 3 adaptation	3,000 CPU-s/update
+DEV T06 query-branch	6,278 CPU-ms/query
+TEST T06 query-branch	24,414 CPU-ms/query
+
+Các phép tính trong hồ sơ V01 tương ứng với các ngưỡng trên là hợp lệ trong sai số làm tròn.
+3. Rủi ro tính toán chính của TRIA
+Reviewer B nhận định nút thắt tiềm năng lớn nhất cần ưu tiên trong qualification là chi phí đánh giá khoa học, không nhất thiết là chi phí training.
+
+Chỉ riêng T06 đã có hơn 15,48 triệu query-branch DEV. Chi phí đánh giá này phải cạnh tranh ngân sách với P06, T01–T05, probe, simulator, retention và standardized serving.
+Kiểm tra độ nhạy chi phí DEV evaluation
+Giả định minh họa, không phải benchmark. Giữ hệ số dự toán 1,25 cho T06; chi phí phụ được nhập dưới dạng đã dự toán.CPU-ms/query-branch
+3.00 ms
+
+0,5
+4
+8 ms
+
+
+
+
+Chi phí đánh giá phụ
+5.0 h
+
+
+
+
+T06 dự toán16.13 h
+
+Tổng evaluation21.13 h
+
+
+
+
+
+Ngân sách: 27 core-hour
+WITHIN CAP
+
+
+Chi phí query tối đa trước hệ số 1,25, với chi phí phụ đã chọn4.092 CPU-ms/query
+
+Qualification phải bao phủ đầy đủ chi phí này, không chỉ tập trung vào forward/backward và số parameters.
+V. Phân xử Q00–Q08
+ID	Nghĩa vụ	Design verdict
+Q00	Hardware và runtime custody	HOLD — R02
+Q01	Data, oracle, scorer	PASS SCOPED
+Q02	Graph và computational inventory	PASS SCOPED
+Q03	Training-path cost	HOLD — R04
+Q04	Inference và evaluation	HOLD — R04/R05
+Q05	Dataflow và overhead	HOLD — R03/R04
+Q06	Matched-compute feasibility	HOLD — R01
+Q07	Full program cost projection	HOLD — R03
+Q08	Independent acceptance	PASS SCOPED
+
+Design obligation coverage
+3/9
+PASS SCOPED
+6/9
+HOLD
+
+
+
+
+
+
+
+
+
+
+Không có nghĩa vụ nào được cấp PASS thực nghiệm.
+VI. Remediation acceptance ledger
+Author chỉ cần thực hiện hiệu chỉnh có mục tiêu năm finding sau.
+Finding	Deliverable nghiệm thu
+S0-R01	Tách budget envelope và matched-compute envelope, có phản ví dụ kiểm toán
+S0-R02	Khép kín chuỗi admission cho fixture phi model và measurement
+S0-R03	Resource projection ledger CPU/RAM/storage toàn chương trình
+S0-R04	Hợp đồng tính timing unit và overhead không trùng lặp
+S0-R05	Quy tắc SLA timeout, censoring và invalid observation
+
+Các phần đã PASS SCOPED phải được bảo toàn; không cần mở rộng review sang toàn bộ PRECODE v04.
+
+Reviewer B không yêu cầu xây dựng runner, chạy benchmark, sinh roster hoặc triển khai model để xử lý các finding này.
+VII. Trạng thái quản trị dự án
+Phase / Gate	Trạng thái
+PRECODE v04 accepted	PRESERVED
+Stage 0 publication custody	PASS SCOPED
+Stage 0 independent design review	HOLD
+Targeted remediation V02	PROPOSED
+Measurement harness admission	LOCKED
+CPU benchmark	LOCKED
+PC-R07 CPU feasibility	HOLD
+PRECODE formal closeout	LOCKED
+Stage 1	UNOPENED
+Training / TEST	LOCKED
+
+Giới hạn của lần QA: Đã kiểm định trực tiếp năm tài liệu GitHub và các điều khoản tài nguyên liên quan của PRECODE. Chưa kiểm tra runtime thực tế trên Machine-1, chưa xác minh SHA-256 từng tài liệu bằng phép băm độc lập và chưa công bố Reviewer B receipt lên repository. Không thực hiện thao tác ghi hoặc thay đổi repository.
+VIII. Final independent verdict
+REVIEWER B DECISIONSTAGE0_DESIGN_V01_HOLD_TARGETED_REMEDIATION
+
+ PRECODE v04 preserved
+
+ Scientific workload preserved
+
+ Publication custody verified scoped
+
+ Five design findings pending remediation
+
+ EXECUTION_AUTHORIZED = FALSE
+
+Thiết kế hiện tại đủ tốt để tiếp tục theo hướng đã chọn. Năm finding đều có thể xử lý tại tầng đặc tả, không đòi hỏi thay đổi nền tảng khoa học của TRIA.
+
+Bước thực hiện tiếp theo — duy nhất
+TRIA_STAGE0_CPU_QUALIFICATION_DESIGN_TARGETED_REMEDIATION_V02
+
+Vai trò: Author — Targeted Computational Feasibility Design Remediation.
+
+Kế thừa exact V01 candidate:
+
+fc09f70bfa7ca197453ae74819712593dc0150c4
+
+Hiệu chỉnh duy nhất năm finding S0-R01–S0-R05 của Distinct Reviewer B.
+
+Ưu tiên:
+1. Tách budget cost envelope và matched-compute error envelope.
+2. Khép kín admission cho non-model qualification fixtures.
+3. Hoàn thiện dự toán CPU/RAM/storage toàn chương trình.
+4. Khóa timing unit và kế toán overhead.
+5. Hoàn thiện phân xử SLA timeout và censored observations.
+Bảo toàn các nội dung PASS SCOPED, toàn bộ PRECODE v04, ba kiến trúc, 11 trụ cột, workload và giới hạn 8/224 core-hour.
+
+Công bố successor V02, exact readback và remediation ledger, sau đó trình Focused Distinct Re-review.
+
+Không tạo PRECODE v05. Không viết runner. Không benchmark. Không training. Không mở TEST. Không fast-forward main.
+
+EXECUTION_AUTHORIZED = FALSE
+
+
+
+
+Reuse first — Adapt second — Build only what is missing.
+
+Remember — Route — Compose — Learn — Transfer — Think.
