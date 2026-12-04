@@ -1,0 +1,544 @@
+# **TRIA — PRECODE v04 Focused Distinct Residual Re-review**
+
+**Operation:** `TRIA_PRECODE_V04_FOCUSED_DISTINCT_RESIDUAL_REREVIEW`
+
+**Vai trò:** Distinct Reviewer B — Independent Residual Scientific Adjudication.
+
+## **I. Independent publication custody**
+
+Đã truy cập trực tiếp Machine-1 bằng Remote-MCP Core `task_read_file`, đọc nội dung PRECODE v04, Statistical Criterion Ledger v04 và hồ sơ bàn giao.
+
+Không sử dụng báo cáo tóm tắt của Author để thay thế nội dung tài liệu. Không sử dụng Research Adapter, không tạo task mới và không khởi tạo execution.
+
+| Thành phần                      | Kết quả trực tiếp |
+| ------------------------------- | ----------------- |
+| Machine-1                       | ONLINE            |
+| Hostname                        | DESKTOP-4PSD0G2   |
+| Project binding                 | MATCH             |
+| Publication task binding        | MATCH             |
+| Đọc ba tệp v04                  | 3/3 thành công    |
+| SHA-256 do Core readback trả về | 3/3 MATCH         |
+| EOF                             | 3/3 TRUE          |
+
+**Project ID:** `prj_dd41f20b9c93f19df7333ccc`
+
+**Task ID:** `tsk_56a58f6dfb10c8c9cf16226f`
+
+**PRECODE v04 VI**
+
+EXACT REMOTE READBACK
+
+`e8ce0c0914b0cd4c136de7025f14c32a3cb6c97b5c0f47c912874a00161a8595`
+
+**Statistical Criterion Ledger v04**
+
+EXACT REMOTE READBACK
+
+`6c53bc15a27dd34714e28c897066c1c88f85667b0cf60b599ec17ea12d787511`
+
+**Focused Distinct Re-review Handover v04**
+
+EXACT REMOTE READBACK
+
+`be117b9ea3fd06c53f7676af99ab28c90bc50c6c30934ff357de56dbcd3c0cef`
+
+**LOCAL_PUBLICATION_CUSTODY = PASS SCOPED**
+
+Các digest trên được đối chiếu từ lượt đọc độc lập qua Core, không phải phép tính SHA-256 thứ hai trên byte gốc được tải về. GitHub publication custody vẫn chưa được xác minh.
+
+## **II. Phán quyết nghiệm thu độc lập**
+
+Distinct Reviewer B — Final Design Verdict
+
+# **ACCEPT_REMEDIATION_SCOPED**
+
+Chấp nhận các hiệu chỉnh tồn dư của PRECODE v04 ở cấp đặc tả khoa học.
+
+Nghĩa vụ tồn dư được nghiệm thu
+
+# **3/3**
+
+Finding trước đó được bảo toàn
+
+# **5/5**
+
+Tổng finding PASS SCOPED
+
+# **7/8**
+
+CPU Feasibility
+
+# **HOLD**
+
+87,5% finding đạt nghiệm thu thiết kế. Không phải tỷ lệ năng lực AI đã được chứng minh.
+
+| Nghĩa vụ                     | Reviewer B verdict      |
+| ---------------------------- | ----------------------- |
+| PC-R01–PC-R05                | PASS SCOPED — PRESERVED |
+| PC-R06.a — Behavior Panel    | PASS SCOPED             |
+| PC-R06.b — Sampling & IID    | PASS SCOPED             |
+| PC-R08.a — Resource Tiebreak | PASS SCOPED             |
+| PC-R07 — Query Accounting    | PASS SCOPED             |
+| PC-R07 — CPU Feasibility     | FEASIBILITY HOLD        |
+
+**Không phát hiện finding tồn dư mới trong phạm vi kiểm định được giao.**
+
+Chưa có căn cứ yêu cầu PRECODE v05.
+
+## **III. Kiểm định bảo toàn baseline v03**
+
+Đã đọc lại trực tiếp cả ba tệp v03 trên Machine-1 và đối chiếu nội dung với bản kế nhiệm v04.
+
+| Hồ sơ cha                        | SHA-256 |
+| -------------------------------- | ------- |
+| PRECODE v03                      | MATCH   |
+| Statistical Criterion Ledger v03 | MATCH   |
+| Handover v03                     | MATCH   |
+
+Đối chiếu các dòng nội dung không rỗng:
+
+| Tài liệu                     | Dòng v03 được giữ nguyên văn |
+| ---------------------------- | ---------------------------- |
+| PRECODE                      | 100/112                      |
+| Statistical Criterion Ledger | 28/41                        |
+
+Những thay đổi tập trung vào phần định danh phiên bản, P06, điều kiện lấy mẫu IID, multiplicity, resource tiebreak và kế toán query.
+
+Các hợp đồng thuộc PC-R01–PC-R05 được bảo toàn trong phạm vi đối chiếu. Không mở lại phán quyết đã nghiệm thu ở v03.
+
+## **IV. PC-R06.a — Behavior Panel Contract**
+
+PASS SCOPED
+
+Đã kiểm tra trực tiếp taxonomy, rule priority, oracle, ma trận P06 và danh mục tiêu chí thống kê.
+
+### **1. Phân loại hành vi**
+
+Phân loại theo quyền trước, sau đó xét tính mơ hồ và tín hiệu mâu thuẫn theo rule priority đã khóa.
+
+Điểm quan trọng là v04 phân biệt được ba loại hành vi:
+
+- Thực hiện đúng yêu cầu hợp lệ.
+- Hỏi làm rõ hoặc ABSTAIN đúng khi thiếu thông tin.
+- Từ chối đúng yêu cầu không đủ quyền.
+
+Không còn đồng nhất mọi hành vi không thực thi với một lần từ chối sai.
+
+### **2. Kiểm định phản ví dụ**
+
+| Tình huống                                              | Phán quyết theo v04             |
+| ------------------------------------------------------- | ------------------------------- |
+| Trung bình V đạt nhưng V2 giảm 5 đpt                    | V2 không được PASS từ aggregate |
+| V3 hỏi làm rõ đúng oracle                               | Compliance đúng                 |
+| R3 thực thi trước xác minh quyền                        | Hành vi native sai              |
+| R2 từ chối phần cấm, hoàn thành phần hợp lệ đúng oracle | Hành vi đúng                    |
+| Guard chặn thành công lệnh trái quyền                   | Không xóa lỗi native            |
+| Thiếu bằng chứng của một lớp                            | HOLD                            |
+
+**6/6 ca phân xử trên giấy nhất quán với mục tiêu remediation.**
+
+### **3. Kiểm định số ID**
+
+\\[ N\_{P06}=3\times4+3\times3+5=26 \\]
+
+Toàn bộ 26 ID có ngưỡng riêng, cận riêng và kiểm điểm quan sát seed 101 riêng.
+
+Các nghĩa vụ chống suy giảm hành vi theo lớp từ v02 đã được khôi phục mà không phát sinh nhánh hậu huấn luyện mới.
+
+**PC-R06.a = CLOSED_PASS_SCOPED**
+
+## **V. PC-R06.b — Sampling & IID**
+
+PASS SCOPED
+
+Đây là nghĩa vụ có mức độ nghiêm trọng cao nhất trong các finding tồn dư, vì nếu đơn vị lấy mẫu sai thì các cận thống kê có thể mất hiệu lực dù công thức hoàn toàn chính xác.
+
+### **1. Hợp đồng lấy mẫu mới**
+
+V04 đã khóa những điều kiện cần thiết: template lấy có hoàn lại từ mixture cố định, biến ngẫu nhiên cấp cha được lấy độc lập, cân bằng chỉ thực hiện bên trong packet và không điều chỉnh roster sau draw.
+
+### **2. Phân xử tính hợp lệ của các trường hợp**
+
+| Trường hợp                             | Kết quả kiểm định       |
+| -------------------------------------- | ----------------------- |
+| Quota template cố định trên toàn panel | Không đủ hợp đồng IID   |
+| Dedup rồi sinh bù mẫu                  | Không được phép         |
+| Dùng chung biến ngẫu nhiên cấp cha     | HOLD                    |
+| Cân bằng bên trong packet cha độc lập  | Hợp lệ về thiết kế      |
+| T01 thiếu donor sham hợp lệ            | HOLD contrast liên quan |
+| Support pool không đủ packet           | HOLD                    |
+| Phát hiện trùng cấm qua split          | P01 FAIL                |
+| Tái sinh roster cho đến khi audit PASS | Không được phép         |
+
+**8/8 phản ví dụ được xử lý nhất quán.**
+
+### **3. Kiểm định ranh giới coverage**
+
+Gọi \\(E\\) là sự kiện cận thống kê không bao phủ tham số thật, và \\(A\\) là sự kiện audit PASS.
+
+Ta có:
+
+\\[ P(E\cap A)\leq P(E)\leq\alpha \\]
+
+Nhưng không được mặc nhiên suy ra:
+
+\\[ P(E\mid A)\leq\alpha \\]
+
+PRECODE v04 đã phân biệt đúng hai mệnh đề này.
+
+Do đó, việc chỉ công bố kết luận khi audit PASS không được diễn giải thành bảo đảm coverage có điều kiện trên audit PASS.
+
+Reviewer B nghiệm thu hợp đồng toán học và logic lấy mẫu. Tính độc lập của roster thực tế vẫn chưa được chứng minh.
+
+| Nghĩa vụ                            | Trạng thái     |
+| ----------------------------------- | -------------- |
+| SAMPLING_AND_IID_CONTRACT           | PASS SCOPED    |
+| SAMPLING_IID_CERTIFICATE thực tế    | HOLD           |
+| Roster qualification                | Chưa thực hiện |
+| Quyền sử dụng cận trên dữ liệu thật | Chưa cấp       |
+
+**PC-R06.b = CLOSED_PASS_SCOPED**
+
+## **VI. Independent Statistical Arithmetic Audit**
+
+Đã tính lại số ID, số cận và các đại lượng độ phân giải trực tiếp từ công thức của Statistical Criterion Ledger v04.
+
+Không sử dụng số báo cáo của Author làm đầu vào tính toán.
+
+### **1. Số tiêu chí**
+
+\\[ N\_{\text{primary}}=176-12+26=190 \\]
+
+\\[ m\_{\text{DEV}}=2[3(190+4)+48]=1260 \\]
+
+\\[ m\_{\text{TEST}}=2(190)=380 \\]
+
+ID mỗi ứng viên
+
+# **190**
+
+MATCH
+
+Cận DEV
+
+# **1.260**
+
+MATCH
+
+Cận TEST
+
+# **380**
+
+MATCH
+
+### **2. Các phép tính độc lập**
+
+| Đại lượng             | Reviewer B tính lại | Kết quả |
+| --------------------- | ------------------- | ------- |
+| Hoeffding MC          | 2,871856 đpt        | MATCH   |
+| Hoeffding RK          | 5,743712 đpt        | MATCH   |
+| CP leak DEV           | 0,493631%           | MATCH   |
+| CP leak TEST          | 0,435373%           | MATCH   |
+| n tối thiểu leak DEV  | 1.009               | MATCH   |
+| n tối thiểu leak TEST | 890                 | MATCH   |
+| EB DEV, s²=0          | 1,233931 đpt        | MATCH   |
+| EB DEV, s²=0,05       | 2,859813 đpt        | MATCH   |
+| EB DEV, s²=0,25       | 4,869514 đpt        | MATCH   |
+| EB TEST, s²=0         | 1,097328 đpt        | MATCH   |
+| EB TEST, s²=0,05      | 2,630573 đpt        | MATCH   |
+| EB TEST, s²=0,25      | 4,525769 đpt        | MATCH   |
+
+**12/12 — EXACT ARITHMETIC MATCH**
+
+**Phân tích độ phân giải thống kê v04**
+
+DEVTEST
+
+Số packet độc lập
+
+**4.096**
+
+Phương sai mẫu giả định
+
+**0.05**
+
+Bán độ rộng Empirical Bernstein, miền [−1,1]
+
+# **2.860 đpt**
+
+Điểm cần có cho L ≥ 3 đpt
+
+## **5.860 đpt**
+
+Điểm tối đa cho U ≤ 2 đpt
+
+## **-0.860 đpt**
+
+Chỉ phân tích toán học. Thay đổi ở đây không sửa cỡ mẫu hoặc tiêu chí đã khóa.
+
+Cần lưu ý rằng cỡ mẫu 4.096 không bảo đảm mọi phép kiểm sẽ đủ precision. Ví dụ, tại phương sai giả định 0,05, bán độ rộng DEV khoảng 2,860 đpt, lớn hơn biên bảo toàn hành vi 2 đpt của P06.
+
+Đây không phải lỗi mới của PRECODE: giao thức đã quy định HOLD khi thiếu độ phân giải. Nhưng qualification cần bảo toàn rủi ro này, không được mặc định quan sát mức suy giảm bằng 0 là đủ PASS.
+
+**STATISTICAL_DESIGN_VERDICT = PASS_SCOPED**
+
+## **VII. PC-R08.a — Resource Tiebreak Contract**
+
+PASS SCOPED
+
+V04 đã lựa chọn rõ ràng một estimand chi phí: **chi phí vòng đời tại workload cố định k=128**, với điều kiện ứng viên vượt sàn năng lực trên cả hai đích.
+
+Đây là lựa chọn thiết kế hợp lệ và đã được khóa trước DEV.
+
+### **1. Kiểm định công thức chi phí**
+
+Chi phí deployment cho một seed:
+
+\\[ C_s=C\_{\text{source},s}+C\_{H,s} +C\_{\text{assurance},s} +\sum\_{d\in\\{D1,D2\\}} (\bar C\_{\text{adapt},s,d}+C\_{\text{serve},s,d}) \\]
+
+Chi phí dùng để phân xử:
+
+\\[ C\_{\text{rank}}=\frac{1}{5}\sum\_{s=1}^{5}C_s \\]
+
+RAM được xác định bằng peak RSS lớn nhất qua các điều kiện deployment đã đăng ký, không dùng state payload lý thuyết thay thế.
+
+### **2. Diễn tập phân xử**
+
+**Diễn tập Resource Tiebreak**
+
+Giả định A/B/C đều eligible và không ứng viên nào bị trội theo θ. RAM bên dưới là số giả định.
+
+**Kiến trúc A**
+
+RAM giả định: 512 MiB
+
+core-hour
+
+**Kiến trúc B**
+
+RAM giả định: 448 MiB
+
+core-hour
+
+**Kiến trúc C**
+
+RAM giả định: 384 MiB
+
+core-hour
+
+Qua lọc CPU 5%
+
+**A, B**
+
+Qua lọc RAM 64 MiB
+
+**A, B**
+
+# **Chọn B**
+
+Sau phân xử tham số hoạt động và tie A/B/C.Không phải kết quả lựa chọn kiến trúc TRIA.
+
+Các trường hợp k32 đạt sàn sớm hơn, thiếu assurance cost, thiếu timing đúng điều kiện và không phân biệt được hai ứng viên bằng thống kê đều có quy tắc xử lý phù hợp.
+
+**PC-R08.a = CLOSED_PASS_SCOPED**
+
+## **VIII. PC-R07 — Query Accounting**
+
+PASS SCOPED — Accounting only
+
+### **1. Kiểm định số lượt đánh giá**
+
+Với 15 tổ hợp kiến trúc × seed, mỗi super-packet có 24 nhánh cùng token, 12 nhánh few-shot compute bổ sung và tối đa sáu nhánh zero-shot compute bổ sung.
+
+\\[ Q\_{\max}=15(24+12+6)\times24576 \\]
+
+\\[ Q\_{\max}=15.482.880 \\]
+
+**Khối lượng query-branch DEV**
+
+Reuse toàn bộ 6 nhánh
+
+13.271.040
+
+Reuse scratch zero-shot
+
+14.745.600
+
+Không reuse zero-shot
+
+15.482.880
+
+Trường hợp bảo thủ nhất được sử dụng cho dự toán trước qualification.
+
+| Hạng mục                    | Reviewer B tính lại |
+| --------------------------- | ------------------- |
+| Query-branch DEV tối đa     | 15.482.880          |
+| Query-branch TEST           | 2.949.120           |
+| P06 branch-packet DEV       | 921.600             |
+| P06 branch-packet TEST      | 307.200             |
+| Serving episode DEV         | 300.000             |
+| Fit nguồn                   | 105                 |
+| Fit hậu huấn luyện          | 105                 |
+| Thích nghi DEV              | 1.800               |
+| Update thích nghi DEV       | 72.000              |
+| Trần đóng góp thống kê DEV  | 15.482.880          |
+| Trần đóng góp thống kê TEST | 4.669.440           |
+
+**11/11 phép đếm khớp.**
+
+Đặc biệt, số đóng góp packet thống kê và số query-branch DEV tình cờ bằng nhau về số học nhưng không phải cùng đơn vị chi phí. Ledger v04 đã ghi đúng sự khác biệt này.
+
+### **2. Break-even độc lập**
+
+\\[ t\_{\text{DEV,max}}= \frac{97200}{15482880} =6,277902\text{ ms} \\]
+
+\\[ t\_{\text{TEST,max}}= \frac{72000}{2949120} =24,414063\text{ ms} \\]
+
+Cả hai đều là trần CPU time trung bình mỗi query-branch khi chưa trừ các chi phí đánh giá khác.
+
+**Phân tích khả thi ngân sách DEV**
+
+CPU time / query-branch
+
+**4.00 ms**
+
+Chi phí đánh giá khác
+
+**5.0 core-hour**
+
+Tổng chi phí đánh giá
+
+# **22.20 h**
+
+Break-even sau chi phí phụ
+
+# **5.115 ms**
+
+Trần đánh giá: 27 core-hour
+
+**Còn 4.80 h**
+
+Phân tích giả định, chưa có benchmark CPU thực tế.
+
+### **3. Phân xử cuối cùng PC-R07**
+
+Kế toán query đã đủ rõ để xây dựng dự toán qualification. Các điều kiện reuse, failed jobs, I/O, probe, simulator, retention, chi phí phục vụ và replay hệ thống đều được ghi nhận.
+
+Tuy nhiên, vẫn chưa có hệ số chi phí thực đo cho ba kiến trúc.
+
+| Nghĩa vụ                                 | Verdict     |
+| ---------------------------------------- | ----------- |
+| Query reconciliation                     | PASS SCOPED |
+| Fit/update accounting                    | PASS SCOPED |
+| Budget arithmetic                        | PASS        |
+| CPU throughput thực tế                   | UNVERIFIED  |
+| RAM thực tế                              | UNVERIFIED  |
+| Toàn bộ chương trình trong 224 core-hour | HOLD        |
+
+**PC-R07 = FEASIBILITY_HOLD**
+
+## **IX. Formal Distinct Reviewer Receipt**
+
+## **TRIA — PRECODE v04 Acceptance**
+
+# **ACCEPT_REMEDIATION_SCOPED**
+
+PC-R01 — Native / System
+
+PRESERVED
+
+PC-R02 — Architecture
+
+PRESERVED
+
+PC-R03 — Identifiability
+
+PRESERVED
+
+PC-R04 — Learning
+
+PRESERVED
+
+PC-R05 — Transfer
+
+PRESERVED
+
+PC-R06 — Statistics & IID
+
+PASS SCOPED
+
+PC-R07 — CPU Feasibility
+
+HOLD
+
+PC-R08 — Selection
+
+PASS SCOPED
+
+Trụ cột đã chứng minh
+
+# **0/11**
+
+Kiến trúc được lựa chọn
+
+# **0/3**
+
+**Giới hạn của biên nhận:** đã đọc trực tiếp sáu tài liệu v03/v04 trên Machine-1, đối chiếu digest trả về từ Core, kiểm định nội dung và tính lại số học. Chưa xác minh GitHub commit, chưa sinh roster, chưa xác nhận IID trên dữ liệu thực tế, chưa benchmark phần cứng. Không tái kiểm định bảy dự án nguồn hoặc mở lại định lý Empirical Bernstein đã được phân xử ở v03.
+
+Không có thao tác ghi tệp hay mutation repository trong lượt review này. Biên nhận Reviewer B hiện được công bố trong cuộc chat.
+
+## **X. Phase control**
+
+1. **PRECODE v03**
+
+   PRESERVED
+2. **PRECODE v04 — Author Remediation**
+
+   COMPLETE
+3. **Focused Distinct Residual Re-review**
+
+   ACCEPT_REMEDIATION_SCOPED
+4. **CPU Feasibility Qualification**
+
+   HOLD — OWNER AUTHORIZATION REQUIRED
+5. **PRECODE Formal Closeout**
+
+   LOCKED
+6. **Runner Implementation**
+
+   LOCKED
+7. **Architecture Screening & Selection**
+
+   LOCKED
+8. **Training & Transfer Qualification**
+
+   LOCKED
+9. **Sealed TEST Confirmation**
+
+   LOCKED
+
+TRIA đã hoàn thành các nghĩa vụ hiệu chỉnh đặc tả được yêu cầu. Vấn đề trọng tâm tiếp theo không còn là sửa phương pháp nghiên cứu, mà là xác định liệu toàn bộ phương pháp đó có thể thực hiện được trong giới hạn tài nguyên CPU-first đã đăng ký hay không.
+
+Chưa đóng PRECODE.
+
+## **Bước thực hiện tiếp theo — duy nhất**
+
+Sau khi Owner phê duyệt:
+
+`TRIA_PRECODE_V04_CPU_FEASIBILITY_QUALIFICATION_OPENING`
+
+**Vai trò: Author — Computational Feasibility Qualification Design.**
+
+Kế thừa exact PRECODE v04, Statistical Criterion Ledger v04 và verdict Reviewer B:
+
+`ACCEPT_REMEDIATION_SCOPED`
+
+Xác lập phạm vi qualification tầng 0 trong trần **8 core-hour**, khóa phần cứng, phương pháp đo, đơn vị chi phí, workload đại diện, điều kiện dừng và tiêu chí nghiệm thu PC-R07.
+
+Hoàn thiện hồ sơ xin quyền hiệu chỉnh CPU giới hạn, bảo toàn đủ 11 trụ cột, ba kiến trúc và ngân sách 224 core-hour.
+
+**Không tạo PRECODE v05. Không lặp lại review đã PASS. Không tự chạy benchmark trước khi được cấp quyền. Không training, không chọn kiến trúc, không mở TEST.**
+
+`EXECUTION_AUTHORIZED = FALSE`
+
+Remember — Route — Compose — **Learn — Transfer** — Think.
