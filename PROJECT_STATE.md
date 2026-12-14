@@ -1,5 +1,8 @@
 # TRIA — trạng thái CP194 (2026-12-14)
 
+> **CP201:** mandatory representation collision rejected for all 1,214 q3 opposite-label closure/target pairs under existing routing caps; 192/192 boundary pairs also robustly separated. 90 IDs. Actual nonlinear compatibility UNRESOLVED. Zero LP/model/updates. [Report](TRIA_K3_ACS_TARGET_BOUNDARY_REPRESENTATION_CONFLICT_ADJUDICATION_V01_SCIENTIFIC_LINEAGE_VI.md) · [CP201](checkpoints/CP201.json).
+
+
 > **CP200:** pointwise envelope design with shared inherited hinges adjudicated FAIL_SCOPED; all 36 CP199 conflict regions retain exact pair contradictions, all 318 zero-margin vertices conflict independently of alpha. Actual nonlinear feasibility UNRESOLVED. 89 scientific IDs. Zero new LP/model updates. [Report](TRIA_K3_ACS_POINTWISE_SIGN_PRESERVATION_ENVELOPE_DESIGN_V01_SCIENTIFIC_LINEAGE_VI.md) · [CP200](checkpoints/CP200.json).
 
 

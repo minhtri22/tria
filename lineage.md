@@ -478,3 +478,12 @@ Nguồn: [TRIA_K3_ACS_POINTWISE_SIGN_PRESERVATION_ENVELOPE_DESIGN_V01_SCIENTIFIC
 
   > ACS-K06 — FAIL_SCOPED: Every one of the 102/216 exact zero-anchor-margin vertices of the 36 CP199 conflict regions still yields a strictly positive direct contradiction gap (ranges 0.08165592426262383–0.09488326690061874 and 0.29211005337247775–0.3107010175941889) with the fixed CP192 target row. At these vertices the pointwise margin slack (1-alpha)m0 is exactly zero for any retention fraction, so changing alpha alone cannot remove the contradictions of this envelope. The actual nonlinear target/boundary sign compatibility remains UNRESOLVED.
 
+
+## ACS-K07
+
+Nguồn: [TRIA_K3_ACS_TARGET_BOUNDARY_REPRESENTATION_CONFLICT_ADJUDICATION_V01_SCIENTIFIC_LINEAGE_VI.md](TRIA_K3_ACS_TARGET_BOUNDARY_REPRESENTATION_CONFLICT_ADJUDICATION_V01_SCIENTIFIC_LINEAGE_VI.md) · tích lũy 90/90.
+
+- **[ACS-K07](TRIA_K3_ACS_TARGET_BOUNDARY_REPRESENTATION_CONFLICT_ADJUDICATION_V01_SCIENTIFIC_LINEAGE_VI.md#L62)**
+
+  > ACS-K07 — FAIL_SCOPED: The hypothesis that the fixed q3 acquisition union must collide in B306's shared ordered two-coordinate representation with an anchor-correct opposite-label q3 region is rejected for both CP182 anchors, throughout the inherited routing L-infinity displacement cap. Exact source-polygon support separation plus a certified softmax perturbation bound establishes strict separation for all 590/624 target-component versus protected-region-closure pairs, including all 96/96 zero-boundary comparisons per seed and all 36 CP199 conflict regions. Worst conservative remaining separation along L1-normalized separating normals is 0.014558730540914956 / 0.004271473407942629. This rules out unavoidable representation equality as the cause within the tested support and cap; no inference of feasibility for the actual shared 32-ReLU head, other parameter caps, or the full nonlinear acquisition/preservation problem.
+

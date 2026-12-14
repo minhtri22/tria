@@ -1,0 +1,68 @@
+{
+  "checkpoint": 201,
+  "parent_checkpoint": 200,
+  "operation": "TRIA_K3_ACS_TARGET_BOUNDARY_REPRESENTATION_CONFLICT_ADJUDICATION",
+  "status": "MANDATORY_REPRESENTATION_COLLISION_REJECTED_FULL_Q3_SCOPED",
+  "knowledge_ids": 90,
+  "new_ids": [
+    "ACS-K07"
+  ],
+  "source_commit": "a27de3eacb6cec327a1b8fa934e6ad19624674d3",
+  "source_receipt_pins": {
+    "TRIA_K3_ACS_TARGET_BOUNDARY_REPRESENTATION_CONFLICT_ADJUDICATION_V02.py": "80eb2919c3590c56516de4a7d1985b0a920f26c7cff41e246e69866d6e69bfc2",
+    "TRIA_K3_ACS_TARGET_BOUNDARY_FULL_OPPOSITE_Q3_AUDIT_V01.py": "a07d38982531fb7012e758cdcd4a08368e8a71f0c76b9a3d4080900dfbce7323",
+    "diagnostics/TRIA_K3_ACS_TARGET_BOUNDARY_REPRESENTATION_CONFLICT_ADJUDICATION_V01/terminal.json": "7246a113428f87025db957ea59177cc437dc29d49823ef6230b7e78bca055e0b",
+    "diagnostics/TRIA_K3_ACS_TARGET_BOUNDARY_REPRESENTATION_CONFLICT_ADJUDICATION_V01/full_opposite_q3_terminal.json": "1e64cef126e607e2f1f23736529a409b680eeece75a05cc4bf2ac88d0d682a43"
+  },
+  "model_source_sha256": "78b7b0aec72821d0cad6e110e31abd910652611da3133d0da88810a9df5cfec5",
+  "model_source_git_blob": "2fdc6e5f7f7dda708d6ee16103f012c18080d01f",
+  "first_audit_event": 6992,
+  "full_audit_event": 6994,
+  "technical_failed_event": 6990,
+  "first_terminal_bytes": 109266,
+  "full_terminal_bytes": 1142276,
+  "full_terminal_git_blob": "8bb3c17f8bd1f2765956bc2ac14928519e27175e",
+  "results": {
+    "227": {
+      "prior_conflict_regions": 12,
+      "prior_closure_pairs": 24,
+      "opposite_boxes": 288,
+      "regions": 295,
+      "whole": 235,
+      "interior": 12,
+      "boundary_regions": 48,
+      "closure_pairs": 590,
+      "robust_closure_pairs": 590,
+      "boundary_pairs": 96,
+      "robust_boundary_pairs": 96,
+      "min_robust_closure_gap": 0.014558730540914956,
+      "min_robust_boundary_gap": 0.0156959538788095
+    },
+    "349": {
+      "prior_conflict_regions": 24,
+      "prior_closure_pairs": 48,
+      "opposite_boxes": 288,
+      "regions": 312,
+      "whole": 228,
+      "interior": 36,
+      "boundary_regions": 48,
+      "closure_pairs": 624,
+      "robust_closure_pairs": 624,
+      "boundary_pairs": 96,
+      "robust_boundary_pairs": 96,
+      "min_robust_closure_gap": 0.004271473407942629,
+      "min_robust_boundary_gap": 0.004399999116738323
+    }
+  },
+  "scope": "all CP198 q3 opposite-label protected closures, both locked target components, all admissible real-arithmetic routing under inherited L-infinity caps",
+  "representation_collision": false,
+  "nonlinear_sign_preservation_feasibility": "UNRESOLVED",
+  "LP": 0,
+  "model_calls": 0,
+  "observer_reads": 0,
+  "candidates": 0,
+  "updates": 0,
+  "raw_CP198_external_replica": false,
+  "scientific_execution_admission": false,
+  "next": "TRIA_K3_ACS_SHARED_HEAD_COUPLED_MARGIN_NECESSARY_CONDITION_ADJUDICATION"
+}
