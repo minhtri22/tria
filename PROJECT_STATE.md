@@ -1,5 +1,8 @@
 # TRIA — trạng thái CP194 (2026-12-14)
 
+> **CP199:** exact two-main-row certificates prove both sealed ACS V01 LPs infeasible; true nonlinear sign-preserving acquisition remains UNRESOLVED. 87 scientific IDs. Zero new LP or updates. [Report](TRIA_K3_ACS_V01_ENVELOPE_INFEASIBILITY_LOCALIZATION_SCIENTIFIC_LINEAGE_VI.md) · [CP199](checkpoints/CP199.json).
+
+
 > **CP198:** ACS preflight PASS_SCOPED, both LPs report numeric infeasibility, nonzero acquisition UNRESOLVED. 85 IDs. Source/receipts published; raw matrices and rosters locally pinned, external replica pending. [Report](TRIA_K3_ANCHOR_CORRECT_SUBDOMAIN_PRESERVATION_FEASIBILITY_V01_SCIENTIFIC_LINEAGE_VI.md) · [CP198](checkpoints/CP198.json).
 
 

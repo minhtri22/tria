@@ -1,0 +1,195 @@
+{
+  "checkpoint": 199,
+  "parent_checkpoint": 198,
+  "operation": "TRIA_K3_ACS_V01_ENVELOPE_INFEASIBILITY_LOCALIZATION",
+  "status": "EXACT_SEALED_LP_CONFLICT_LOCALIZED_BOTH_SEEDS",
+  "knowledge_ids": 87,
+  "new_ids": [
+    "ACS-K03",
+    "ACS-K04"
+  ],
+  "source_commit": "a6ec5ccc19b053bcc23f9543126611768d57e1c7",
+  "localization_event": 6956,
+  "certificate_event": 6958,
+  "technical_failed_events": [
+    6950,
+    6954
+  ],
+  "source_receipt_pins": {
+    "TRIA_K3_ACS_V01_ENVELOPE_INFEASIBILITY_LOCALIZATION.py": "3211247ba56fa4af7aea859bec5f737fcd31237b191482d968d4bae430308636",
+    "TRIA_K3_ACS_V01_EXACT_CONFLICT_CERTIFICATE.py": "55a2d87b93e8ee05eebd3ec4ae9c35e1142377cc8b4a6c608dede4bbd3e7e21c",
+    "diagnostics/TRIA_K3_ACS_V01_ENVELOPE_INFEASIBILITY_LOCALIZATION/terminal.json": "aab4ee3de3b71d595aacd3d66418bfa1a9bdcbbc633de50533eabfd57a6a0922",
+    "diagnostics/TRIA_K3_ACS_V01_ENVELOPE_INFEASIBILITY_LOCALIZATION/exact_conflict_certificate.json": "2ec82206234f71fa6762aa096c6569495d2fdbe117da467a9aab2294afb07225"
+  },
+  "results": {
+    "227": {
+      "acquisition_row": 13008,
+      "target_key": [
+        3,
+        2,
+        0,
+        3,
+        2
+      ],
+      "boundary_row": 39606,
+      "boundary_key": [
+        3,
+        2,
+        0,
+        3,
+        1
+      ],
+      "component": 1,
+      "exact_rhs": "-3541942932186899/36028797018963968",
+      "contradiction_gap": 0.09830866488055587,
+      "certificate_rows": 62,
+      "certificate_bounds": 131,
+      "direct_exact_conflicts": 12,
+      "boundary_count": 253,
+      "same_roles_conflicts": 1,
+      "historical_violations": {
+        "boundary": {
+          "count": 253,
+          "max": 0.11440932231963198,
+          "median": 0.016905991330215593,
+          "positive": 202,
+          "worst": {
+            "component": 1,
+            "key": [
+              3,
+              0,
+              1,
+              3,
+              1
+            ],
+            "row": 36315
+          }
+        },
+        "interior": {
+          "count": 236,
+          "max": 0.044298550661993744,
+          "median": -0.25603025313809247,
+          "positive": 2,
+          "worst": {
+            "component": 1,
+            "key": [
+              0,
+              1,
+              2,
+              2,
+              0
+            ],
+            "row": 16724
+          }
+        },
+        "whole": {
+          "count": 1166,
+          "max": 0.009195419473984388,
+          "median": -2.5393542613264,
+          "positive": 4,
+          "worst": {
+            "component": 0,
+            "key": [
+              0,
+              2,
+              1,
+              3,
+              2
+            ],
+            "row": 19116
+          }
+        }
+      }
+    },
+    "349": {
+      "acquisition_row": 15712,
+      "target_key": [
+        3,
+        3,
+        0,
+        2,
+        3
+      ],
+      "boundary_row": 45111,
+      "boundary_key": [
+        3,
+        3,
+        0,
+        1,
+        3
+      ],
+      "component": 1,
+      "exact_rhs": "-5623592653047753/18014398509481984",
+      "contradiction_gap": 0.31217210222632424,
+      "certificate_rows": 94,
+      "certificate_bounds": 147,
+      "direct_exact_conflicts": 24,
+      "boundary_count": 294,
+      "same_roles_conflicts": 2,
+      "historical_violations": {
+        "boundary": {
+          "count": 294,
+          "max": 0.4139802289405953,
+          "median": 0.04066418697871005,
+          "positive": 161,
+          "worst": {
+            "component": 1,
+            "key": [
+              2,
+              1,
+              0,
+              3,
+              2
+            ],
+            "row": 34013
+          }
+        },
+        "interior": {
+          "count": 335,
+          "max": -0.0863952069325317,
+          "median": -1.362236483009247,
+          "positive": 0,
+          "worst": {
+            "component": 1,
+            "key": [
+              0,
+              0,
+              1,
+              1,
+              0
+            ],
+            "row": 16085
+          }
+        },
+        "whole": {
+          "count": 1128,
+          "max": 0.25841018987075143,
+          "median": -4.584123657712665,
+          "positive": 9,
+          "worst": {
+            "component": 1,
+            "key": [
+              1,
+              3,
+              2,
+              2,
+              0
+            ],
+            "row": 30966
+          }
+        }
+      }
+    }
+  },
+  "base_matrix_exact": true,
+  "exact_infeasibility_witness": true,
+  "nonlinear_sign_preservation_feasibility": "UNRESOLVED",
+  "LP": 0,
+  "model_calls": 0,
+  "observer_reads": 0,
+  "candidates": 0,
+  "updates": 0,
+  "raw_CP198_external_replica": false,
+  "scientific_execution_admission": false,
+  "next": "TRIA_K3_ACS_POINTWISE_SIGN_PRESERVATION_ENVELOPE_DESIGN"
+}

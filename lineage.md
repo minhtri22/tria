@@ -452,3 +452,16 @@ Nguồn: [TRIA_K3_ANCHOR_CORRECT_SUBDOMAIN_PRESERVATION_FEASIBILITY_V01_SCIENTIF
 
   > ACS-K02 — UNRESOLVED: With fixed CP192 anchors, acquisition targets, caps and original K1/K2/fit/CE matrix, adding the ACS V01 uniform sufficient-envelope obligations yields HiGHS numeric infeasible status on both one-shot LPs within the 10s per-seed budgets. No nonzero candidate obtained, no weight update or observer execution. This does not prove actual sign-preservation infeasibility or architecture incapacity; no exact infeasibility witness was obtained. Uniform nonnegative increment on the entire boundary-touching region may be stronger than necessary.
 
+
+## ACS-K03 – ACS-K04
+
+Nguồn: [TRIA_K3_ACS_V01_ENVELOPE_INFEASIBILITY_LOCALIZATION_SCIENTIFIC_LINEAGE_VI.md](TRIA_K3_ACS_V01_ENVELOPE_INFEASIBILITY_LOCALIZATION_SCIENTIFIC_LINEAGE_VI.md) · tích lũy 87/87.
+
+- **[ACS-K03](TRIA_K3_ACS_V01_ENVELOPE_INFEASIBILITY_LOCALIZATION_SCIENTIFIC_LINEAGE_VI.md#L40)**
+
+  > ACS-K03 — FAIL_SCOPED: For the two sealed CP198 ACS V01 LP matrices, exact binary-rational row combinations establish infeasibility independently of HiGHS. Each certificate uses one inherited acquisition row, one opposite-label boundary-touching ACS main row of the same q and ordered roles, and only absolute-displacement epigraph rows and nonnegative-variable bounds. All column coefficients cancel exactly and the RHS is strictly negative. Twelve S227 and twenty-four S349 boundary rows individually yield such direct conflicts with the fixed target under the checked certificate construction. This proves contradiction in the sufficient-envelope formulation, not infeasibility of true pointwise sign preservation, the nonlinear model or a different envelope.
+
+- **[ACS-K04](TRIA_K3_ACS_V01_ENVELOPE_INFEASIBILITY_LOCALIZATION_SCIENTIFIC_LINEAGE_VI.md#L41)**
+
+  > ACS-K04 — PASS_SCOPED: Exact inherited CP192 sparse block, RHS, variable bounds and objective are unchanged in both CP198 matrices. Read-only extension of the sealed CP192 LP solution with minimal new hinge auxiliaries violates 202/253 and 161/294 boundary-region main rows at tolerance 1e-8; whole-positive violations 4/1166 and 9/1128, partial interior violations 2/236 and 0/335. The historical local acquisition solution fails predominantly the new uniform boundary increment requirements. This is a scoped historical-direction diagnostic, not a count of actual sign losses or proof that removing these rows suffices.
+
