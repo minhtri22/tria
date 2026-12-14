@@ -1,0 +1,126 @@
+{
+  "records": [
+    {
+      "path": "TRIA_K3_CURVATURE_AWARE_MULTI_STEP_TRANSFER_SCIENTIFIC_LINEAGE_V01_VI.md",
+      "sha256": "28670ca91880c3c6a6165be3cc1c829a52535dfcc5b4110e431c99434c932072",
+      "entries": [
+        {
+          "id": "CMT-K01",
+          "line": 15,
+          "text": "CMT-K01 — PASS_SCOPED: Repeated curvature-aware optimization gives 14/14 positive rounded certificates and actual fit gains, no checked envelope breach; observer CE decreases on both trajectories, reference retained at every state. Does not certify unseen inputs."
+        },
+        {
+          "id": "CMT-K02",
+          "line": 16,
+          "text": "CMT-K02 — FAIL_SCOPED: Full K1/K2 preservation on fresh observer across both trajectories fails at S349 W6 despite complete reference preservation and valid reference bound. Failure is strict margin, not wrong-label evidence."
+        },
+        {
+          "id": "CMT-K03",
+          "line": 17,
+          "text": "CMT-K03 — FAIL_SCOPED: Joint K3 acquisition under locked overall/per-q/relative improvement contract not established within bounded run. S227 completed horizon; S349 stopped at next-anchor numerical gate and independent observer retention failure. CE improvement alone insufficient. 63+3=66 IDs."
+        }
+      ]
+    },
+    {
+      "path": "TRIA_K3_CURVATURE_AWARE_OBJECTIVE_FEASIBILITY_SCIENTIFIC_LINEAGE_V01_VI.md",
+      "sha256": "940ce65ef2392a51ab800592c89d12cf1ed751067c167af3880d2b872afd3091",
+      "entries": [
+        {
+          "id": "COF-K01",
+          "line": 15,
+          "text": "COF-K01 — PASS_SCOPED: At both exact stopped CP171 anchors, the CP174 curvature-aware objective yields a positive post-round gain certificate and a nonzero actual CE-improving direction, improves fresh K3 observer CE, preserves K1/K2, and uses no added model parameters. This resolves local feasibility at those anchors, not complete acquisition."
+        },
+        {
+          "id": "COF-K02",
+          "line": 16,
+          "text": "COF-K02 — PASS_SCOPED: The combined signed margin envelope and CE secant epigraph lower gain bound agrees with both historical rejected fit controls and both new finite candidates in the tested scope; actual gains exceed new certificates and no measured margin/route bound breach. Numerical scoped witness, not formal FP64 certificate or all-input guarantee."
+        }
+      ]
+    },
+    {
+      "path": "TRIA_K3_DIRECTION_NONLINEAR_RESIDUAL_LOCALIZATION_SCIENTIFIC_LINEAGE_V01_VI.md",
+      "sha256": "afe11f7bc409a0a62c4801c46e584074043fce9b544f9a3dfb02dfccc5118255",
+      "entries": [
+        {
+          "id": "NRL-K01",
+          "line": 13,
+          "text": "- NRL-K01 — PASS_SCOPED: sai lệch phi tuyến làm mất biên chức năng của S227 LP được định vị đại số đến hạng tử chuyển trạng thái ReLU là thành phần âm trội trong cả tám dòng q2; reference/observer khớp khóa ngữ nghĩa, không lỗi nhãn hay route. Không phải xác lập nhân quả bằng can thiệp hoặc chứng minh cần thay kiến trúc."
+        },
+        {
+          "id": "NRL-K02",
+          "line": 14,
+          "text": "- NRL-K02 — PASS_SCOPED: sự xuất hiện chuyển trạng thái ReLU không đủ để suy ra mất bảo toàn chức năng; S349 có 193/768 reference rows với flip, 33/192 q2, song toàn bộ reference và observer đạt. Cần xét phần dư có dấu tương đối với biên dự trữ. Giới hạn hai anchor, một LP full candidate mỗi seed."
+        }
+      ]
+    },
+    {
+      "path": "TRIA_K3_DOMAIN_AWARE_ACQUISITION_OBJECTIVE_LOCALIZATION_SCIENTIFIC_LINEAGE_V01_VI.md",
+      "sha256": "b419d2e02f1a61904fd57bf61f8099affc2f72676ca6159ff66d06478c2b864f",
+      "entries": [
+        {
+          "id": "DAO-K01",
+          "line": 21,
+          "text": "DAO-K01 — PASS_SCOPED: CE gain and functional acquisition decouple on sealed K3 endpoints. CP182 S349 and CP178 W2->W6 net CE improvement dominated by still-wrong group while new wrong cases outnumber corrections; CE alone insufficient for functional acquisition."
+        },
+        {
+          "id": "DAO-K02",
+          "line": 22,
+          "text": "DAO-K02 — PASS_SCOPED: Recurring q/label/cell-specific tradeoff localized to q3 mixed-operand label0 loss and gains on q1 label0 and/or q3 label1. Paired route outputs unchanged; fit/observer tradeoffs and seen/unseen cells demonstrate scope beyond unseen-cell failure. No separate causal intervention. 70+2=72 IDs."
+        }
+      ]
+    },
+    {
+      "path": "TRIA_K3_FUNCTIONAL_ACQUISITION_OBJECTIVE_FEASIBILITY_SCIENTIFIC_LINEAGE_V01_VI.md",
+      "sha256": "77ff49631e8a14527c248c0b560a1060a5ff1833aa5baa629d7f060a40417a9e",
+      "entries": [
+        {
+          "id": "FAO-K01",
+          "line": 14,
+          "text": "FAO-K01 — PASS_SCOPED: Hard correct-fit sign floors plus one fixed nearest-margin target compatible with CP174 sparse CE objective and CP180 domain constraints; both exact CP182 anchors yield one additional correct fit case without losing any correct fit case, and positive CE gain."
+        },
+        {
+          "id": "FAO-K02",
+          "line": 15,
+          "text": "FAO-K02 — PASS_SCOPED: S227 demonstrates strict fresh observer functional transfer, eight corrected q2 cases with zero new wrong cases and retention preserved. Scoped to one seed and panel; not full acquisition."
+        },
+        {
+          "id": "FAO-K03",
+          "line": 16,
+          "text": "FAO-K03 — FAIL_SCOPED: Joint strict transfer criterion fails because S349 fit acquisition and valid K1/K2 domain protection still coexist with three net lost correct observer cases. Finite fit sign floors not sufficient for general K3 functional preservation. No causal proof of margin insufficiency alone and no architecture incapacity inference. 72+3=75 IDs."
+        }
+      ]
+    },
+    {
+      "path": "TRIA_K3_FUNCTIONAL_PRESERVING_DIRECTION_FEASIBILITY_SCIENTIFIC_LINEAGE_V01_VI.md",
+      "sha256": "c64a110845531537da3ed12bc31ddb4e5a8bc75f0176bc251bab492d766c8755",
+      "entries": [
+        {
+          "id": "DFE-K01",
+          "line": 23,
+          "text": "- DFE-K01 — PASS_SCOPED: ở cả hai anchor, bài toán LP cục bộ có nghiệm giảm CE bậc nhất và đáp ứng biên tuyến tính với caps Adam. Một witness phi tuyến cụ thể trên S349 giảm CE và tăng 14 dòng K3 đúng đồng thời bảo toàn 768/768 K1/K2 trên reference và observer. Đây là bằng chứng tồn tại hữu hạn, không chứng minh khả năng học liên tục."
+        },
+        {
+          "id": "DFE-K02",
+          "line": 24,
+          "text": "- DFE-K02 — FAIL_SCOPED: candidate LP full của S227 không đạt điều kiện bảo toàn margin thực tế dù đạt tuyến tính hóa và giảm CE. Tám dòng observer không đạt ngưỡng margin, min signed logit vẫn dương. Không suy ra mọi hướng cập nhật bất khả thi; cần định vị chênh lệch tuyến tính-phi tuyến trước khi thay đổi phương pháp."
+        }
+      ]
+    },
+    {
+      "path": "TRIA_K3_FUNCTIONAL_PRESERVING_TRANSFER_SCIENTIFIC_LINEAGE_V01_VI.md",
+      "sha256": "a651c894506d6656a4021ac5dbd83092e5db1e566476bc12dcc38e682084aeca",
+      "entries": [
+        {
+          "id": "FPT-K01",
+          "line": 18,
+          "text": "- FPT-K01 — PASS_SCOPED: gate tham chiếu bảo toàn K1/K2 trên panel observer mới tại cả năm mốc, cả hai seed. Không chứng minh bảo toàn tổng quát hay liên tục giữa các mốc."
+        },
+        {
+          "id": "FPT-K02",
+          "line": 19,
+          "text": "- FPT-K02 — FAIL_SCOPED: Adam với gate tỷ lệ cố định không đạt thu nhận K3 đồng thời bảo toàn K1/K2; 255/256 đề xuất abstain, mọi ứng viên bị loại do logit. Không suy ra phải đổi kiến trúc."
+        }
+      ]
+    }
+  ]
+}
