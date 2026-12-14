@@ -1,0 +1,424 @@
+# TRIA — Scientific lineage (recovery V01)
+
+80 định danh khoa học lịch sử; không đổi ID, nội dung hoặc phán quyết nguồn. Các trích dẫn nguyên văn giữ disposition lịch sử, kể cả các mục không có cột verdict riêng. Nguồn đầy đủ tại các báo cáo liên kết; giới hạn khoa học của báo cáo luôn áp dụng. Sau khi nghiệm thu, chỉ append thêm tri thức mới; không ghi đè mục cũ.
+
+## TRIA-K01 – TRIA-K10
+
+Nguồn: [MSSE_R1_R8_SCIENTIFIC_KNOWLEDGE_REGISTER_V01_VI.md](MSSE_R1_R8_SCIENTIFIC_KNOWLEDGE_REGISTER_V01_VI.md) · SHA-256 `6f2ad9e4f0ff8cac38c0b6c4c5449b09499e924c30f5381dd49659c2a3284fe0` · tích lũy 10/80.
+
+- **[TRIA-K01](MSSE_R1_R8_SCIENTIFIC_KNOWLEDGE_REGISTER_V01_VI.md#L8)**
+
+  > | TRIA-K01 | Loss giảm không đủ chứng minh học quy luật | R1 true/sham A +4.69 pp, B 0; NLL cả hai giảm | Một seed, exposure16; cần contrast và probe |
+
+- **[TRIA-K02](MSSE_R1_R8_SCIENTIFIC_KNOWLEDGE_REGISTER_V01_VI.md#L9)**
+
+  > | TRIA-K02 | Học giao thức đầu ra không đồng nghĩa học nội dung | R2 EOS100% cả6 arms, 0/3 full fit, true không vượt sham trên probe | Parity H4, một optimizer |
+
+- **[TRIA-K03](MSSE_R1_R8_SCIENTIFIC_KNOWLEDGE_REGISTER_V01_VI.md#L10)**
+
+  > | TRIA-K03 | A/B/C có thể học COPY và NOT một bit | R3 semantic gates, native COPY3/3 | Restricted khác native; context probes, không tổ hợp mới |
+
+- **[TRIA-K04](MSSE_R1_R8_SCIENTIFIC_KNOWLEDGE_REGISTER_V01_VI.md#L11)**
+
+  > | TRIA-K04 | A/B truy cập cả hai vị trí và học AND/OR | R4 19/30 semantic gates; A/B pass 4 nhiệm vụ ở cả hai objective | Majority baseline75%, kiểm intervention; không composition tổng quát |
+
+- **[TRIA-K05](MSSE_R1_R8_SCIENTIFIC_KNOWLEDGE_REGISTER_V01_VI.md#L12)**
+
+  > | TRIA-K05 | Loại nuisance biến thiên không đủ để C-binary học XOR ổn định theo lịch R5 | Fixed75% step48→50% step64; varying50% cuối | Khác token identity/diversity |
+
+- **[TRIA-K06](MSSE_R1_R8_SCIENTIFIC_KNOWLEDGE_REGISTER_V01_VI.md#L13)**
+
+  > | TRIA-K06 | Context invariance có thể đồng thời mất phân biệt nhãn | R5 spread1.776540→0.007380; interaction L2 11.154621→0.000552; 50% cuối | Query/logit cụ thể, không root cause |
+
+- **[TRIA-K07](MSSE_R1_R8_SCIENTIFIC_KNOWLEDGE_REGISTER_V01_VI.md#L14)**
+
+  > | TRIA-K07 | C-binary có thể học đủ XOR cố định; full truth-table batch tạo lợi thế seed1729 không tăng parameters | R6 full100% step48/64, min margin4.823593, NLL0.005338, axis100%; mini50% cuối exact replay | Existence witness, train fit, seed203 không xác nhận |
+
+- **[TRIA-K08](MSSE_R1_R8_SCIENTIFIC_KNOWLEDGE_REGISTER_V01_VI.md#L15)**
+
+  > | TRIA-K08 | Batch balance không đủ cho seed-stable learning; gradient agreement/cancellation không đủ cho nghiệm đúng | R6 seed203 full75% cuối; mini100% step32/48→75%; mini cuối R_g0.977534, 3/4 dot âm; seed1729 full0/6 pair âm cuối | Descriptive checkpoint gradients, không mediation hay nguyên nhân duy nhất |
+
+- **[TRIA-K09](MSSE_R1_R8_SCIENTIFIC_KNOWLEDGE_REGISTER_V01_VI.md#L34)**
+
+  > | TRIA-K09 | Giảm peak LR từ 0.001 xuống 0.0005 với balanced full truth-table batch giúp cả hai seed đạt fixed XOR tại gate 48/64, nhưng không đủ cho continuous retention | R7 seed1729/203 100% step48/64, min margins cuối 1.153582/2.023252; mất nghiệm đúng ở các update giữa gate, 0/2 continuous 48–64; đúng từ55–64 | Hai seed, 4 known patterns, restricted binary; không chứng minh context invariance, native generation hoặc generalization; không kết luận LR tối ưu phổ quát |
+
+- **[TRIA-K10](MSSE_R1_R8_SCIENTIFIC_KNOWLEDGE_REGISTER_V01_VI.md#L43)**
+
+  > | TRIA-K10 | Khả năng đạt nghiệm XOR đúng trên context chưa gặp không đồng nghĩa với khả năng duy trì nghiệm ổn định. | R8 C-binary, seed203 đạt 16/16 tại 55,56,60,61,62; margin>=0.05 tại56,60,61,62. Seed1729 không có full16/16; cả hai không đạt gate checkpoint48/64 và retention48..64. | Hai seed, bốn context được xác định, all logical patterns đã train, restricted binary, 64 updates/seed; context identity/diversity/order cùng thay đổi. Không chứng minh root cause, general reasoning, native generation hoặc transfer. |
+
+## S3-K01 – S3-K07
+
+Nguồn: [TRIA_S3_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md](TRIA_S3_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md) · SHA-256 `409a50eeae4c538139177496f26b42638d4c57ee3d573ab002c19fffe2ef8aa9` · tích lũy 17/80.
+
+- **[S3-K01](TRIA_S3_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md#L30)**
+
+  > | S3-K01 | CONFIRMED | Neither M0 nor M1 meets joint V03 competence on either seed. |
+
+- **[S3-K02](TRIA_S3_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md#L31)**
+
+  > | S3-K02 | CONFIRMED | Three of four True/Sham pairs reach attribution A; learning signal is not target operator competence. |
+
+- **[S3-K03](TRIA_S3_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md#L32)**
+
+  > | S3-K03 | CONFIRMED | The three A-positive arms exhibit exact OR rather than XOR on all 16 layouts at W64. This is an observed input/output mapping, not proof of an internal OR circuit. |
+
+- **[S3-K04](TRIA_S3_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md#L33)**
+
+  > | S3-K04 | CONFIRMED | Both M0 seeds exhibit exact OR throughout W48–W64 (17/17 states each). No True arm has a fully correct XOR64 state over W0–W64. |
+
+- **[S3-K05](TRIA_S3_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md#L34)**
+
+  > | S3-K05 | CONFIRMED | M0 AND 64/64 coexists with COPY-L 48/64, COPY-R 48/64 and XOR 48/64 in both seeds. Role-specific failure and XOR failure coexist; causal mediation not established. |
+
+- **[S3-K06](TRIA_S3_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md#L35)**
+
+  > | S3-K06 | CONFIRMED_DIAGNOSTIC | 10240 native first-token evaluations, 543 valid answer tokens, 530 correct first answers, 0 correct EOS, 0 full native exact. Native diagnostic is outside the primary V03 decision; not a trained native-objective failure. |
+
+- **[S3-K07](TRIA_S3_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md#L36)**
+
+  > | S3-K07 | NOT_ESTABLISHED | M1 does not establish a solution to M0 limitations, necessity, superiority or a preferred architecture under this test. |
+
+## PR03-K01 – PR03-K06
+
+Nguồn: [TRIA_PR03_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md](TRIA_PR03_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md) · SHA-256 `88eefb63eefeaed089b3c9b8aef2bede6ecd48d6b5f799cdf0b2530d8b9c412c` · tích lũy 23/80.
+
+- **[PR03-K01](TRIA_PR03_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md#L15)**
+
+  > | PR03-K01 | PASS_SCOPED | 0/4,480 complete XOR quartets correct under sign-only scoring (tie 0); none meet all four margin constraints. Observed failure occurs already at each individual layout/state, not merely in global aggregation. |
+
+- **[PR03-K02](TRIA_PR03_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md#L16)**
+
+  > | PR03-K02 | PASS_SCOPED | Necessary output interaction bound d<=-4gamma met in 1,767/4,160 True quartets and 0/320 Sham, with zero correct XOR quartets. Absence of nonlinear output interaction is contradicted as the explanation for W64 OR in three True arms. Output decomposition is descriptive, not internal circuit identification. |
+
+- **[PR03-K03](TRIA_PR03_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md#L17)**
+
+  > | PR03-K03 | PASS_SCOPED | All 48 terminal OR quartets meet 00/01/10 constraints and violate 11; conditional gap m11+gamma spans 1.205872..1.601797. Reducing d with a,b,c fixed is an algebraic counterfactual only, not an authorized parameter intervention or evidence of independent controllability. |
+
+- **[PR03-K04](TRIA_PR03_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md#L18)**
+
+  > | PR03-K04 | PASS_SCOPED | M1 seed203 W64 constant zero: 00/11 satisfy and 01/10 violate all 16 layout margin constraints. Different observed failure mode, not proof of different root cause. |
+
+- **[PR03-K05](TRIA_PR03_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md#L19)**
+
+  > | PR03-K05 | PASS_SCOPED | All four True arms preserve predicted XOR label across 480/480 layout edges at W64; correct endpoints 360/480 for three arms and 240/480 for one. COPY AND/OR substitution 32/32, 30/32, 25/32 for the three OR arms; constant zero for M1 seed203. Neither output invariance nor symmetric behavior establishes internal role information loss. |
+
+- **[PR03-K06](TRIA_PR03_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md#L20)**
+
+  > | PR03-K06 | PASS_SCOPED | Retention-only explanation requiring a previously correct observed XOR is refuted on recorded S3 states (0/260 True full XOR panel hits and no correct local quartet). Unobserved sub-update states and broader retention hypotheses not adjudicated; H1-H4 causal root unresolved. |
+
+## JC01-K01 – JC01-K03
+
+Nguồn: [TRIA_JC01_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md](TRIA_JC01_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md) · SHA-256 `4513a0dcfb48b9d6bf6a8e43b5e481618b073d93c7f8edc597ccf366e6247f8c` · tích lũy 26/80.
+
+- **[JC01-K01](TRIA_JC01_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md#L36)**
+
+  > | JC01-K01 | FAIL_SCOPED | The preregistered material acquisition advantage of this protected-constraint policy C over B is not supported on the exact finite affine roster. Delta per geometry (both mirrored starts) +1/+3/0 for rho=0/-.60/-.96. Two of four negative cases win and sum gain six; both primary acquisition gates fail. No general claim that all constraint-aware updates fail, no monotonic benefit with stronger negative coupling established. |
+
+- **[JC01-K02](TRIA_JC01_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md#L37)**
+
+  > | JC01-K02 | PASS_SCOPED | Both policies attain joint margin competence in all six respective cases, 12/12 total, no censored arms or observed post-acquisition joint relapse. All 12 satisfy W48..W64 retention with nonzero actual updates, approximately 3.2 total path length each. Retention gate cannot distinguish B and C in this roster. For C, protection is imposed by the rule and analytically guaranteed under its contract, not independent evidence of a learned stability mechanism. |
+
+- **[JC01-K03](TRIA_JC01_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md#L38)**
+
+  > | JC01-K03 | PASS_SCOPED | Strict preservation of each already-satisfied constraint is not necessary for eventual joint acquisition on this finite affine roster. G96 B loses the initially satisfied margin on its first update (.055 to .03892730455) while C preserves it (.0500000001); violated margin improvement B .0286867408 vs C .0187298240, yet both hit W22 and retain. Both mirrored cases show the same qualitative result. C has zero threshold breaches across its six arms; B has one breach in each G96 arm. This is a scoped observation of the protection/progress tradeoff, not proof that allowing violations causes faster acquisition, or an identification of a neural mechanism. First-step localization is posthoc descriptive, not a new prereg gate. |
+
+## PPB-K01 – PPB-K04
+
+Nguồn: [TRIA_PPB_A001_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md](TRIA_PPB_A001_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md) · SHA-256 `7696eb5cc8270cca98bb64ffe0f5890dc1bc3378042373bc6c9d39684f303cb8` · tích lũy 30/80.
+
+- **[PPB-K01](TRIA_PPB_A001_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md#L11)**
+
+  > | PPB-K01 | UNRESOLVED | PB-H1 yêu cầu cả hai seed cố định có fork đủ điều kiện. Seed 203 đạt 5/5 gate ở cả ngưỡng danh định và hai mức kiểm tra độ nhạy. Seed 1729 không đủ điều kiện ở cả bốn mốc W8, W16, W24 và W32, nên không có nhánh P. Đây là kết quả của phép so sánh có điều kiện riêng của PPB. JC01-K01 xét một dự đoán khác trên bộ ca affine. |
+
+- **[PPB-K02](TRIA_PPB_A001_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md#L12)**
+
+  > | PPB-K02 | PASS_SCOPED | Tại fork neural duy nhất đủ điều kiện, seed 203, B vi phạm ngưỡng của tập được bảo vệ ở W1, phục hồi ở W2, đạt joint TRAIN margin ở W7 và kết thúc đúng 8/8. P không đạt joint margin đến hết W16 và kết thúc 7/8. Phần bổ sung là quan sát phục hồi trong một fork neural cùng gốc, dùng chung trạng thái optimizer và RNG sau bước B. TRIA-K07 đã ghi nhận khả năng học XOR và JC01-K03 đã ghi nhận phục hồi trong ca affine. Phép đối chiếu PPB xác lập hiệu ứng cục bộ của thay thế tham số trong fork này. Tác động riêng của việc cho phép vi phạm ngưỡng vẫn chưa được xác định. |
+
+- **[PPB-K03](TRIA_PPB_A001_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md#L13)**
+
+  > | PPB-K03 | FAIL_SCOPED | Cả hai nhánh trượt tiêu chí duy trì joint TRAIN margin liên tục W12–W16. B duy trì tập được bảo vệ trong cửa sổ này nhưng mất joint margin ở W14. P có debt bằng 0 ở W1 rồi vi phạm ngưỡng của tập được bảo vệ từ W4. Phần bổ sung so với TRIA-K09/K10 là quan sát trực tiếp sự tách biệt giữa bảo vệ một tập con và duy trì chuẩn trên toàn bộ TRAIN trong cùng fork. FAIL_SCOPED áp dụng cho endpoint retention. |
+
+- **[PPB-K04](TRIA_PPB_A001_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md#L14)**
+
+  > | PPB-K04 | UNRESOLVED | Trong 592 dòng PROBE offline trên 74 trạng thái đã lưu, không panel nào đạt joint margin tại gamma=0.05. Seed 1729 đúng theo dấu 8/8 duy nhất ở prefix W18, với margin nhỏ nhất 0.0320830941. B và P kết thúc lần lượt 3/8 và 1/8. Phần bổ sung so với TRIA-K10 là kết quả PROBE của chính quỹ đạo PPB trên hai context đã biết 01/10. Bằng chứng về khái quát hóa vẫn chưa được xác lập. |
+
+## JCL-K01 – JCL-K03
+
+Nguồn: [TRIA_JCL_A001_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md](TRIA_JCL_A001_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md) · SHA-256 `4f3b8007b70882d72e42728072a4d874ff4a62d5df9612bc27ac80fdb6e1ad78` · tích lũy 33/80.
+
+- **[JCL-K01](TRIA_JCL_A001_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md#L9)**
+
+  > | JCL-K01 | FAIL_SCOPED | Thay mean CE bằng smooth worst-row CE tại mọi update với T=0.25 không đủ thiết lập đồng thời P0 và P1 trên roster neural hữu hạn đã kiểm tra. Acquisition đúng hạn A0/2 J1/2, continuous retention A0/2 J0/2, joint A0/2 J0/2. JCL-H1 FAIL_SCOPED theo preregistration, không phải UNRESOLVED hay lỗi vận hành. Phần mới so với TRIA-K08/K09, JC01-K01, PPB-K01 là đối chiếu tổng hợp loss phi tuyến xuyên suốt quỹ đạo neural, không phải batch/LR, bảo vệ affine hay thay thế tham số một bước tại fork. Không kết luận mọi worst-case objective thất bại, mean CE vượt trội tổng quát, hay suy rộng sang temperature/optimizer khác. |
+
+- **[JCL-K02](TRIA_JCL_A001_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md#L10)**
+
+  > | JCL-K02 | PASS_SCOPED | Trong cặp seed203 cùng W0, J đạt joint margin W33, A W56, sớm hơn 23 updates; J chỉ có một trạng thái quan sát đạt chuẩn, mất tại W34 và không phục hồi; A có năm trạng thái đạt chuẩn W56,61,62,63,64, mất tại W57 rồi phục hồi W61. W64 J7/8 min margin -0.3773968518, A8/8 min margin 1.2458748221. Cả hai trượt continuous retention đã đăng ký. Bổ sung đối chiếu objective trên toàn quỹ đạo so với TRIA-K07/K09/K10 và PPB-K02/K03. Dùng số trạng thái quan sát đạt chuẩn ít hơn, không suy diễn thời lượng ổn định liên tục ngoài các trạng thái đã lưu; không chứng minh đánh đổi tất yếu acquisition/retention hoặc mediator gradient riêng. Seed1729 cả hai không có joint hit, không gọi đó đơn thuần là quên kiến thức. |
+
+- **[JCL-K03](TRIA_JCL_A001_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md#L11)**
+
+  > | JCL-K03 | PASS_SCOPED — DESCRIPTIVE | T11-00 (context11, bits00, gold0) là mẫu duy nhất sai nhãn tại W64 trong 1729/A,1729/J,203/J; đúng trong 203/A. Signed margins cuối tương ứng -0.1014119610,-1.1917484999,-0.3773968518,+3.5163919926. Hệ số tổng hợp loss trung bình A=.125, J1729=.1520112005, J203=.1625007337; J đạt trọng số lớn nhất trong roster tại 12/64 và 20/64 updates, cực đại .8674577475 và .7021670341. Quan sát mới so với PR03-K03/K04, TRIA-K08 là sự đồng tồn tại giữa lỗi endpoint của mẫu cụ thể và lịch sử trọng số loss trong đối chiếu objective thực tế. Không đồng nhất loss weight với gradient norm/alignment, credit assignment hay tác động AdamW; không xác lập nguyên nhân context/representation/routing hoặc bất khả học. Mẫu duy nhất sai nhãn không có nghĩa mọi mẫu khác đạt margin .05. |
+
+## CCC-A001-K01 – FBS-A001-K01
+
+Nguồn: [TRIA_ICC_CCC_A001_FBS_A001_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md](TRIA_ICC_CCC_A001_FBS_A001_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md) · SHA-256 `63e8c34578d7e3bd9f33e9e8c325ac3961699fc4e191b310db54feb6544c96ed` · tích lũy 38/80.
+
+- **[CCC-A001-K01](TRIA_ICC_CCC_A001_FBS_A001_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md#L10)**
+
+  > | CCC-A001-K01 | FAIL_SCOPED | Strict sequential sufficiency (H-ACC-01) failed on B306, one fixed assignment, three seeds, two exposure schedules, 1,000 Adam updates per trajectory, identical paired W0, no explicit old-group replay in S phase 2, continuous optimizer state. S 0/3 versus I 3/3 at gamma 0.04999/0.05/0.05001. S113 never formed K1 joint competence (W500 240/256); S227/S349 formed K1 and subsequently lost it before acquiring K2. All S zero joint states in 1,001 observations. Failure is scientific, not technical; not universal impossibility of sequential learning or proof that replay is necessary. |
+
+- **[CCC-A001-K02](TRIA_ICC_CCC_A001_FBS_A001_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md#L11)**
+
+  > | CCC-A001-K02 | PASS_SCOPED | Interleaved exposure suffices in this assignment/architecture/budget: 3/3 seeds, final TRAIN 512/512, TEST 256/256, routes 64/64, contrasts 1,152/1,152, H/S composition 21,504/21,504 per interface. First joint W107/107/102 and 894/894/899 successive qualifying observed states through W1000, no relapse, positive late updates. This is continued old-group access, not autonomous strict sequential accumulation. TEST only W0/W500/W1000; no unsampled held-out retention claim. CCC-A001-K05 MERGED_INTO_K02; no sixth ID. |
+
+- **[CCC-A001-K03](TRIA_ICC_CCC_A001_FBS_A001_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md#L12)**
+
+  > | CCC-A001-K03 | PASS_SCOPED | Observational temporal localization: S227/S349 K1 256/256 at W500, min margins +6.302641546/+5.911796913; first loss W508→509 q0 (32 rows) and W509→510 q1 (4 rows), all ordered operands (1,0); 9/501 and 10/501 phase-2 qualifying states; K2 first group hit W526/W544; end K2 256/256 each and K1 192/256, 140/256. Discrete routing correct on the loss transitions and final route 64/64 despite old errors. Continuous routing changes; discrete routing sign failure is insufficient as an explanation here. K03 is observation, not block-intervention causality; no gradient/Adam attribution. |
+
+- **[CCC-A001-K04](TRIA_ICC_CCC_A001_FBS_A001_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md#L13)**
+
+  > | CCC-A001-K04 | PASS_SCOPED | Observational composition loss in the two eligible S trajectories: K1 H/S 1,792/1,792 per interface at W500; W1000 old-only depth-3 H 420/1,024 and 164/1,024; S 444/1,024 and 188/1,024. K2-only H/S 1,792/1,792 per interface at W1000; mixed depth-3 3,983/6,144 and 2,574/6,144. Loss of old composition coexists with new composition. Atomic errors can propagate; no independent composition-specific forgetting mechanism or continuous composition-retention claim. |
+
+- **[FBS-A001-K01](TRIA_ICC_CCC_A001_FBS_A001_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md#L14)**
+
+  > | FBS-A001-K01 | PASS_SCOPED | CONDITIONAL_C_SUFFICIENCY on B306 at S227 W508→509 and S349 W509→510, locked TRAIN roster, all three gamma thresholds. Factorial frozen states F00(R−,C−) and F10(R+,C−) pass K1; F01(R−,C+) and F11(R+,C+) fail. C={M,b,V,d}, 290 parameters; R=16, not A562 block C. F01 reproduces precisely 36/36 first-loss witnesses (32+4), no other K1 failure; F10 restores 36/36 and K1 256/256 per seed. Every corner route-correct 512/512, zero ties. Changing R alone with old C does not cross threshold, but R reduces witness margins; interaction positive on all 36. Every corner fails joint K2, so restoring C is not a demonstrated simultaneous acquisition/retention remedy. Only local conditional block sufficiency established; no attribution to individual M,b,V,d, gradients, Adam history, freezing during training, arbitrary seeds/rosters, TEST, composition, other architectures or general learning dynamics. |
+
+## FCP01-K01 – FCP01-K03
+
+Nguồn: [TRIA_FCP01_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md](TRIA_FCP01_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md) · SHA-256 `e87f7266a8d797f0ccea7e4f8d3e0d4970f2b1c89a8f9a682e9f0a1ad34a0707` · tích lũy 41/80.
+
+- **[FCP01-K01](TRIA_FCP01_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md#L8)**
+
+  > | FCP01-K01 | PASS_SCOPED | Q-E: finite local functional-preserving endpoint exists at both frozen B306 anchors S227 W508 and S349 W509, within exact retrospective L1/Linf caps from historical successor, fixed roster and G01–G03 at gamma 0.04999/0.05/0.05001. 10/14 registered candidates robust, H alone witnesses both. Observed CCC forgetting is not inevitable local infeasibility at these anchors; no connected trajectory, complete K2 acquisition, generalization or universal existence. |
+
+- **[FCP01-K02](TRIA_FCP01_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md#L9)**
+
+  > | FCP01-K02 | PASS_SCOPED | Q-S: N K2-only and O direct-K1 oracle registered two-phase LP procedures each construct at least one robust endpoint per anchor, under trusted procedural separation and external scoring. N half scale preserves K1 256/256 at both anchors, with minimum K2 margin gains +0.682683711048/+1.324997652036; O half scale also passes both. N receives no direct K1 rows, but theta0 and retrospective caps carry historical information; no autonomous prospective update selection or OS isolation claim. |
+
+- **[FCP01-K03](TRIA_FCP01_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md#L10)**
+
+  > | FCP01-K03 | PASS_SCOPED observational comparison | Q-I: matched N/O both succeed at anchor level; N 2/4, O 3/4 candidate witnesses. Full N fails G01 both anchors; full O passes seed227 but at seed349 fails G03 with 11 K2 preservation implications FALSE at all gamma despite 256/256 K1. Both half-scale arms pass both anchors. Scale and direct K1 constraints affect finite endpoint outcomes; direct K1 input not necessary for success of this specific registered search, no general necessity, superiority, statistical or causal mediation inference. |
+
+## FCP02-K01 – FCP02-K03
+
+Nguồn: [TRIA_FCP02_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md](TRIA_FCP02_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md) · SHA-256 `468c84e7c365dde48cfa16c78c37ba67d0af3488ef93096b06ec344eac80dfbd` · tích lũy 44/80.
+
+- **[FCP02-K01](TRIA_FCP02_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md#L20)**
+
+  > | FCP02-K01 | PASS_SCOPED | At two fixed eligible historical W500 B306 states (S227 and S349), a K2-current-only external two-phase LP procedure using prospective caps generated nonzero function-preserving candidates at both registered scales. Four of four robust witnesses satisfy G01–G03 at all three gamma values; all K1 panels 256/256. This extends FCP01-K01/K02 by eliminating historical successor-derived caps from the selector; not a proof of LP superiority over plain gradient, universal feasibility, or multi-step retention. |
+
+- **[FCP02-K02](TRIA_FCP02_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md#L21)**
+
+  > | FCP02-K02 | PASS_SCOPED | With information cutoff simulated at W500, K2-only fixed selection rule chose full at both anchors without direct K1 rows or historical successor input; selections sealed before K1 scoring under trusted procedural separation. R01 and R02 PASS_SCOPED. Selected minimum K2 margin gains +0.32511270248607005/+0.38756242626622495, K1 minimum margins +6.291676822298567/+5.700952417092549 and K1 correct 256/256 each. K2 correct 128/256 and 92/256; K2 minima remain negative. This is external rule-based single-step progress, not full acquisition, architecture-native autonomy, generalization, or continuous learning. |
+
+- **[FCP02-K03](TRIA_FCP02_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md#L22)**
+
+  > | FCP02-K03 | UNRESOLVED | Adaptive scale advantage NOT_ESTABLISHED (R03): fixed-full and fixed-half both pass both anchors, full chosen both times. Half gains +0.16272514883632283/+0.19387758649665088; exact full-minus-half gains +0.16238755364974722/+0.19368483976957407 exceed epsilon. Evidence resolution COMPLETE; no evidence of unique benefit of scale adaptation in this assay, no universal no-benefit claim, no missing-data or execution failure. |
+
+## SDR-K01 – SDR-K03
+
+Nguồn: [TRIA_SDR_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md](TRIA_SDR_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md) · SHA-256 `0a3006af59d981d9089f60f232e1036e950f0786aa55b8f3b46ffd835d2ad550` · tích lũy 47/80.
+
+- **[SDR-K01](TRIA_SDR_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md#L7)**
+
+  > | SDR-K01 | PASS_SCOPED | Frozen B306 feedback-only intervention: H and C 4096/4096 prefixes each on both selected seeds; S227 sigmoid 3629/4096, S349 sigmoid 4096/4096. BCF removes 467 failing S227 prefixes on this fixed new chain roster, without weight changes; no benefit in S349 accuracy established. Not a universal mechanism or necessity claim. |
+
+- **[SDR-K02](TRIA_SDR_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md#L8)**
+
+  > | SDR-K02 | PASS_SCOPED | Conditional invariant-tube construction from R/M/V and prior gamma=.04999 maintained all 8192 BCF pre/post tube and margin gates without ambiguity. Max errors 3.8484994915031436e-5 and 4.430748291403586e-6 below rho 1.6800730864416613e-4 and 3.4587513596773874e-5. Sufficient in this finite assay; real-arithmetic argument conditional on binary margin, not formal FP64 or universal depth certificate. |
+
+- **[SDR-K03](TRIA_SDR_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md#L9)**
+
+  > | SDR-K03 | PASS_SCOPED | Hard quantization is not necessary in this assay: BCF has zero saturated written outputs; distinct FP64 values by target 1233/1229 and 1068/959; each seed 626 interior dependency witnesses. Near-binary, no demonstration of richer continuous semantics, autonomy or transfer. |
+
+## KT-K01 – KT-K02
+
+Nguồn: [TRIA_KNOWLEDGE_TRANSFER_K3_SCIENTIFIC_LINEAGE_V01_VI.md](TRIA_KNOWLEDGE_TRANSFER_K3_SCIENTIFIC_LINEAGE_V01_VI.md) · SHA-256 `e417806b322237e08bdc874856c35ceb6c48571d595ff549f964963a7f868f7a` · tích lũy 49/80.
+
+- **[KT-K01](TRIA_KNOWLEDGE_TRANSFER_K3_SCIENTIFIC_LINEAGE_V01_VI.md#L34)**
+
+  > - **KT-K01.** Ở bước 128, khởi tạo kế thừa B306 vượt cả hai đối chứng về độ chính xác K3, nhưng cả hai seed đều không đạt ngưỡng học K3 đã định. Đây là lợi thế điểm hữu hạn ở endpoint và giới hạn về mức thu nhận của giao thức V01.
+
+- **[KT-K02](TRIA_KNOWLEDGE_TRANSFER_K3_SCIENTIFIC_LINEAGE_V01_VI.md#L35)**
+
+  > - **KT-K02.** Cả hai bản sao kế thừa đạt 768/768 trước cập nhật và đã mất bảo toàn ở mốc 8. Biên định tuyến vẫn dương trên mọi nhóm tại mọi mốc, trong khi các nhóm mất bảo toàn có biên logit âm. Phán quyết về bảo toàn áp dụng cho các mốc quan sát.
+
+## FPT-K01 – FPT-K02
+
+Nguồn: [TRIA_K3_FUNCTIONAL_PRESERVING_TRANSFER_SCIENTIFIC_LINEAGE_V01_VI.md](TRIA_K3_FUNCTIONAL_PRESERVING_TRANSFER_SCIENTIFIC_LINEAGE_V01_VI.md) · SHA-256 `a651c894506d6656a4021ac5dbd83092e5db1e566476bc12dcc38e682084aeca` · tích lũy 51/80.
+
+- **[FPT-K01](TRIA_K3_FUNCTIONAL_PRESERVING_TRANSFER_SCIENTIFIC_LINEAGE_V01_VI.md#L18)**
+
+  > - FPT-K01 — PASS_SCOPED: gate tham chiếu bảo toàn K1/K2 trên panel observer mới tại cả năm mốc, cả hai seed. Không chứng minh bảo toàn tổng quát hay liên tục giữa các mốc.
+
+- **[FPT-K02](TRIA_K3_FUNCTIONAL_PRESERVING_TRANSFER_SCIENTIFIC_LINEAGE_V01_VI.md#L19)**
+
+  > - FPT-K02 — FAIL_SCOPED: Adam với gate tỷ lệ cố định không đạt thu nhận K3 đồng thời bảo toàn K1/K2; 255/256 đề xuất abstain, mọi ứng viên bị loại do logit. Không suy ra phải đổi kiến trúc.
+
+## DFE-K01 – DFE-K02
+
+Nguồn: [TRIA_K3_FUNCTIONAL_PRESERVING_DIRECTION_FEASIBILITY_SCIENTIFIC_LINEAGE_V01_VI.md](TRIA_K3_FUNCTIONAL_PRESERVING_DIRECTION_FEASIBILITY_SCIENTIFIC_LINEAGE_V01_VI.md) · SHA-256 `c64a110845531537da3ed12bc31ddb4e5a8bc75f0176bc251bab492d766c8755` · tích lũy 53/80.
+
+- **[DFE-K01](TRIA_K3_FUNCTIONAL_PRESERVING_DIRECTION_FEASIBILITY_SCIENTIFIC_LINEAGE_V01_VI.md#L23)**
+
+  > - DFE-K01 — PASS_SCOPED: ở cả hai anchor, bài toán LP cục bộ có nghiệm giảm CE bậc nhất và đáp ứng biên tuyến tính với caps Adam. Một witness phi tuyến cụ thể trên S349 giảm CE và tăng 14 dòng K3 đúng đồng thời bảo toàn 768/768 K1/K2 trên reference và observer. Đây là bằng chứng tồn tại hữu hạn, không chứng minh khả năng học liên tục.
+
+- **[DFE-K02](TRIA_K3_FUNCTIONAL_PRESERVING_DIRECTION_FEASIBILITY_SCIENTIFIC_LINEAGE_V01_VI.md#L24)**
+
+  > - DFE-K02 — FAIL_SCOPED: candidate LP full của S227 không đạt điều kiện bảo toàn margin thực tế dù đạt tuyến tính hóa và giảm CE. Tám dòng observer không đạt ngưỡng margin, min signed logit vẫn dương. Không suy ra mọi hướng cập nhật bất khả thi; cần định vị chênh lệch tuyến tính-phi tuyến trước khi thay đổi phương pháp.
+
+## NRL-K01 – NRL-K02
+
+Nguồn: [TRIA_K3_DIRECTION_NONLINEAR_RESIDUAL_LOCALIZATION_SCIENTIFIC_LINEAGE_V01_VI.md](TRIA_K3_DIRECTION_NONLINEAR_RESIDUAL_LOCALIZATION_SCIENTIFIC_LINEAGE_V01_VI.md) · SHA-256 `afe11f7bc409a0a62c4801c46e584074043fce9b544f9a3dfb02dfccc5118255` · tích lũy 55/80.
+
+- **[NRL-K01](TRIA_K3_DIRECTION_NONLINEAR_RESIDUAL_LOCALIZATION_SCIENTIFIC_LINEAGE_V01_VI.md#L13)**
+
+  > - NRL-K01 — PASS_SCOPED: sai lệch phi tuyến làm mất biên chức năng của S227 LP được định vị đại số đến hạng tử chuyển trạng thái ReLU là thành phần âm trội trong cả tám dòng q2; reference/observer khớp khóa ngữ nghĩa, không lỗi nhãn hay route. Không phải xác lập nhân quả bằng can thiệp hoặc chứng minh cần thay kiến trúc.
+
+- **[NRL-K02](TRIA_K3_DIRECTION_NONLINEAR_RESIDUAL_LOCALIZATION_SCIENTIFIC_LINEAGE_V01_VI.md#L14)**
+
+  > - NRL-K02 — PASS_SCOPED: sự xuất hiện chuyển trạng thái ReLU không đủ để suy ra mất bảo toàn chức năng; S349 có 193/768 reference rows với flip, 33/192 q2, song toàn bộ reference và observer đạt. Cần xét phần dư có dấu tương đối với biên dự trữ. Giới hạn hai anchor, một LP full candidate mỗi seed.
+
+## AAF-K01 – AAF-K02
+
+Nguồn: [TRIA_K3_ACTIVATION_AWARE_DIRECTION_FEASIBILITY_SCIENTIFIC_LINEAGE_V01_VI.md](TRIA_K3_ACTIVATION_AWARE_DIRECTION_FEASIBILITY_SCIENTIFIC_LINEAGE_V01_VI.md) · SHA-256 `ed93fd7b51652e5043bd4c1f505f6eda66da0c2c1bc7f95bfae5b6732d5770ab` · tích lũy 57/80.
+
+- **[AAF-K01](TRIA_K3_ACTIVATION_AWARE_DIRECTION_FEASIBILITY_SCIENTIFIC_LINEAGE_V01_VI.md#L18)**
+
+  > - AAF-K01 — PASS_SCOPED: sign-selective activation-aware LP produces nonzero finite direction within inherited caps improving fit and fresh observer K3 CE and preserving full reference and fresh near-binary K1/K2 observer margins for both anchors; retains 99.957% and 99.145% of old LP fit CE improvement. One local step only, no conclusion of complete K3 acquisition, autonomous learning or long-horizon retention.
+
+- **[AAF-K02](TRIA_K3_ACTIVATION_AWARE_DIRECTION_FEASIBILITY_SCIENTIFIC_LINEAGE_V01_VI.md#L19)**
+
+  > - AAF-K02 — PASS_SCOPED: real-arithmetic lower-bound design is consistent with all observed reference margins/routes within fixed numerical tolerance for both selected candidates while allowing activation flips. Not a universal or formal FP64 certificate; no claim about all possible directions or unseen semantic tasks.
+
+## AAM-K01 – AAM-K02
+
+Nguồn: [TRIA_K3_ACTIVATION_AWARE_MULTI_STEP_TRANSFER_SCIENTIFIC_LINEAGE_V01_VI.md](TRIA_K3_ACTIVATION_AWARE_MULTI_STEP_TRANSFER_SCIENTIFIC_LINEAGE_V01_VI.md) · SHA-256 `d79f4c96158ccd931901085e4285cabdecb8b6b9c0babcf7fc0b8f72bcc7a611` · tích lũy 59/80.
+
+- **[AAM-K01](TRIA_K3_ACTIVATION_AWARE_MULTI_STEP_TRANSFER_SCIENTIFIC_LINEAGE_V01_VI.md#L27)**
+
+  > - AAM-K01 — PASS_SCOPED: activation-aware direction có thể lặp lại trên trạng thái do nó tạo ra; 7 và 4 bước tổng (bao gồm AAF step1), 13/13 trạng thái giữ K1/K2 trên reference và observer, observer CE giảm 0.25872509008512284 và 0.5625907818280335. Không suy ra autonomous learning, bảo toàn trên mọi input hay cả đường liên tục giữa trạng thái.
+
+- **[AAM-K02](TRIA_K3_ACTIVATION_AWARE_MULTI_STEP_TRANSFER_SCIENTIFIC_LINEAGE_V01_VI.md#L28)**
+
+  > - AAM-K02 — FAIL_SCOPED: joint K3 acquisition không đạt và horizon 8 không hoàn tất với fixed-cap full-step method; cả hai dừng vì predicted gain dương nhưng actual fit CE tăng dù reference envelope còn bảo toàn. Đây là giới hạn objective prediction của ứng viên được thử, chưa định vị nguyên nhân phi tuyến hoặc chứng minh bất khả thi toàn cục.
+
+## ONR-K01 – ONR-K02
+
+Nguồn: [TRIA_K3_OBJECTIVE_NONLINEAR_RESIDUAL_LOCALIZATION_SCIENTIFIC_LINEAGE_V01_VI.md](TRIA_K3_OBJECTIVE_NONLINEAR_RESIDUAL_LOCALIZATION_SCIENTIFIC_LINEAGE_V01_VI.md) · SHA-256 `81f407a5b45b92de761db1833b9c5a1d32e5fef7fbd5e41d03617f437504c0d5` · tích lũy 61/80.
+
+- **[ONR-K01](TRIA_K3_OBJECTIVE_NONLINEAR_RESIDUAL_LOCALIZATION_SCIENTIFIC_LINEAGE_V01_VI.md#L29)**
+
+  > ONR-K01 — PASS_SCOPED: CE curvature along actual K3 fit margin changes dominates the predicted-versus-actual CE gain gap for both rejected candidates; unlike CP168 reference-margin localization, ReLU does not dominate. All 13 decompositions and saved LP objective parity verified.
+
+- **[ONR-K02](TRIA_K3_OBJECTIVE_NONLINEAR_RESIDUAL_LOCALIZATION_SCIENTIFIC_LINEAGE_V01_VI.md#L30)**
+
+  > ONR-K02 — PASS_SCOPED: positive aggregate linear CE gain and fewer fit label errors can coexist with negative actual mean CE gain. S349 W5 is concentrated in q2, including deterioration of already misclassified no-flip rows. Neither result proves a global capacity limitation nor implies architecture change.
+
+## COF-K01 – COF-K02
+
+Nguồn: [TRIA_K3_CURVATURE_AWARE_OBJECTIVE_FEASIBILITY_SCIENTIFIC_LINEAGE_V01_VI.md](TRIA_K3_CURVATURE_AWARE_OBJECTIVE_FEASIBILITY_SCIENTIFIC_LINEAGE_V01_VI.md) · SHA-256 `940ce65ef2392a51ab800592c89d12cf1ed751067c167af3880d2b872afd3091` · tích lũy 63/80.
+
+- **[COF-K01](TRIA_K3_CURVATURE_AWARE_OBJECTIVE_FEASIBILITY_SCIENTIFIC_LINEAGE_V01_VI.md#L15)**
+
+  > COF-K01 — PASS_SCOPED: At both exact stopped CP171 anchors, the CP174 curvature-aware objective yields a positive post-round gain certificate and a nonzero actual CE-improving direction, improves fresh K3 observer CE, preserves K1/K2, and uses no added model parameters. This resolves local feasibility at those anchors, not complete acquisition.
+
+- **[COF-K02](TRIA_K3_CURVATURE_AWARE_OBJECTIVE_FEASIBILITY_SCIENTIFIC_LINEAGE_V01_VI.md#L16)**
+
+  > COF-K02 — PASS_SCOPED: The combined signed margin envelope and CE secant epigraph lower gain bound agrees with both historical rejected fit controls and both new finite candidates in the tested scope; actual gains exceed new certificates and no measured margin/route bound breach. Numerical scoped witness, not formal FP64 certificate or all-input guarantee.
+
+## CMT-K01 – CMT-K03
+
+Nguồn: [TRIA_K3_CURVATURE_AWARE_MULTI_STEP_TRANSFER_SCIENTIFIC_LINEAGE_V01_VI.md](TRIA_K3_CURVATURE_AWARE_MULTI_STEP_TRANSFER_SCIENTIFIC_LINEAGE_V01_VI.md) · SHA-256 `28670ca91880c3c6a6165be3cc1c829a52535dfcc5b4110e431c99434c932072` · tích lũy 66/80.
+
+- **[CMT-K01](TRIA_K3_CURVATURE_AWARE_MULTI_STEP_TRANSFER_SCIENTIFIC_LINEAGE_V01_VI.md#L15)**
+
+  > CMT-K01 — PASS_SCOPED: Repeated curvature-aware optimization gives 14/14 positive rounded certificates and actual fit gains, no checked envelope breach; observer CE decreases on both trajectories, reference retained at every state. Does not certify unseen inputs.
+
+- **[CMT-K02](TRIA_K3_CURVATURE_AWARE_MULTI_STEP_TRANSFER_SCIENTIFIC_LINEAGE_V01_VI.md#L16)**
+
+  > CMT-K02 — FAIL_SCOPED: Full K1/K2 preservation on fresh observer across both trajectories fails at S349 W6 despite complete reference preservation and valid reference bound. Failure is strict margin, not wrong-label evidence.
+
+- **[CMT-K03](TRIA_K3_CURVATURE_AWARE_MULTI_STEP_TRANSFER_SCIENTIFIC_LINEAGE_V01_VI.md#L17)**
+
+  > CMT-K03 — FAIL_SCOPED: Joint K3 acquisition under locked overall/per-q/relative improvement contract not established within bounded run. S227 completed horizon; S349 stopped at next-anchor numerical gate and independent observer retention failure. CE improvement alone insufficient. 63+3=66 IDs.
+
+## RDM-K01 – RDM-K02
+
+Nguồn: [TRIA_K3_RETENTION_DOMAIN_MARGIN_LOCALIZATION_SCIENTIFIC_LINEAGE_V01_VI.md](TRIA_K3_RETENTION_DOMAIN_MARGIN_LOCALIZATION_SCIENTIFIC_LINEAGE_V01_VI.md) · SHA-256 `d43514bc9cbaa43a7399c4eb3dd9b3bd7c8c74d348b60aab193231c9f3728def` · tích lũy 68/80.
+
+- **[RDM-K01](TRIA_K3_RETENTION_DOMAIN_MARGIN_LOCALIZATION_SCIENTIFIC_LINEAGE_V01_VI.md#L17)**
+
+  > RDM-K01 — PASS_SCOPED: CP178 S349-W6 failure localized to one semantic cell, positive label margin and correct routes, zero ReLU switches across paired inputs; source-derived input algebra closes observed gap. Loss of reference margin headroom, not increase of input sensitivity, explains crossing of strict retention threshold. Numerical gate discrepancy distinct.
+
+- **[RDM-K02](TRIA_K3_RETENTION_DOMAIN_MARGIN_LOCALIZATION_SCIENTIFIC_LINEAGE_V01_VI.md#L18)**
+
+  > RDM-K02 — PASS_SCOPED: Under exact near-binary jitter domain and frozen state, stable-region affine box analysis identifies same W6 cell as violating domain minimum, W5 and all other 15 states have sufficient lower bounds on all cells. Finite reference preservation alone not sufficient for this input domain. Numerical witness and real-arithmetic derivation, not formal FP64 certificate or general domain theorem. 66+2=68 IDs.
+
+## RDP-K01 – RDP-K02
+
+Nguồn: [TRIA_K3_RETENTION_DOMAIN_AWARE_PRESERVATION_FEASIBILITY_SCIENTIFIC_LINEAGE_V01_VI.md](TRIA_K3_RETENTION_DOMAIN_AWARE_PRESERVATION_FEASIBILITY_SCIENTIFIC_LINEAGE_V01_VI.md) · SHA-256 `2f5c3e23be2a215d1884ddcf2f4487744e4e41bd46a84d501ee0ad3be98c7803` · tích lũy 70/80.
+
+- **[RDP-K01](TRIA_K3_RETENTION_DOMAIN_AWARE_PRESERVATION_FEASIBILITY_SCIENTIFIC_LINEAGE_V01_VI.md#L17)**
+
+  > RDP-K01 — PASS_SCOPED: CP180 candidate-dependent affine domain envelope excludes historical W6 and admits positive certified CE improving directions at both anchors with sufficient retention box and route bounds; no observed breach. Not claim tightest bound.
+
+- **[RDP-K02](TRIA_K3_RETENTION_DOMAIN_AWARE_PRESERVATION_FEASIBILITY_SCIENTIFIC_LINEAGE_V01_VI.md#L18)**
+
+  > RDP-K02 — PASS_SCOPED: Both candidates improve fit and fresh K3 observer CE while preserving all768 fresh K1/K2 cases. S349 retains essentially same local CE gain as failed W6 with restored domain preservation. Accuracy declines3 observer rows, so not full acquisition or monotonic accuracy.
+
+## DAO-K01 – DAO-K02
+
+Nguồn: [TRIA_K3_DOMAIN_AWARE_ACQUISITION_OBJECTIVE_LOCALIZATION_SCIENTIFIC_LINEAGE_V01_VI.md](TRIA_K3_DOMAIN_AWARE_ACQUISITION_OBJECTIVE_LOCALIZATION_SCIENTIFIC_LINEAGE_V01_VI.md) · SHA-256 `b419d2e02f1a61904fd57bf61f8099affc2f72676ca6159ff66d06478c2b864f` · tích lũy 72/80.
+
+- **[DAO-K01](TRIA_K3_DOMAIN_AWARE_ACQUISITION_OBJECTIVE_LOCALIZATION_SCIENTIFIC_LINEAGE_V01_VI.md#L21)**
+
+  > DAO-K01 — PASS_SCOPED: CE gain and functional acquisition decouple on sealed K3 endpoints. CP182 S349 and CP178 W2->W6 net CE improvement dominated by still-wrong group while new wrong cases outnumber corrections; CE alone insufficient for functional acquisition.
+
+- **[DAO-K02](TRIA_K3_DOMAIN_AWARE_ACQUISITION_OBJECTIVE_LOCALIZATION_SCIENTIFIC_LINEAGE_V01_VI.md#L22)**
+
+  > DAO-K02 — PASS_SCOPED: Recurring q/label/cell-specific tradeoff localized to q3 mixed-operand label0 loss and gains on q1 label0 and/or q3 label1. Paired route outputs unchanged; fit/observer tradeoffs and seen/unseen cells demonstrate scope beyond unseen-cell failure. No separate causal intervention. 70+2=72 IDs.
+
+## FAO-K01 – FAO-K03
+
+Nguồn: [TRIA_K3_FUNCTIONAL_ACQUISITION_OBJECTIVE_FEASIBILITY_SCIENTIFIC_LINEAGE_V01_VI.md](TRIA_K3_FUNCTIONAL_ACQUISITION_OBJECTIVE_FEASIBILITY_SCIENTIFIC_LINEAGE_V01_VI.md) · SHA-256 `77ff49631e8a14527c248c0b560a1060a5ff1833aa5baa629d7f060a40417a9e` · tích lũy 75/80.
+
+- **[FAO-K01](TRIA_K3_FUNCTIONAL_ACQUISITION_OBJECTIVE_FEASIBILITY_SCIENTIFIC_LINEAGE_V01_VI.md#L14)**
+
+  > FAO-K01 — PASS_SCOPED: Hard correct-fit sign floors plus one fixed nearest-margin target compatible with CP174 sparse CE objective and CP180 domain constraints; both exact CP182 anchors yield one additional correct fit case without losing any correct fit case, and positive CE gain.
+
+- **[FAO-K02](TRIA_K3_FUNCTIONAL_ACQUISITION_OBJECTIVE_FEASIBILITY_SCIENTIFIC_LINEAGE_V01_VI.md#L15)**
+
+  > FAO-K02 — PASS_SCOPED: S227 demonstrates strict fresh observer functional transfer, eight corrected q2 cases with zero new wrong cases and retention preserved. Scoped to one seed and panel; not full acquisition.
+
+- **[FAO-K03](TRIA_K3_FUNCTIONAL_ACQUISITION_OBJECTIVE_FEASIBILITY_SCIENTIFIC_LINEAGE_V01_VI.md#L16)**
+
+  > FAO-K03 — FAIL_SCOPED: Joint strict transfer criterion fails because S349 fit acquisition and valid K1/K2 domain protection still coexist with three net lost correct observer cases. Finite fit sign floors not sufficient for general K3 functional preservation. No causal proof of margin insufficiency alone and no architecture incapacity inference. 72+3=75 IDs.
+
+## FTG-K01 – FTG-K02
+
+Nguồn: [TRIA_K3_FUNCTIONAL_TRANSFER_GEOMETRY_LOCALIZATION_SCIENTIFIC_LINEAGE_V01_VI.md](TRIA_K3_FUNCTIONAL_TRANSFER_GEOMETRY_LOCALIZATION_SCIENTIFIC_LINEAGE_V01_VI.md) · SHA-256 `926add799592d8d96b66a97c3aae9c944972485648c20fbef5dedfd670a709d0` · tích lũy 77/80.
+
+- **[FTG-K01](TRIA_K3_FUNCTIONAL_TRANSFER_GEOMETRY_LOCALIZATION_SCIENTIFIC_LINEAGE_V01_VI.md#L23)**
+
+  > FTG-K01 — PASS_SCOPED: S227 target's q/operand family was0/12 correct on fresh observer and acquired8/12, S349 target family already12/12 correct and acquired0; nearest-wrong fit rule is not a sufficient witness of missing transferable function. No causal claim about alternative target selection.
+
+- **[FTG-K02](TRIA_K3_FUNCTIONAL_TRANSFER_GEOMETRY_LOCALIZATION_SCIENTIFIC_LINEAGE_V01_VI.md#L24)**
+
+  > FTG-K02 — PASS_SCOPED: Source-derived K3 input domains are much broader than retention boxes, and finite fit correctness does not imply correctness on even corresponding source fit boxes. Exact stable-affine counterexamples include S349 target after update and lost observer376; mixed fit/observer loss cases explain limitation of point protection. CP180 principle can be extended as a sufficient mathematical domain bound, but demanding full boxes for all correct fit points violates anchor zero-feasibility in observed scope; no positive-domain acquisition feasibility established. 75+2=77 IDs. No infrastructure record in scientific lineage.
+
+## SDF-K01 – SDF-K03
+
+Nguồn: [TRIA_K3_SOURCE_DOMAIN_FUNCTIONAL_PRESERVATION_FEASIBILITY_V02_SCIENTIFIC_LINEAGE_VI.md](TRIA_K3_SOURCE_DOMAIN_FUNCTIONAL_PRESERVATION_FEASIBILITY_V02_SCIENTIFIC_LINEAGE_VI.md) · SHA-256 `21d0ae19941de2216e4791293c125aa1980345c729cb41ea1c8dc89d3161fcc1` · tích lũy 80/80.
+
+- **[SDF-K01](TRIA_K3_SOURCE_DOMAIN_FUNCTIONAL_PRESERVATION_FEASIBILITY_V02_SCIENTIFIC_LINEAGE_VI.md#L14)**
+
+  > SDF-K01 — PASS_SCOPED: uniform incremental source-domain envelope with point and CP180 preservation is feasible for both fixed CP182 anchors and preregistered targets. Both acquire one previously proven incomplete source union while preserving all previously certified component boxes and correct fit points, with positive CE gain.
+
+- **[SDF-K02](TRIA_K3_SOURCE_DOMAIN_FUNCTIONAL_PRESERVATION_FEASIBILITY_V02_SCIENTIFIC_LINEAGE_VI.md#L15)**
+
+  > SDF-K02 — PASS_SCOPED: domain-level knowledge gain can occur without new correct sampled fit cases (S227 172->172 and one new union), distinguishing robust functional acquisition from point correctness count.
+
+- **[SDF-K03](TRIA_K3_SOURCE_DOMAIN_FUNCTIONAL_PRESERVATION_FEASIBILITY_V02_SCIENTIFIC_LINEAGE_VI.md#L16)**
+
+  > SDF-K03 — FAIL_SCOPED: certified coverage restricted to represented192 cells does not suffice for strict global observer transfer. Both fail strict criterion, seven total CW all outside prior protected transfer boxes; six from unrepresented cells. No evidence of bound failure inside certified scope. No conclusion of architecture incapacity or inevitability of tradeoff. 77+3=80 scientific IDs.
+

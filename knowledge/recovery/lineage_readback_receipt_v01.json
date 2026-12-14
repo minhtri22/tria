@@ -1,0 +1,242 @@
+{
+  "source_commit": "31c8f5f98f1cca672c6ee907e88d3955f3cdebdf",
+  "report_count": 25,
+  "unique_ids": 80,
+  "duplicate_ids": [],
+  "sha256_match": 25,
+  "line_match": 80,
+  "scientific_re_adjudication": false,
+  "distinct_acceptance": false,
+  "source_pins": [
+    {
+      "path": "MSSE_R1_R8_SCIENTIFIC_KNOWLEDGE_REGISTER_V01_VI.md",
+      "sha256": "6f2ad9e4f0ff8cac38c0b6c4c5449b09499e924c30f5381dd49659c2a3284fe0",
+      "ids": [
+        "TRIA-K01",
+        "TRIA-K02",
+        "TRIA-K03",
+        "TRIA-K04",
+        "TRIA-K05",
+        "TRIA-K06",
+        "TRIA-K07",
+        "TRIA-K08",
+        "TRIA-K09",
+        "TRIA-K10"
+      ]
+    },
+    {
+      "path": "TRIA_S3_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md",
+      "sha256": "409a50eeae4c538139177496f26b42638d4c57ee3d573ab002c19fffe2ef8aa9",
+      "ids": [
+        "S3-K01",
+        "S3-K02",
+        "S3-K03",
+        "S3-K04",
+        "S3-K05",
+        "S3-K06",
+        "S3-K07"
+      ]
+    },
+    {
+      "path": "TRIA_PR03_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md",
+      "sha256": "88eefb63eefeaed089b3c9b8aef2bede6ecd48d6b5f799cdf0b2530d8b9c412c",
+      "ids": [
+        "PR03-K01",
+        "PR03-K02",
+        "PR03-K03",
+        "PR03-K04",
+        "PR03-K05",
+        "PR03-K06"
+      ]
+    },
+    {
+      "path": "TRIA_JC01_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md",
+      "sha256": "4513a0dcfb48b9d6bf6a8e43b5e481618b073d93c7f8edc597ccf366e6247f8c",
+      "ids": [
+        "JC01-K01",
+        "JC01-K02",
+        "JC01-K03"
+      ]
+    },
+    {
+      "path": "TRIA_PPB_A001_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md",
+      "sha256": "7696eb5cc8270cca98bb64ffe0f5890dc1bc3378042373bc6c9d39684f303cb8",
+      "ids": [
+        "PPB-K01",
+        "PPB-K02",
+        "PPB-K03",
+        "PPB-K04"
+      ]
+    },
+    {
+      "path": "TRIA_JCL_A001_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md",
+      "sha256": "4f3b8007b70882d72e42728072a4d874ff4a62d5df9612bc27ac80fdb6e1ad78",
+      "ids": [
+        "JCL-K01",
+        "JCL-K02",
+        "JCL-K03"
+      ]
+    },
+    {
+      "path": "TRIA_ICC_CCC_A001_FBS_A001_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md",
+      "sha256": "63e8c34578d7e3bd9f33e9e8c325ac3961699fc4e191b310db54feb6544c96ed",
+      "ids": [
+        "CCC-A001-K01",
+        "CCC-A001-K02",
+        "CCC-A001-K03",
+        "CCC-A001-K04",
+        "FBS-A001-K01"
+      ]
+    },
+    {
+      "path": "TRIA_FCP01_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md",
+      "sha256": "e87f7266a8d797f0ccea7e4f8d3e0d4970f2b1c89a8f9a682e9f0a1ad34a0707",
+      "ids": [
+        "FCP01-K01",
+        "FCP01-K02",
+        "FCP01-K03"
+      ]
+    },
+    {
+      "path": "TRIA_FCP02_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md",
+      "sha256": "468c84e7c365dde48cfa16c78c37ba67d0af3488ef93096b06ec344eac80dfbd",
+      "ids": [
+        "FCP02-K01",
+        "FCP02-K02",
+        "FCP02-K03"
+      ]
+    },
+    {
+      "path": "TRIA_SDR_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md",
+      "sha256": "0a3006af59d981d9089f60f232e1036e950f0786aa55b8f3b46ffd835d2ad550",
+      "ids": [
+        "SDR-K01",
+        "SDR-K02",
+        "SDR-K03"
+      ]
+    },
+    {
+      "path": "TRIA_KNOWLEDGE_TRANSFER_K3_SCIENTIFIC_LINEAGE_V01_VI.md",
+      "sha256": "e417806b322237e08bdc874856c35ceb6c48571d595ff549f964963a7f868f7a",
+      "ids": [
+        "KT-K01",
+        "KT-K02"
+      ]
+    },
+    {
+      "path": "TRIA_K3_FUNCTIONAL_PRESERVING_TRANSFER_SCIENTIFIC_LINEAGE_V01_VI.md",
+      "sha256": "a651c894506d6656a4021ac5dbd83092e5db1e566476bc12dcc38e682084aeca",
+      "ids": [
+        "FPT-K01",
+        "FPT-K02"
+      ]
+    },
+    {
+      "path": "TRIA_K3_FUNCTIONAL_PRESERVING_DIRECTION_FEASIBILITY_SCIENTIFIC_LINEAGE_V01_VI.md",
+      "sha256": "c64a110845531537da3ed12bc31ddb4e5a8bc75f0176bc251bab492d766c8755",
+      "ids": [
+        "DFE-K01",
+        "DFE-K02"
+      ]
+    },
+    {
+      "path": "TRIA_K3_DIRECTION_NONLINEAR_RESIDUAL_LOCALIZATION_SCIENTIFIC_LINEAGE_V01_VI.md",
+      "sha256": "afe11f7bc409a0a62c4801c46e584074043fce9b544f9a3dfb02dfccc5118255",
+      "ids": [
+        "NRL-K01",
+        "NRL-K02"
+      ]
+    },
+    {
+      "path": "TRIA_K3_ACTIVATION_AWARE_DIRECTION_FEASIBILITY_SCIENTIFIC_LINEAGE_V01_VI.md",
+      "sha256": "ed93fd7b51652e5043bd4c1f505f6eda66da0c2c1bc7f95bfae5b6732d5770ab",
+      "ids": [
+        "AAF-K01",
+        "AAF-K02"
+      ]
+    },
+    {
+      "path": "TRIA_K3_ACTIVATION_AWARE_MULTI_STEP_TRANSFER_SCIENTIFIC_LINEAGE_V01_VI.md",
+      "sha256": "d79f4c96158ccd931901085e4285cabdecb8b6b9c0babcf7fc0b8f72bcc7a611",
+      "ids": [
+        "AAM-K01",
+        "AAM-K02"
+      ]
+    },
+    {
+      "path": "TRIA_K3_OBJECTIVE_NONLINEAR_RESIDUAL_LOCALIZATION_SCIENTIFIC_LINEAGE_V01_VI.md",
+      "sha256": "81f407a5b45b92de761db1833b9c5a1d32e5fef7fbd5e41d03617f437504c0d5",
+      "ids": [
+        "ONR-K01",
+        "ONR-K02"
+      ]
+    },
+    {
+      "path": "TRIA_K3_CURVATURE_AWARE_OBJECTIVE_FEASIBILITY_SCIENTIFIC_LINEAGE_V01_VI.md",
+      "sha256": "940ce65ef2392a51ab800592c89d12cf1ed751067c167af3880d2b872afd3091",
+      "ids": [
+        "COF-K01",
+        "COF-K02"
+      ]
+    },
+    {
+      "path": "TRIA_K3_CURVATURE_AWARE_MULTI_STEP_TRANSFER_SCIENTIFIC_LINEAGE_V01_VI.md",
+      "sha256": "28670ca91880c3c6a6165be3cc1c829a52535dfcc5b4110e431c99434c932072",
+      "ids": [
+        "CMT-K01",
+        "CMT-K02",
+        "CMT-K03"
+      ]
+    },
+    {
+      "path": "TRIA_K3_RETENTION_DOMAIN_MARGIN_LOCALIZATION_SCIENTIFIC_LINEAGE_V01_VI.md",
+      "sha256": "d43514bc9cbaa43a7399c4eb3dd9b3bd7c8c74d348b60aab193231c9f3728def",
+      "ids": [
+        "RDM-K01",
+        "RDM-K02"
+      ]
+    },
+    {
+      "path": "TRIA_K3_RETENTION_DOMAIN_AWARE_PRESERVATION_FEASIBILITY_SCIENTIFIC_LINEAGE_V01_VI.md",
+      "sha256": "2f5c3e23be2a215d1884ddcf2f4487744e4e41bd46a84d501ee0ad3be98c7803",
+      "ids": [
+        "RDP-K01",
+        "RDP-K02"
+      ]
+    },
+    {
+      "path": "TRIA_K3_DOMAIN_AWARE_ACQUISITION_OBJECTIVE_LOCALIZATION_SCIENTIFIC_LINEAGE_V01_VI.md",
+      "sha256": "b419d2e02f1a61904fd57bf61f8099affc2f72676ca6159ff66d06478c2b864f",
+      "ids": [
+        "DAO-K01",
+        "DAO-K02"
+      ]
+    },
+    {
+      "path": "TRIA_K3_FUNCTIONAL_ACQUISITION_OBJECTIVE_FEASIBILITY_SCIENTIFIC_LINEAGE_V01_VI.md",
+      "sha256": "77ff49631e8a14527c248c0b560a1060a5ff1833aa5baa629d7f060a40417a9e",
+      "ids": [
+        "FAO-K01",
+        "FAO-K02",
+        "FAO-K03"
+      ]
+    },
+    {
+      "path": "TRIA_K3_FUNCTIONAL_TRANSFER_GEOMETRY_LOCALIZATION_SCIENTIFIC_LINEAGE_V01_VI.md",
+      "sha256": "926add799592d8d96b66a97c3aae9c944972485648c20fbef5dedfd670a709d0",
+      "ids": [
+        "FTG-K01",
+        "FTG-K02"
+      ]
+    },
+    {
+      "path": "TRIA_K3_SOURCE_DOMAIN_FUNCTIONAL_PRESERVATION_FEASIBILITY_V02_SCIENTIFIC_LINEAGE_VI.md",
+      "sha256": "21d0ae19941de2216e4791293c125aa1980345c729cb41ea1c8dc89d3161fcc1",
+      "ids": [
+        "SDF-K01",
+        "SDF-K02",
+        "SDF-K03"
+      ]
+    }
+  ]
+}
