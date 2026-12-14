@@ -1,0 +1,37 @@
+{
+  "original_path": "diagnostics/TRIA_K3_ACS_RADIUS_DEPENDENT_REPRESENTATION_AND_RETENTION_COMPATIBILITY_ADJUDICATION_V01/terminal.json",
+  "bytes": 2988944,
+  "sha256": "0a420be64ca030652bf2359726407341f5cd595356db9658d46a12af7d19a71e",
+  "encoding": "UTF-8 ASCII JSON",
+  "reconstruction": "Concatenate the four part files in ascending index order, without inserting any separators or newlines; verify SHA-256 of reconstructed terminal.json.",
+  "parts": [
+    {
+      "path": "diagnostics/TRIA_K3_ACS_RADIUS_DEPENDENT_REPRESENTATION_AND_RETENTION_COMPATIBILITY_ADJUDICATION_V01/terminal.json.part000",
+      "git_blob": "4a072576e1108242d60284d55e5b5e1c31fc030c",
+      "start": 0,
+      "end": 840000,
+      "bytes": 840000
+    },
+    {
+      "path": "diagnostics/TRIA_K3_ACS_RADIUS_DEPENDENT_REPRESENTATION_AND_RETENTION_COMPATIBILITY_ADJUDICATION_V01/terminal.json.part001",
+      "git_blob": "1580f4bf30d017ae5ffea8e150035bc419b62309",
+      "start": 840000,
+      "end": 1680000,
+      "bytes": 840000
+    },
+    {
+      "path": "diagnostics/TRIA_K3_ACS_RADIUS_DEPENDENT_REPRESENTATION_AND_RETENTION_COMPATIBILITY_ADJUDICATION_V01/terminal.json.part002",
+      "git_blob": "ea53e7696f6c5ee3377c1f6d131bce0759ed0c0d",
+      "start": 1680000,
+      "end": 2520000,
+      "bytes": 840000
+    },
+    {
+      "path": "diagnostics/TRIA_K3_ACS_RADIUS_DEPENDENT_REPRESENTATION_AND_RETENTION_COMPATIBILITY_ADJUDICATION_V01/terminal.json.part003",
+      "git_blob": "59c1567b047c4486175acf214f1aa16946a038fa",
+      "start": 2520000,
+      "end": 2988944,
+      "bytes": 468944
+    }
+  ]
+}

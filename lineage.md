@@ -509,3 +509,16 @@ Nguồn: [TRIA_K3_ACS_NECESSARY_DISPLACEMENT_RADIUS_ADJUDICATION_V01_SCIENTIFIC_
 
   > ACS-K10 — FAIL_SCOPED: On the same two strictly-correct CP202 source witness pairs, exact cap-dependent coupled-gradient interval bounds, integrated along the radial parameter segment, prove that no update can simultaneously satisfy the fixed acquisition and complete anchor-correct preservation contract for S227 at any anchor-relative L-infinity displacement radius <=0.0198, or S349 at any radius <=0.0299, even with the L1 constraint removed. The combined final coupled logit-difference upper bounds at these radii are -0.0017235401030334407 and -0.0011731963450398212 respectively, below the necessary strict difference >1e-6. Relative to the old exact caps these certified exclusion radii are 1.9800000988348794 and 2.9900000022585105 times larger. The first evaluated radii not excluded by this combined upper-bound test are 0.0199 and 0.0300, which do not establish feasible updates, exact minimum radii, or upper bounds on actual required displacement. The proof allows radius-dependent ReLU mask transitions and mathematical softmax motion; no new parameters, execution-budget change, solver, or model update.
 
+
+## ACS-K11 – ACS-K12
+
+Nguồn: [TRIA_K3_ACS_RADIUS_DEPENDENT_REPRESENTATION_AND_RETENTION_COMPATIBILITY_ADJUDICATION_V01_SCIENTIFIC_LINEAGE_VI.md](TRIA_K3_ACS_RADIUS_DEPENDENT_REPRESENTATION_AND_RETENTION_COMPATIBILITY_ADJUDICATION_V01_SCIENTIFIC_LINEAGE_VI.md) · tích lũy 95/95.
+
+- **[ACS-K11](TRIA_K3_ACS_RADIUS_DEPENDENT_REPRESENTATION_AND_RETENTION_COMPATIBILITY_ADJUDICATION_V01_SCIENTIFIC_LINEAGE_VI.md#L52)**
+
+  > ACS-K11 — PASS_SCOPED: At the hypothetical CP203 first non-excluded maximum coordinate displacement radii 0.0199/0.0300, refined dominant-mass softmax motion bounds preserve strict target-versus-opposite-label representation separation for all 590/624 K3 protected closures and 96/96 zero faces; minimum certified remaining closure gaps 0.016776723188/0.000580806026. All 288/288 cross-domain q3 target-component versus K1/K2 opposite-label source boxes also remain separated per seed under the preceding, weaker row-specific bound; all 1536/1536 K1/K2 signed route coordinates meet the inherited route clearance throughout each complete analysis box. Thus the necessary larger radius does not itself imply representation collision or loss of routing retention in this scope. No claim of shared-head functional feasibility.
+
+- **[ACS-K12](TRIA_K3_ACS_RADIUS_DEPENDENT_REPRESENTATION_AND_RETENTION_COMPATIBILITY_ADJUDICATION_V01_SCIENTIFIC_LINEAGE_VI.md#L53)**
+
+  > ACS-K12 — UNRESOLVED: At those same hypothetical radii, exact direct interval bounds certify the stronger CP192 K1/K2 functional domain margin floor on 663/768 and 565/768 source boxes respectively; the remaining 105/203 are not certified by these bounds, not observed failures. No individual domain upper bound falls below the native K1/K2 margin floor. Direct actual shared-head necessary difference bounds for the fixed CP202 acquisition F corner against all 144 opposite-label q3 K1/K2 reference points per seed yield no contradiction. These tests neither prove joint acquisition/retention feasibility nor establish mandatory K1/K2 functional conflict. Larger-radius full-function compatibility remains unresolved.
+

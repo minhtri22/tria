@@ -1,0 +1,123 @@
+{
+  "checkpoint": 204,
+  "parent_checkpoint": 203,
+  "operation": "TRIA_K3_ACS_RADIUS_DEPENDENT_REPRESENTATION_AND_RETENTION_COMPATIBILITY_ADJUDICATION",
+  "status": "RADIUS_GEOMETRY_AND_ROUTE_COMPATIBILITY_PROVEN_FUNCTIONAL_RETENTION_UNRESOLVED",
+  "knowledge_ids": 95,
+  "new_ids": [
+    "ACS-K11",
+    "ACS-K12"
+  ],
+  "source_commit": "02fefa070111ad4ded31520b314e4db4fb951a7a",
+  "source_receipt_pins": {
+    "TRIA_K3_ACS_RADIUS_DEPENDENT_REPRESENTATION_AND_RETENTION_COMPATIBILITY_ADJUDICATION_V01.py": "53c1411d26034d8dc603993d8280ec55879604580b2901a50dffd41093a061f7",
+    "TRIA_K3_ACS_RADIUS_DOMINANT_MASS_REFINEMENT_V01.py": "e7f86d91c73f8a4ad9abc34101242f5567ad85fdedac5fb31a501a8fba4221e0",
+    "diagnostics/TRIA_K3_ACS_RADIUS_DEPENDENT_REPRESENTATION_AND_RETENTION_COMPATIBILITY_ADJUDICATION_V01/terminal.json": "0a420be64ca030652bf2359726407341f5cd595356db9658d46a12af7d19a71e",
+    "diagnostics/TRIA_K3_ACS_RADIUS_DEPENDENT_REPRESENTATION_AND_RETENTION_COMPATIBILITY_ADJUDICATION_V01/dominant_mass_refinement.json": "f58f6bfa21915b10e9951ea7e176c1fc19d076374d079f4d4d4d6e9c310fcf67"
+  },
+  "raw_manifest": "diagnostics/TRIA_K3_ACS_RADIUS_DEPENDENT_REPRESENTATION_AND_RETENTION_COMPATIBILITY_ADJUDICATION_V01/terminal_parts_manifest.json",
+  "raw_parts": [
+    {
+      "path": "diagnostics/TRIA_K3_ACS_RADIUS_DEPENDENT_REPRESENTATION_AND_RETENTION_COMPATIBILITY_ADJUDICATION_V01/terminal.json.part000",
+      "git_blob": "4a072576e1108242d60284d55e5b5e1c31fc030c",
+      "start": 0,
+      "end": 840000,
+      "bytes": 840000
+    },
+    {
+      "path": "diagnostics/TRIA_K3_ACS_RADIUS_DEPENDENT_REPRESENTATION_AND_RETENTION_COMPATIBILITY_ADJUDICATION_V01/terminal.json.part001",
+      "git_blob": "1580f4bf30d017ae5ffea8e150035bc419b62309",
+      "start": 840000,
+      "end": 1680000,
+      "bytes": 840000
+    },
+    {
+      "path": "diagnostics/TRIA_K3_ACS_RADIUS_DEPENDENT_REPRESENTATION_AND_RETENTION_COMPATIBILITY_ADJUDICATION_V01/terminal.json.part002",
+      "git_blob": "ea53e7696f6c5ee3377c1f6d131bce0759ed0c0d",
+      "start": 1680000,
+      "end": 2520000,
+      "bytes": 840000
+    },
+    {
+      "path": "diagnostics/TRIA_K3_ACS_RADIUS_DEPENDENT_REPRESENTATION_AND_RETENTION_COMPATIBILITY_ADJUDICATION_V01/terminal.json.part003",
+      "git_blob": "59c1567b047c4486175acf214f1aa16946a038fa",
+      "start": 2520000,
+      "end": 2988944,
+      "bytes": 468944
+    }
+  ],
+  "raw_terminal_bytes": 2988944,
+  "refinement_bytes": 495058,
+  "refinement_blob": "d573ae0434766033c528be9a230738354a301fa4",
+  "main_event": 7033,
+  "refinement_event": 7038,
+  "independent_residual_checks": 1406,
+  "results": {
+    "227": {
+      "analysis_radius": "199/10000",
+      "closure_pairs": 590,
+      "closure_certified": 590,
+      "boundary_pairs": 96,
+      "boundary_certified": 96,
+      "min_closure_residual": 0.016776723188,
+      "min_boundary_residual": 0.017900847051,
+      "generic_closure_certified": 590,
+      "initial_tight_closure_certified": 590,
+      "dominant_refinement_new_closure": 0,
+      "dominant_refinement_new_boundary": 0,
+      "K12_boxes": 768,
+      "K12_route_coordinates": 1536,
+      "K12_route_certified": 1536,
+      "K12_min_route_lower": 0.337504060038224,
+      "K12_robust_margin_boxes": 663,
+      "K12_margin_unresolved": 105,
+      "K12_anchor_min_margin_lower": 0.12898608180701973,
+      "K12_min_margin_lower": -2.1613149204409616,
+      "K12_individual_upper_below_floor": 0,
+      "K3_K12_geometry_pairs": 288,
+      "K3_K12_geometry_certified": 288,
+      "K3_K12_min_residual": 0.25732691255277684,
+      "K3_K12_necessary_pairs": 144,
+      "K3_K12_necessary_contradictions": 0,
+      "K3_K12_min_upper": 2.6452944274624497
+    },
+    "349": {
+      "analysis_radius": "3/100",
+      "closure_pairs": 624,
+      "closure_certified": 624,
+      "boundary_pairs": 96,
+      "boundary_certified": 96,
+      "min_closure_residual": 0.000580806026,
+      "min_boundary_residual": 0.000674400315,
+      "generic_closure_certified": 596,
+      "initial_tight_closure_certified": 620,
+      "dominant_refinement_new_closure": 4,
+      "dominant_refinement_new_boundary": 4,
+      "K12_boxes": 768,
+      "K12_route_coordinates": 1536,
+      "K12_route_certified": 1536,
+      "K12_min_route_lower": 0.32231502729878553,
+      "K12_robust_margin_boxes": 565,
+      "K12_margin_unresolved": 203,
+      "K12_anchor_min_margin_lower": 0.05027949844289353,
+      "K12_min_margin_lower": -39.89608081686532,
+      "K12_individual_upper_below_floor": 0,
+      "K3_K12_geometry_pairs": 288,
+      "K3_K12_geometry_certified": 288,
+      "K3_K12_min_residual": 0.37879533162620277,
+      "K3_K12_necessary_pairs": 144,
+      "K3_K12_necessary_contradictions": 0,
+      "K3_K12_min_upper": 2.369152509522542
+    }
+  },
+  "actual_joint_feasibility": "UNRESOLVED",
+  "actual_cap_changed": false,
+  "LP": 0,
+  "model_calls": 0,
+  "observer_reads": 0,
+  "candidates": 0,
+  "updates": 0,
+  "raw_CP198_external_replica": false,
+  "scientific_execution_admission": false,
+  "next": "TRIA_K3_ACS_ANISOTROPIC_DISPLACEMENT_NECESSARY_CONDITION_ADJUDICATION"
+}

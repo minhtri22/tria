@@ -1,5 +1,8 @@
 # TRIA — trạng thái CP194 (2026-12-14)
 
+> **CP204:** all 1214 K3 closures and 192 zero faces robustly separated at hypothetical radii .0199/.0300; 1536/1536 K1/K2 route coordinates robust per seed, full functional retention and joint acquisition remain UNRESOLVED. 95 IDs. No cap change, LP or updates. [Report](TRIA_K3_ACS_RADIUS_DEPENDENT_REPRESENTATION_AND_RETENTION_COMPATIBILITY_ADJUDICATION_V01_SCIENTIFIC_LINEAGE_VI.md) · [CP204](checkpoints/CP204.json).
+
+
 > **CP203:** necessary radius exclusion proven through .0198 (S227) and .0299 (S349), even without L1, via radius-dependent exact coupled interval integration. 93 IDs. No feasible radius established; no actual cap change or LP. [Report](TRIA_K3_ACS_NECESSARY_DISPLACEMENT_RADIUS_ADJUDICATION_V01_SCIENTIFIC_LINEAGE_VI.md) · [CP203](checkpoints/CP203.json).
 
 
