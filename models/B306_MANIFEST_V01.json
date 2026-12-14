@@ -1,0 +1,82 @@
+{
+  "architecture": "B306",
+  "parameters": 306,
+  "scope": "sealed state custody; not production selection or new training",
+  "paths": [
+    {
+      "path": "diagnostics/B306_CP154_HANDOVER_V01/CP152/A_state.bin",
+      "bytes": 2448,
+      "sha256": "8285d44e09a6aec8a3f6b21fe4b2ef21fefcb26d91e7e4ec59a602034f6b7a0c",
+      "git_blob_sha1": "92054ea964e148c74ef7aad82676c67b6eace25a"
+    },
+    {
+      "path": "diagnostics/B306_CP154_HANDOVER_V01/CP152/B_state.bin",
+      "bytes": 2448,
+      "sha256": "9b401efbdd3834175e7378b9a394946b5a9798ec0862cec8a256392453c918b8",
+      "git_blob_sha1": "577221ec193ee5e8cfd423500d0489fb0d374fc9"
+    },
+    {
+      "path": "diagnostics/B306_CP154_HANDOVER_V01/historical/227/state.bin",
+      "bytes": 2448,
+      "sha256": "33d0ed2efd7d26b44393bf329180347660480e1ba2fc771b1343170a90dd9181",
+      "git_blob_sha1": "5d7435f4fc0ec4f36681bc08110ad734a6eaba1e"
+    },
+    {
+      "path": "diagnostics/B306_CP154_HANDOVER_V01/historical/349/state.bin",
+      "bytes": 2448,
+      "sha256": "66ee21ccdf3fc52f1f332248056e3299e3f8f82a88ae9defa83682d38efd8c42",
+      "git_blob_sha1": "236d5b03cff17e239cdfda43564d12025a20431e"
+    },
+    {
+      "path": "diagnostics/B306_SDR_BCF_HANDOVER_V01/CP157/CP152/A_state.bin",
+      "bytes": 2448,
+      "sha256": "8285d44e09a6aec8a3f6b21fe4b2ef21fefcb26d91e7e4ec59a602034f6b7a0c",
+      "git_blob_sha1": "92054ea964e148c74ef7aad82676c67b6eace25a"
+    },
+    {
+      "path": "diagnostics/B306_SDR_BCF_HANDOVER_V01/CP157/CP152/B_state.bin",
+      "bytes": 2448,
+      "sha256": "9b401efbdd3834175e7378b9a394946b5a9798ec0862cec8a256392453c918b8",
+      "git_blob_sha1": "577221ec193ee5e8cfd423500d0489fb0d374fc9"
+    },
+    {
+      "path": "diagnostics/B306_SDR_BCF_HANDOVER_V01/CP157/historical/227/state.bin",
+      "bytes": 2448,
+      "sha256": "33d0ed2efd7d26b44393bf329180347660480e1ba2fc771b1343170a90dd9181",
+      "git_blob_sha1": "5d7435f4fc0ec4f36681bc08110ad734a6eaba1e"
+    },
+    {
+      "path": "diagnostics/B306_SDR_BCF_HANDOVER_V01/CP157/historical/349/state.bin",
+      "bytes": 2448,
+      "sha256": "66ee21ccdf3fc52f1f332248056e3299e3f8f82a88ae9defa83682d38efd8c42",
+      "git_blob_sha1": "236d5b03cff17e239cdfda43564d12025a20431e"
+    },
+    {
+      "path": "diagnostics/TRIA_K3_SOURCE_DOMAIN_FUNCTIONAL_PRESERVATION_FEASIBILITY_V02/227_anchor.bin",
+      "bytes": 2448,
+      "sha256": "806fa7d0639fb4d9c55ce504a956349400a89d4f80646ff2f1712f1dc28caeb1",
+      "git_blob_sha1": "7e76f66820c7442d50a4074a68bbcd80654e8ec2"
+    },
+    {
+      "path": "diagnostics/TRIA_K3_SOURCE_DOMAIN_FUNCTIONAL_PRESERVATION_FEASIBILITY_V02/227_candidate.bin",
+      "bytes": 2448,
+      "sha256": "d9078185d884e9f2ba6b0c35e0eec1d0b5e95cdfc4eb47fe1371ed240ee42d12",
+      "git_blob_sha1": "edb82d52b656fa4533703a9ed871534f3ee1c860"
+    },
+    {
+      "path": "diagnostics/TRIA_K3_SOURCE_DOMAIN_FUNCTIONAL_PRESERVATION_FEASIBILITY_V02/349_anchor.bin",
+      "bytes": 2448,
+      "sha256": "6f76acebca8f4566aabd37ec0cd8e1b622cce571e073e0329b28b7c88ad1b804",
+      "git_blob_sha1": "93b73ddb01f828ff8714c3787c4a8592447b3e89"
+    },
+    {
+      "path": "diagnostics/TRIA_K3_SOURCE_DOMAIN_FUNCTIONAL_PRESERVATION_FEASIBILITY_V02/349_candidate.bin",
+      "bytes": 2448,
+      "sha256": "690b76b6fb58878fb59217989fb9c66cb2d89f71a25059228fb7576a4a7fc8d5",
+      "git_blob_sha1": "d3564440e63e4cfc410dae123818376dbaa855b8"
+    }
+  ],
+  "unique_content_hashes": 8,
+  "source_commit": "65e8ccc34e23efe9b19f7870ad64a993f1da1262",
+  "sha256_readback_count": 12
+}

@@ -1,0 +1,11 @@
+{
+  "already_exact": 14,
+  "commit": "65e8ccc34e23efe9b19f7870ad64a993f1da1262",
+  "inventory_partitions": 15,
+  "manifest_sha256": "e449feb1acbe6c716721534e1a52174e39f60c05e49659c6acad6258b1ce4a5a",
+  "new_files": 33,
+  "pins": 25,
+  "source_count": 706,
+  "status": "QUALIFICATION_CUSTODY_PUBLICATION_PASS_SCOPED",
+  "tree": "2a70148e22b14d94d5446f3aa47fa42cdfa79806"
+}

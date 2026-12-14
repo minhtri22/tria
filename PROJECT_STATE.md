@@ -1,10 +1,15 @@
-# TRIA — trạng thái tại mốc phục hồi 2026-12-14
+# TRIA — trạng thái CP194 (2026-12-14)
 
-- Checkpoint khoa học đã xác nhận gần nhất: CP193, 80 ID lịch sử theo hồ sơ CP192; CP194 chưa có checkpoint canonical riêng.
-- K3: bảo toàn toàn bộ chức năng observer FAIL_SCOPED; tự chủ lựa chọn tri thức UNRESOLVED; học nhiều bước không mất tri thức UNRESOLVED.
-- B306 giữ nguyên hai anchor và hai candidate CP192.
-- Qualification hiệu chỉnh hằng số affine: 8/8 PASS_SCOPED; 1536 đối chiếu, 18 fixture, không đổi dấu chứng chỉ. S349 unit16, delta 0.00759659889697425. Terminal SHA-256 94c45bab73c15b42e584b38d16317e667cc5b4a587871a85dff63aafbbfb978a.
-- Qualification này không phải scientific verdict mới. Full-domain analysis LOCKED; zero model calls, LP and updates.
-- Repository recovery V01 IN_PROGRESS. Không tuyên bố canonical lineage đủ 80, full raw custody hay restore PASS trước khi đối chiếu độc lập.
+Scientific parent CP193; 80 ID lịch sử, 0 mới. CP194 là kết toán qualification + quản trị, không phải kết luận khoa học mới.
 
-Nguồn: CP192 lineage, CP193 Remote-MCP checkpoint, [operator-local terminal](./diagnostics/TRIA_K3_AFFINE_INTERCEPT_STATIC_QUALIFICATION_V01_OPERATOR_LOCAL/terminal.json).
+| Vấn đề khoa học | Verdict |
+|---|---|
+| Bảo toàn toàn bộ chức năng observer | FAIL_SCOPED |
+| Tự chủ lựa chọn tri thức | UNRESOLVED |
+| Học nhiều bước không mất tri thức | UNRESOLVED |
+
+Qualification affine SQ01–SQ08 PASS_SCOPED, 1536/1536 so sánh, 18 fixtures; SHA-256 terminal 94c45bab73c15b42e584b38d16317e667cc5b4a587871a85dff63aafbbfb978a. 25 đầu vào qualification được công bố và xác minh bản sao. 4.790 tệp nguồn được băm SHA-256; 25 báo cáo và 80 ID duy nhất, readback exact. 706 tệp source/custody, toàn bộ 148 Python, 12 đường dẫn trọng số (8 nội dung duy nhất) đã công bố. 739 tệp từ clean Git clone được băm lại tại commit 65e8ccc34e23efe9b19f7870ad64a993f1da1262. 721/4790 tệp worktree gốc có replica GitHub được chứng thực; 4069 tệp (3106451974 byte) chưa có replica GitHub được kiểm chứng. Không tuyên bố không có bản sao nào khác.
+
+**RECOVERY_PASS_SCOPED_FULL_CUSTODY_HOLD.** Chưa distinct acceptance; main chưa merge; raw replica và checkpoint history đầy đủ ngoài mốc tài liệu chưa chứng minh. K3 full-domain LOCKED, zero model calls, LP, weight updates.
+
+[CP194](checkpoints/CP194.json) · [Restore receipt](evidence/recovery/clean_git_restore_receipt_v01.json) · [Qualification terminal](diagnostics/TRIA_K3_AFFINE_INTERCEPT_STATIC_QUALIFICATION_V01_OPERATOR_LOCAL/terminal.json).

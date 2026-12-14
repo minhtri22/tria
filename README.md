@@ -1,10 +1,19 @@
 # TRIA — nghiên cứu năng lực học liên tục
 
-Nhánh phục hồi V01, chưa phải canonical được nghiệm thu. Bảo toàn PRECODE/Stage 0 và từng phiên bản nghiên cứu. Mục tiêu: nhận diện tri thức, bảo toàn chức năng và thu nhận tri thức mới; không suy diễn rằng ba điều kiện này đã đủ.
+**Recovery V01 · CP194 · PASS_SCOPED / FULL_CUSTODY_HOLD.** Nhánh phục hồi chưa merge main. Mục tiêu: nhận diện tri thức, bảo toàn chức năng, thu nhận tri thức mới; ba điều kiện cần chưa được chứng minh đủ.
 
-- [Trạng thái dự án](PROJECT_STATE.md)
-- [Roadmap](ROADMAP.md)
-- [Hồ sơ phục hồi](governance/RECOVERY_V01.md)
-- [Kiểm kê cấp gốc Machine-1](evidence/recovery/worktree_root_inventory.json)
+| Điểm bắt đầu | Nội dung |
+|---|---|
+| [PROJECT_STATE.md](PROJECT_STATE.md) | Trạng thái và khóa admission |
+| [ROADMAP.md](ROADMAP.md) | Thứ tự ưu tiên khoa học |
+| [lineage.md](lineage.md) | 80 ID khoa học lịch sử, append-only |
+| [knowledge/lineage_index_v01.json](knowledge/lineage_index_v01.json) | Chỉ mục định danh và nguồn |
+| [Dòng thời gian](docs/RESEARCH_TIMELINE_V01.md) | Các mốc PRECODE → CP193/CP194 |
+| [CP194](checkpoints/CP194.json) | Checkpoint quản trị |
+| [B306 model manifest](models/B306_MANIFEST_V01.json) | 12 đường dẫn trọng số niêm phong |
+| [Source publication manifest](evidence/recovery/source_publication_manifest_v01.json) | 706 tệp, 148 Python |
+| [Full hash inventory](evidence/recovery/hash_partitions_v01/terminal.json) | 4.790 tệp, 15 phân đoạn |
+| [Restore runbook](docs/RECOVERY_RESTORE_V01.md) | Khôi phục và giới hạn |
+| [Governance](governance/RECOVERY_V01.md) | Các nghĩa vụ và HOLD |
 
-Không mở phép thử mới. Không sửa model B306. Nguồn chính thức chỉ được chuyển sang main sau nghiệm thu độc lập và đủ bằng chứng phục hồi.
+Đường dẫn nguồn/evidence lịch sử giữ nguyên để không phá hash binding hoặc khả năng tái lập. Không chuyển file vật lý vào cấu trúc mới cho đến khi có kế hoạch tương thích. Source files root và src/ được ánh xạ bằng manifest. Không chạy model, LP, TRAIN/TEST hoặc K3 full-domain khi chưa có admission riêng.
