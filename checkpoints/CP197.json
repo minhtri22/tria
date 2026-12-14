@@ -1,0 +1,49 @@
+{
+  "checkpoint": 197,
+  "parent_checkpoint": 196,
+  "operation": "TRIA_K3_ANCHOR_CORRECT_SUBDOMAIN_PRESERVATION_DESIGN",
+  "status": "DESIGN_COMPLETE_SCOPED_GEOMETRY_SIZING_PASS",
+  "source_commit": "58da76336887b7c38ac5a9518c432bd789654e32",
+  "knowledge_ids": 83,
+  "new_knowledge_ids": 0,
+  "model_calls": 0,
+  "LP": 0,
+  "updates": 0,
+  "observer_array_reads": 0,
+  "design_only": true,
+  "sizing_event": 6942,
+  "sizing_pins": {
+    "diagnostics/TRIA_K3_ANCHOR_CORRECT_SUBDOMAIN_PRESERVATION_DESIGN_V01_sizing.py": "7ba1a96cd750b2ad22370a37150cbcc3fd43fde74165ef717d8e32d16480b023",
+    "diagnostics/TRIA_K3_ANCHOR_CORRECT_SUBDOMAIN_PRESERVATION_DESIGN_V01/sizing_terminal.json": "22cd30ad5201e1c4388053fa22cb28ca0b5070d990098c65dbf67708848d6b48",
+    "diagnostics/TRIA_K3_ANCHOR_CORRECT_SUBDOMAIN_PRESERVATION_DESIGN_V01/geometry_sizing_rows.json": "425f87bbd1104381ebac0ccc180e40e93fb9792a15eba9a38aa6cd2725688f54"
+  },
+  "geometry_sizing": {
+    "227": {
+      "whole_positive": 1166,
+      "stable_mixed": 140,
+      "unstable_positive_estimate": 148,
+      "positive_piece_obligations": 489,
+      "estimated_positive_boxes": 1454,
+      "obligations_with_targets_upper": 1657,
+      "near_degenerate_polygons": 0,
+      "nnz_upper_estimate": 2299357
+    },
+    "349": {
+      "whole_positive": 1128,
+      "stable_mixed": 157,
+      "unstable_positive_estimate": 175,
+      "positive_piece_obligations": 629,
+      "estimated_positive_boxes": 1460,
+      "obligations_with_targets_upper": 1759,
+      "near_degenerate_polygons": 9,
+      "nnz_upper_estimate": 2424866
+    }
+  },
+  "exact_lifted_coverage": "NOT_RUN",
+  "coefficient_construction": "NOT_RUN",
+  "nonzero_acquisition_feasibility": "NOT_RUN",
+  "scientific_execution_admission": false,
+  "lineage_unchanged": true,
+  "design_path": "TRIA_K3_ANCHOR_CORRECT_SUBDOMAIN_PRESERVATION_DESIGN_V01_VI.md",
+  "next": "TRIA_K3_ANCHOR_CORRECT_SUBDOMAIN_PRESERVATION_FEASIBILITY_EXECUTION"
+}

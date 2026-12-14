@@ -1,5 +1,8 @@
 # TRIA — trạng thái CP194 (2026-12-14)
 
+> **CP197 design update:** anchor-correct subdomain preservation V01 designed, source-only geometry sizing complete, 83 IDs unchanged. Exact lifted coverage/coefficient feasibility and scientific execution NOT_RUN. [Design](TRIA_K3_ANCHOR_CORRECT_SUBDOMAIN_PRESERVATION_DESIGN_V01_VI.md) · [CP197](checkpoints/CP197.json).
+
+
 > **CP196 research update:** SCL-K01..K03, 83 scientific IDs, full-domain localization completed SELF_QA_PASS_SCOPED. Research branch inherits exact CP195; recovery PR #2 unchanged. No new training or LP. See [scientific report](TRIA_K3_SOURCE_DOMAIN_CERTIFICATE_COVERAGE_LOCALIZATION_V02_SCIENTIFIC_LINEAGE_VI.md) and [scientific settlement](checkpoints/CP196.json).
 
 

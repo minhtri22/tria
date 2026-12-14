@@ -1,0 +1,80 @@
+{
+  "LP": 0,
+  "checks": {
+    "CP196_aggregate_continuity": "PASS",
+    "anchor_pins": "PASS",
+    "geometry": "PASS",
+    "no_observer_access": "PASS",
+    "projected_area_accounting": "PASS"
+  },
+  "design_only": true,
+  "knowledge_ids": 83,
+  "limits": "FP64 projected polygon sizing only; no exact lifted polytope construction, no solver, no formal coverage or numerical soundness claim; near-degenerate regions must not be discarded in future certification.",
+  "members": {
+    "geometry_sizing_rows.json": {
+      "bytes": 95049,
+      "sha256": "425f87bbd1104381ebac0ccc180e40e93fb9792a15eba9a38aa6cd2725688f54"
+    }
+  },
+  "model_calls": 0,
+  "observer_reads": 0,
+  "operation": "TRIA_K3_ANCHOR_CORRECT_SUBDOMAIN_PRESERVATION_DESIGN",
+  "parent": 196,
+  "pins": {
+    "TRIA_K3_SOURCE_DOMAIN_FUNCTIONAL_PRESERVATION_FEASIBILITY_V02.py": "aca6c1a3be7716851025ad469fba970b69b67de07978c9cac210e70c390ad69c",
+    "TRIA_KNOWLEDGE_TRANSFER_K3_V01.py": "2bef539940212a49dd14ee8c968718e795513ac33e180079dc2498c203d79529",
+    "diagnostics/TRIA_K3_SOURCE_DOMAIN_FUNCTIONAL_PRESERVATION_FEASIBILITY_V02/227_anchor.bin": "806fa7d0639fb4d9c55ce504a956349400a89d4f80646ff2f1712f1dc28caeb1",
+    "diagnostics/TRIA_K3_SOURCE_DOMAIN_FUNCTIONAL_PRESERVATION_FEASIBILITY_V02/349_anchor.bin": "6f76acebca8f4566aabd37ec0cd8e1b622cce571e073e0329b28b7c88ad1b804",
+    "diagnostics/TRIA_K3_SOURCE_DOMAIN_FUNCTIONAL_PRESERVATION_FEASIBILITY_V02/terminal.json": "3fd9e56ee2c55ff7088284bd7ad07a46fd1816027658a2ad2c3967a0561482c9"
+  },
+  "results": {
+    "227": {
+      "activation_regions": 704,
+      "area_relative_error_max": 6.73495249200076e-14,
+      "conservative_added_nnz_upper": 4456915,
+      "conservative_hinge_count_upper": 52960,
+      "floor_band_obligations": 1908,
+      "high_band_regions": 489,
+      "low_band_regions": 253,
+      "max_activation_regions_per_box": 5,
+      "near_degenerate_polygons": 0,
+      "positive_region_obligations": 1655,
+      "positive_regions": 489,
+      "projected_vertices_total": 3678,
+      "stable_empty": 26,
+      "stable_nonpositive_min": 166,
+      "stable_partial": 140,
+      "unstable_boxes_examined": 156,
+      "unstable_empty_boxes": 8,
+      "unstable_nonpositive_upper": 48,
+      "unstable_positive_boxes": 148,
+      "unstable_unresolved": 156,
+      "whole_positive": 1166
+    },
+    "349": {
+      "activation_regions": 1182,
+      "area_relative_error_max": 3.5404730629593984e-14,
+      "conservative_added_nnz_upper": 4731601,
+      "conservative_hinge_count_upper": 56224,
+      "floor_band_obligations": 2051,
+      "high_band_regions": 629,
+      "low_band_regions": 294,
+      "max_activation_regions_per_box": 16,
+      "near_degenerate_polygons": 9,
+      "positive_region_obligations": 1757,
+      "positive_regions": 629,
+      "projected_vertices_total": 4474,
+      "stable_empty": 28,
+      "stable_nonpositive_min": 185,
+      "stable_partial": 157,
+      "unstable_boxes_examined": 219,
+      "unstable_empty_boxes": 44,
+      "unstable_nonpositive_upper": 4,
+      "unstable_positive_boxes": 175,
+      "unstable_unresolved": 219,
+      "whole_positive": 1128
+    }
+  },
+  "status": "DESIGN_GEOMETRY_SIZING_PASS_SCOPED",
+  "updates": 0
+}
