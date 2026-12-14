@@ -1,0 +1,159 @@
+{
+  "schema": "TRIA_FCP01_STATIC_IMPLEMENTATION_CANDIDATE_V01",
+  "parent_cp": 102,
+  "prereg_sha256": "d226a1671adfadb3efa801955738697808d657da1deab4ae766bf9e101c81fa8",
+  "review_sha256": "d57c4b0823702c748ae3b3c6743ff49f41f86f2ef4f17fdd2b0f32741b1aad8e",
+  "source": {
+    "TRIA_FCP01_CORE_V01.py": "f4437659e4f2464522161008c8d1eb0a8bd66c674e73fe8c360ed1a4b51da0da",
+    "TRIA_FCP01_CUSTODY_V01.py": "b76a8d58704440c987fcf367bd937107399dd74f542b3c7434185540820800fe",
+    "TRIA_FCP01_SCORER_V01.py": "2b3decb9d2e62d815bd86425e573f4d3b098232cae4775d80027e64f7b12d714",
+    "TRIA_FCP01_CONTROL_V01.py": "318e123c791eaec08e971c3608ba4ac241a53955e13935ee9f9dee698e250f72",
+    "TRIA_FCP01_OFFLINE_V01.py": "0159f98d32b1dbe88d3c8c382f8ce284a43b4af94bea8ea74850e400abf94487",
+    "TRIA_FCP01_ROLE_V01.py": "0e9c5522003649868d19f30a788ade6a26473d46865387b245efcc6981b437b7"
+  },
+  "static_inspection": [
+    {
+      "path": "TRIA_FCP01_CORE_V01.py",
+      "sha256": "f4437659e4f2464522161008c8d1eb0a8bd66c674e73fe8c360ed1a4b51da0da",
+      "lines": 297,
+      "functions": [
+        "require",
+        "sha",
+        "f64",
+        "exact",
+        "qpair",
+        "unpair",
+        "finite",
+        "vec",
+        "norms",
+        "displacement",
+        "caps",
+        "directed",
+        "normalize",
+        "candidate",
+        "margin",
+        "base_jacobian",
+        "make_primary",
+        "make_secondary",
+        "guard",
+        "combine_checks",
+        "sparse_rows",
+        "dot_sparse",
+        "primal",
+        "certificate",
+        "solve_phase",
+        "search_direction"
+      ],
+      "classes": [
+        "Hold"
+      ],
+      "no_main": true,
+      "no_optimizer_calls": true,
+      "no_process_launch": true,
+      "model_call_sites": 1,
+      "solver_call_sites": 1,
+      "no_full_custody_import": true
+    },
+    {
+      "path": "TRIA_FCP01_CUSTODY_V01.py",
+      "sha256": "b76a8d58704440c987fcf367bd937107399dd74f542b3c7434185540820800fe",
+      "lines": 108,
+      "functions": [
+        "pinned",
+        "load_frozen",
+        "role_package",
+        "historical"
+      ],
+      "classes": [],
+      "no_main": true,
+      "no_optimizer_calls": true,
+      "no_process_launch": true,
+      "model_call_sites": 0,
+      "solver_call_sites": 0
+    },
+    {
+      "path": "TRIA_FCP01_SCORER_V01.py",
+      "sha256": "2b3decb9d2e62d815bd86425e573f4d3b098232cae4775d80027e64f7b12d714",
+      "lines": 117,
+      "functions": [
+        "predicate",
+        "conjunction",
+        "implication",
+        "classify",
+        "arm_anchor",
+        "two_anchors",
+        "validate_slot",
+        "panel_for_slot",
+        "score_from_panel"
+      ],
+      "classes": [],
+      "no_main": true,
+      "no_optimizer_calls": true,
+      "no_process_launch": true,
+      "model_call_sites": 1,
+      "solver_call_sites": 0
+    },
+    {
+      "path": "TRIA_FCP01_CONTROL_V01.py",
+      "sha256": "318e123c791eaec08e971c3608ba4ac241a53955e13935ee9f9dee698e250f72",
+      "lines": 168,
+      "functions": [
+        "pack",
+        "canonical",
+        "unpack",
+        "construct_role",
+        "score_sealed"
+      ],
+      "classes": [
+        "Store",
+        "Budget",
+        "Protocol"
+      ],
+      "no_main": true,
+      "no_optimizer_calls": true,
+      "no_process_launch": true,
+      "model_call_sites": 0,
+      "solver_call_sites": 0
+    },
+    {
+      "path": "TRIA_FCP01_OFFLINE_V01.py",
+      "sha256": "0159f98d32b1dbe88d3c8c382f8ce284a43b4af94bea8ea74850e400abf94487",
+      "lines": 95,
+      "functions": [
+        "read_manifest",
+        "equal",
+        "verify_lp",
+        "verify_slots"
+      ],
+      "classes": [],
+      "no_main": true,
+      "no_optimizer_calls": true,
+      "no_process_launch": true,
+      "model_call_sites": 0,
+      "solver_call_sites": 0
+    },
+    {
+      "path": "TRIA_FCP01_ROLE_V01.py",
+      "sha256": "0e9c5522003649868d19f30a788ade6a26473d46865387b245efcc6981b437b7",
+      "lines": 27,
+      "functions": [
+        "construct"
+      ],
+      "classes": [],
+      "no_main": true,
+      "no_optimizer_calls": true,
+      "no_process_launch": true,
+      "model_call_sites": 0,
+      "solver_call_sites": 0,
+      "no_full_custody_import": true
+    }
+  ],
+  "syntax_compiler_run": false,
+  "imports_executed": false,
+  "model_calls": 0,
+  "solver_calls": 0,
+  "qualification": false,
+  "execution_authorized": false,
+  "implementation_scope": "FUNCTIONAL_COMPONENT_SOURCE_CANDIDATE; INTEGRATED_ROLE_TRANSPORT_MONITOR_AND_OFFLINE_PROVENANCE_PENDING",
+  "knowledge_ids": 38
+}

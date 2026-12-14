@@ -1,0 +1,49 @@
+{
+  "schema": "FCP02_OWNER_SCIENTIFIC_EXECUTION_GRANT_V01",
+  "parent_checkpoint": 138,
+  "scientific_execution_authorized": true,
+  "authorized": true,
+  "proposal_sha256": "1fae277b84df280600d211bd4772f46885d6c71bbd9b6275cff3abf0464c4ca9",
+  "purpose": "FCP02_SCIENTIFIC_ONE_SHOT",
+  "prereg_sha256": "f0a698e1fec0a431fbe8d9cba3b51441e3be1bf46b7110fcf2304d4fcdd2b156",
+  "reviewer_sha256": "d1dde35051917c55e0f4ab140f6040bf02218e5c2a60dc6a13cdec4811bdb21e",
+  "route": "ORDINARY_NATIVE_CORE",
+  "architecture": "B306",
+  "anchors": [
+    "S227/W500",
+    "S349/W500"
+  ],
+  "scales": [
+    "1",
+    "1/2"
+  ],
+  "limits": {
+    "base": 512,
+    "k2": 1024,
+    "k1": 1024,
+    "lp": 4
+  },
+  "max_batches": 10,
+  "max_logical_rows": 2560,
+  "cwd": ".",
+  "seconds": 120,
+  "active_seconds": 105,
+  "rss": 1073741824,
+  "artifact_limit": 100663296,
+  "terminal_reserve": 8388608,
+  "blas_threads": 1,
+  "solver_threads": 1,
+  "invocations": 1,
+  "retry": 0,
+  "frozen_checkpoint": 41,
+  "train_test": false,
+  "optimizer": false,
+  "qualification_authorized": false,
+  "assurance": "TRUSTED_PROCEDURAL_ONLY",
+  "operation_id": "fcp02-v02-scientific-one-shot",
+  "source_manifest_sha256": "1d7f9d13bfbbc705e02cb46ffb1aa42c468e42f7373d7aa5ea9c77cb6e7be7ae",
+  "runtime_sha256": "31f466eeb180e5bd34503478e82af2a55565a69c8ee4b73361f280c85a15e9c0",
+  "authority_provenance": "Explicit affirmative Owner decision in current conversation on exact CP138 proposal and manifest; recorded by Author, not cryptographic Owner signature.",
+  "owner_decision": "Accept COMPLETE_STATIC_SCOPE; approve exact proposal and source manifest; authorize one FCP02 attempt via Ordinary Native Core. No TRAIN/TEST, optimizer, new qualification, fallback or retry. Stop on contract violation; preserve raw evidence for independent acceptance.",
+  "knowledge_ids": 41
+}

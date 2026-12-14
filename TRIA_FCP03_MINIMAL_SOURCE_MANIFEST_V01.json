@@ -1,0 +1,74 @@
+{
+  "schema": "FCP03_MINIMAL_SOURCE_MANIFEST_V01",
+  "prereg_sha256": "a318316c5f60e2f5fa7cacdf5254e36f76a54c69bb50f59e33bc3eff282592bd",
+  "reviewer_sha256": "d906f24a37180f830c4cc8ee85c3a4272f6a61324991ac31fc45dfa1226f58e1",
+  "implementation_complete": true,
+  "frozen_checkpoint": 41,
+  "kernel_sha256": "78b7b0aec72821d0cad6e110e31abd910652611da3133d0da88810a9df5cfec5",
+  "active_source": {
+    "TRIA_FCP02_SELECTOR_V01.py": "8255eb8030cddc54ee1e4cf42a64c1651f373146e97e1173e67b3bd14c418d1f",
+    "TRIA_FCP02_ASSAY_V01.py": "b138b2957cb6c9bd744030ca015f0af6af25b813c054eef97041ebb5e355e6dd",
+    "TRIA_FCP01_CORE_V01.py": "f4437659e4f2464522161008c8d1eb0a8bd66c674e73fe8c360ed1a4b51da0da",
+    "TRIA_FCP01_SCORER_V01.py": "2b3decb9d2e62d815bd86425e573f4d3b098232cae4775d80027e64f7b12d714",
+    "TRIA_FCP01_CONTROL_V01.py": "318e123c791eaec08e971c3608ba4ac241a53955e13935ee9f9dee698e250f72",
+    "TRIA_FCP01_CUSTODY_V01.py": "b76a8d58704440c987fcf367bd937107399dd74f542b3c7434185540820800fe",
+    "TRIA_FCP01_ROLE_V02.py": "622cdeb103a8f8d13423b038a10a138bce61dab5ff098c40e2f0e0eabbcdf122",
+    "TRIA_FCP01_INTEGRATION_V02.py": "dd096b3893b6ab2fba0758924793e3f1023fdf394ad3c95168289afca5b412b5",
+    "TRIA_FCP01_OFFLINE_V01.py": "0159f98d32b1dbe88d3c8c382f8ce284a43b4af94bea8ea74850e400abf94487",
+    "TRIA_FCP01_PRACTICAL_RUNNER_V03.py": "2a255b15687df1872b41777a412d1051eda8b84d3250c34d3f12cdc734b62b9e",
+    "TRIA_PPB_CODEC_V01.py": "a2db7d1b86b90d3aeb414c87387c11a46c61723432877532e575a5e67fdcd89b",
+    "TRIA_PPB_EXTERNAL_SUPERVISOR_V01.py": "52fab465100281a1c61d5002633c80cd53b78e12f275f85a098335e53da26cc1",
+    "TRIA_FCP03_ASSAY_V01.py": "79015afa969bcf93d7a56ae319b2015b6c0c159a131227660117943cb222560e",
+    "TRIA_FCP03_PRACTICAL_RUNNER_V01.py": "7df9b4aa9c24fd3d129f6b2c75d61fbea37a6cdce6bda008f693ba7f10bcaa82"
+  },
+  "runtime_sha256": "31f466eeb180e5bd34503478e82af2a55565a69c8ee4b73361f280c85a15e9c0",
+  "solver_runtime_review": {
+    "path": "TRIA_FCP01_DISTINCT_P01_P02_REVIEWER_RECEIPT_V01.json",
+    "sha256": "1da4a7235737c7b5e0adb6bd4947696e2fa4bb5791775c9b81569f2b026a4426"
+  },
+  "resource_estimate": "64*11 MiB LP input +64*2 MiB cert +64*.25 MiB output +64*1.5 MiB base +64*.45 MiB other +34 MiB reserves =1006.8 MiB indicative envelope; not proven upper bound. Dynamic enforced artifact ceiling and pre-call reserve, stop HOLD on excess; no truncation. Disk capacity and runtime pin/compile checked before worker execution.",
+  "source_checks": "Inherited exact hashes bound from FCP02 manifest; all source hashes and compile checked by runner before worker. No separate qualification.",
+  "scope": {
+    "purpose": "FCP03_SCIENTIFIC_ONE_SHOT",
+    "prereg_sha256": "a318316c5f60e2f5fa7cacdf5254e36f76a54c69bb50f59e33bc3eff282592bd",
+    "reviewer_sha256": "d906f24a37180f830c4cc8ee85c3a4272f6a61324991ac31fc45dfa1226f58e1",
+    "route": "ORDINARY_NATIVE_CORE",
+    "architecture": "B306",
+    "anchors": [
+      "S227/W500",
+      "S349/W500"
+    ],
+    "scales": [
+      "1"
+    ],
+    "arms": [
+      "LP_FIXED_FULL",
+      "DIRECT_GRADIENT_FULL"
+    ],
+    "horizon": 16,
+    "limits": {
+      "base": 16384,
+      "k2": 16384,
+      "k1": 16384,
+      "lp": 64
+    },
+    "max_batches": 192,
+    "max_logical_rows": 49152,
+    "cwd": ".",
+    "seconds": 900,
+    "active_seconds": 870,
+    "rss": 1073741824,
+    "artifact_limit": 1073741824,
+    "terminal_reserve": 33554432,
+    "blas_threads": 1,
+    "solver_threads": 1,
+    "invocations": 1,
+    "retry": 0,
+    "frozen_checkpoint": 41,
+    "train_test": false,
+    "optimizer": false,
+    "qualification_authorized": false,
+    "assurance": "TRUSTED_PROCEDURAL_ONLY",
+    "operation_id": "fcp03-v02-scientific-one-shot"
+  }
+}

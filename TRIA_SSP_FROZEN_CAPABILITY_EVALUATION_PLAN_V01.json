@@ -1,0 +1,145 @@
+{
+  "schema": "TRIA_SSP_FROZEN_CAPABILITY_EVALUATION_PLAN_V01",
+  "parent_checkpoint": 152,
+  "status": "FROZEN_INPUTS_VERIFIED_EVALUATION_NOT_ADMITTED",
+  "authority": "Owner explicitly requests preparation and says TEST not opened in current turn. No inference of TEST/composition permission. No new job, no model invocation, no feature/label read, no weight changes. Future separate explicit evaluation authorization required.",
+  "models": {
+    "A": {
+      "seed": 227,
+      "path": "diagnostics/SSP_DORMANT_READOUT_ACQUISITION_V01/A_state.bin",
+      "bytes": 2448,
+      "sha256": "8285d44e09a6aec8a3f6b21fe4b2ef21fefcb26d91e7e4ec59a602034f6b7a0c"
+    },
+    "B": {
+      "seed": 349,
+      "path": "diagnostics/SSP_DORMANT_READOUT_ACQUISITION_V01/B_state.bin",
+      "bytes": 2448,
+      "sha256": "9b401efbdd3834175e7378b9a394946b5a9798ec0862cec8a256392453c918b8"
+    }
+  },
+  "ssp_manifest_sha256": "4a6c24cfe70afdd92fd756e5655e61cdfa71fc141a49fc2f7f225d84b91bf2c1",
+  "ssp_terminal_sha256": "75007000d33ea66871df0816aa4b8751a00ce797c255162f8646b1a1241f5fae",
+  "historical": {
+    "icc_checkpoint": 41,
+    "root": "D:/WORK/RESEARCH/ICC/diagnostics/CCC_A001_V02",
+    "manifest_sha256": "d710fa734a5ab47930404ff4aaa120a11c381fa02fe4a87e9a43547bfff631dc",
+    "commitment_sha256": "75bda5625f6cd2ce99005ae3e085cf32e0753001775ddc30bc39ab6a8a45b609",
+    "roster_sha256": "3cea785a07d6e13ac5a8f94191b4ac56d931cdfda6e5b4e2613ff7215f303df5",
+    "test_features_sha256": "215c7ddf80aeaac5ace1269b49a48a72728972f4c1dc31cf363c426848d70f94",
+    "pins": {
+      "227/S/atomic_test.bin": {
+        "bytes": 24576,
+        "sha256": "ab84baa05d32edf445d7b626de06b3e61e202a0e1a5bbfdca86dcb876d112c14"
+      },
+      "227/S/composition-W500-H-d1.bin": {
+        "bytes": 24576,
+        "sha256": "2a858b0ca1f1c78f39aba7207a276025337fe10998caab1d400de996fd39cc18"
+      },
+      "227/S/composition-W500-H-d2.bin": {
+        "bytes": 49152,
+        "sha256": "1f1daba96d5153fa128bb43c1e0b617af334e72a38da7492fe073f56f80ba14e"
+      },
+      "227/S/composition-W500-H-d3.bin": {
+        "bytes": 98304,
+        "sha256": "47db035369ed1b7ed6370efbc96a137eedf5dc7e0903aca34f95374d35c7a86b"
+      },
+      "227/S/composition-W500-S-d1.bin": {
+        "bytes": 24576,
+        "sha256": "b71bdc209b7f61174561071885766715022b7122ffced983e2f2bcfacc0c095d"
+      },
+      "227/S/composition-W500-S-d2.bin": {
+        "bytes": 49152,
+        "sha256": "d0667fd55bfd64aaf35fd1074a39cebf9d13fe06f550a7b51164ab182f337d8d"
+      },
+      "227/S/composition-W500-S-d3.bin": {
+        "bytes": 98304,
+        "sha256": "97fa6c0d9114c63c02b1b92b39015b5abf4774ab5a65ffae2960a6539aacdb4f"
+      },
+      "227/S/scores.json": {
+        "bytes": 152494,
+        "sha256": "3840e2e43893ec6a6d8056b4137ab22adda4d1e08782075010a2b8db97a6646b"
+      },
+      "349/S/atomic_test.bin": {
+        "bytes": 24576,
+        "sha256": "602f74c91a1b86f01718faeb55db7d8ed441efbce2a5196dd6e654efba1fdcd1"
+      },
+      "349/S/composition-W500-H-d1.bin": {
+        "bytes": 24576,
+        "sha256": "1f263d30d4a511bd3520c825d12f69455725d08f7b3dafa409bb1ab6bc3045fb"
+      },
+      "349/S/composition-W500-H-d2.bin": {
+        "bytes": 49152,
+        "sha256": "3c618506ec000e0d78e07709563f734227969b9b1308b726906c2ea2090f4e1a"
+      },
+      "349/S/composition-W500-H-d3.bin": {
+        "bytes": 98304,
+        "sha256": "6f860560d68a7fab638bc5336a023a4e54a64c010cf6d83718e30230ae976695"
+      },
+      "349/S/composition-W500-S-d1.bin": {
+        "bytes": 24576,
+        "sha256": "20c7e5b6830766cef260a9419d7a457a91738bbe7428532792cbab74fccb4cba"
+      },
+      "349/S/composition-W500-S-d2.bin": {
+        "bytes": 49152,
+        "sha256": "dffba70380c4fdd62faf10c52c40124426e4ecddab2255943d58595d235103f1"
+      },
+      "349/S/composition-W500-S-d3.bin": {
+        "bytes": 98304,
+        "sha256": "ef13a98f6fa33dfead89f0635419c1c2ef8554dced07eb6ba1ee41d47ec02dce"
+      },
+      "349/S/scores.json": {
+        "bytes": 152782,
+        "sha256": "cb5f4eacda433474ffea4badbbd969fd3f670d3627cf3588b9861dee0aaa031d"
+      },
+      "private/draw.json": {
+        "bytes": 322,
+        "sha256": "217a41f8a1c805a59947fa47f58c89e3cbd59f972298230abacc056ffb7dd484"
+      },
+      "private/roster.json": {
+        "bytes": 220161,
+        "sha256": "3cea785a07d6e13ac5a8f94191b4ac56d931cdfda6e5b4e2613ff7215f303df5"
+      },
+      "private/test_x.bin": {
+        "bytes": 32768,
+        "sha256": "215c7ddf80aeaac5ace1269b49a48a72728972f4c1dc31cf363c426848d70f94"
+      },
+      "test_release.bin": {
+        "bytes": 32768,
+        "sha256": "215c7ddf80aeaac5ace1269b49a48a72728972f4c1dc31cf363c426848d70f94"
+      }
+    },
+    "limitation": "Historical CCC TEST previously evaluated other models. Held out from these SSP fits, not globally untouched or fresh independent test; same assignment/split, no new task transfer claim."
+  },
+  "source": {
+    "lc01/model.py": "78b7b0aec72821d0cad6e110e31abd910652611da3133d0da88810a9df5cfec5",
+    "lc01/cp01.py": "0e65a8fe7f018778d171d6a01c4f552c782305f5b4ee385a9129526c2171de8e",
+    "CCC_A001_RUNNER_V02.py": "b7344db6ce3edb39b1c36d3532ee67925e34d76f00990bc4610f05553dbeb266"
+  },
+  "evaluation": {
+    "atomic": "Original fixed CCC held-out 256 rows per model; 64/operator, 128/group. Verify roster commitment, disjointness from SSP train rows, keep labels with scorer until both models' outputs sealed. Use frozen B306, correct strict sign, route strict .5, signed margin gamma .04999/.05/.05001 with existing 1e-9 guard; report all operator counts, min margins, ties, sensitivity, K1 baseline historical W500 held-out exact status separately. Existing CP152 512 train outputs for depth1 parity after verifying complete keys and matching state hashes, no extra train forward.",
+    "composition": "Reuse CCC/CP01 exact keys r=0..3,e=0..1,x in {0,1}^4, q sequence length 1,2,3; H hard native sign and S soft sigmoid continuation. Native previous poststate only, no oracle feedback. 512,2048,8192 rows per interface/model. Verify raw prefix causality, bitwise protected copy, independent route provenance 2e-15, exact interface replay, depth1 sign parity against same checkpoint union of sealed train and new test; separate K1-only/K2-only/mixed, all prefixes strict logit/state/route sign, interior dependency witness and mixed last-step switch witness at depths2/3. Compare historical W500 K1 composition on identical keys and historical held-out K1 predictions only after authorization; distinguish baseline failure from loss. No new baseline forward planned.",
+    "primary": "Both models all held-out rows sign correct, all robust margin and routing, all H/S prefixes correct and required coverage. Valid definite failure => FAIL_SCOPED; sensitivity/coverage without definite failure => UNRESOLVED; invalid evidence/missing => HOLD. Report generalization, hard composition, soft composition, old function preservation separately even if aggregate fails. No refit/retry/test-driven model selection.",
+    "budget": {
+      "test_rows": 512,
+      "composition_rows": 43008,
+      "total_new_rows": 43520,
+      "model_batches": 14,
+      "updates": 0,
+      "LP": 0,
+      "attempts": 1,
+      "retry": 0,
+      "proposed_seconds": 120,
+      "proposed_sampled_rss_bytes": 1073741824,
+      "proposed_artifact_bytes": 16777216
+    },
+    "scope": "Evaluate only two exact endpoints; no learned rule generalization to other assignments, no arbitrary depth, no intrinsic autonomy, no transfer claim; S349 large coefficients and S227 margin near target disclosed."
+  },
+  "test_authorized": false,
+  "composition_authorized": false,
+  "train_authorized": false,
+  "optimizer_authorized": false,
+  "architecture_change": false,
+  "new_jobs": 0,
+  "new_forwards": 0,
+  "knowledge_ids": 44
+}

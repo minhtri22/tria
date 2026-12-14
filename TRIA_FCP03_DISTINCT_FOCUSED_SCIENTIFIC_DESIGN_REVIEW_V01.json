@@ -1,0 +1,96 @@
+{
+  "schema": "FCP03_DISTINCT_FOCUSED_SCIENTIFIC_DESIGN_REVIEW_V01",
+  "operation": "TRIA_FCP03_DISTINCT_FOCUSED_SCIENTIFIC_DESIGN_REVIEW",
+  "parent_checkpoint": 144,
+  "reviewer": "Rex — Reviewer B",
+  "provenance": {
+    "agent_id": "agt_43f441015b15f99e724b083b9eae9ae6",
+    "session_id": "ses_c12d3198833d5b391715317bf0982797",
+    "lease_epoch": 145,
+    "scope": "Direct focused independent review of exact Native Core readback; registered publication session, not historical cryptographic chat attestation."
+  },
+  "candidate_path": "TRIA_FCP03_MULTI_STEP_FUNCTIONAL_PRESERVATION_SCIENTIFIC_QUESTION_AND_MINIMAL_DESIGN_V01_VI.md",
+  "candidate_sha256": "97a99f54a4e6108dab64a53db68e09be76bd5caf0c9559209d16c60c995d1341",
+  "verdict": "ACCEPTED_CORE_SCIENTIFIC_DESIGN",
+  "canonical_lock": "HOLD_TARGETED_QC_AGGREGATION",
+  "dispositions": {
+    "Q_P": "PASS_SCOPED_DESIGN",
+    "Q_C": "PASS_SCOPED_POLICY_COMPARISON_CONCEPT",
+    "horizon16": "PASS_SCOPED_DESIGN",
+    "information_cutoff": "PASS_SCOPED_TRUSTED_PROCEDURAL_DESIGN",
+    "per_step_update": "PASS_SCOPED_DESIGN",
+    "continuous_retention": "PASS_SCOPED_COMMITTED_STATES_ONLY",
+    "stop_rules": "PASS_SCOPED_DESIGN",
+    "logical_budget": "PASS_SCOPED_DESIGN",
+    "physical_budget": "PROPOSED_NOT_ADMITTED"
+  },
+  "required_corrections": [
+    {
+      "id": "R01",
+      "location": "V01 section 5 secondary advantage aggregation",
+      "finding": "The branch 'primary PASS with unresolved G and no complete paired comparison' is not exhaustive: one G anchor definite PASS or FAIL and the other unresolved already supplies one complete paired comparison, yet cannot meet the both-G-definite rule.",
+      "correction": "Preserve existing conservative two-anchor secondary estimand. With assay HOLD -> HOLD; primary FAIL -> NOT_ESTABLISHED; primary UNRESOLVED -> UNRESOLVED; primary PASS and any G UNRESOLVED -> UNRESOLVED; primary PASS and G PASS/PASS -> NOT_ESTABLISHED; primary PASS and both G definite with at least one G FAIL -> SUPPORTED_SCOPED. Report actual per-anchor paired L/G outcomes including an observed L PASS/G FAIL even when global secondary is unresolved; do not promote that single pair to the preregistered two-anchor result. No experimental change."
+    }
+  ],
+  "source_readbacks": {
+    "TRIA_FCP02_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md": "468c84e7c365dde48cfa16c78c37ba67d0af3488ef93096b06ec344eac80dfbd",
+    "TRIA_FCP02_DISTINCT_SCIENTIFIC_RESULT_ACCEPTANCE_V01.json": "21d55a4cc8461189990d4d58d35c7f0e1519e6ba5dd51c73dd9576058927ff28",
+    "TRIA_ICC_CCC_A001_FBS_A001_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md": "63e8c34578d7e3bd9f33e9e8c325ac3961699fc4e191b310db54feb6544c96ed",
+    "TRIA_FCP02_SELECTOR_V01.py": "8255eb8030cddc54ee1e4cf42a64c1651f373146e97e1173e67b3bd14c418d1f",
+    "TRIA_FCP01_CORE_V01.py": "f4437659e4f2464522161008c8d1eb0a8bd66c674e73fe8c360ed1a4b51da0da",
+    "TRIA_FCP01_SCORER_V01.py": "2b3decb9d2e62d815bd86425e573f4d3b098232cae4775d80027e64f7b12d714",
+    "diagnostics/FCP02_A001_V01/assay/manifest.json": "d0495c4fe407f41c03efaf7e7c7f93dd52b3f951e939161c612f98b73c604f29"
+  },
+  "scope": {
+    "architecture": "B306",
+    "frozen_icc_checkpoint": 41,
+    "anchors": [
+      "S227/W500",
+      "S349/W500"
+    ],
+    "arms": [
+      "LP_FIXED_FULL",
+      "DIRECT_GRADIENT_FULL"
+    ],
+    "paths": 4,
+    "horizon": 16,
+    "max_candidate_steps": 64,
+    "max_rows": 49152,
+    "max_batches": 192,
+    "max_lp": 64,
+    "wall_seconds_proposed": 900,
+    "rss_bytes_proposed": 1073741824,
+    "artifact_bytes_proposed": 1073741824,
+    "terminal_reserve_bytes_proposed": 33554432,
+    "attempts_proposed": 1,
+    "retries": 0
+  },
+  "resource_note": {
+    "max_lp_raw_matrix_MiB": 337.0302734375,
+    "max_lp_hex_matrix_MiB": 674.060546875,
+    "prior_fcp02_lp_input_max_bytes": 9847416,
+    "prior_fcp02_base_max_bytes": 1446494,
+    "scope": "Matrix arithmetic and previous artifact sizes, not a hard bound for all future evidence. Calculate complete serialized budget before admission; no default new qualification."
+  },
+  "limitations": [
+    "Comparison is between two fixed K2-only update policies, not equal-norm matched direction causality after divergence, compute parity or LP necessity.",
+    "16-step horizon exceeds historical first-loss steps 9/10 but is not a matched Adam trajectory or proof of retention beyond 16.",
+    "G02 strict per-step minimum-margin progress may stop an otherwise K1-retaining path; distinguish progress failure, K1 loss, K2 membership failure and observed-prefix retention. Rejected candidate K1 unobserved; no joint-acquisition claim from rejection. Do not relax thresholds post hoc.",
+    "Continuous retention means every committed state on a discrete diagnostic trajectory, not the interpolation or held-out generalization. First-step acquisition alone cannot support multi-step. External rule, not architecture-native autonomous learning.",
+    "Procedural isolation only; fresh K2 base consistency and exact release prior to K1 scorer required. No historical caps, K1 feedback or cross-path cache.",
+    "Resource ceilings are proposed, not measured or admitted. Historical missing-source deferral preserved, not a complete historical audit."
+  ],
+  "implementation_authorized": false,
+  "scientific_execution_authorized": false,
+  "qualification_authorized": false,
+  "train_test_locked": true,
+  "architecture_modification_authorized": false,
+  "new_jobs": 0,
+  "new_model_calls": 0,
+  "new_lp_calls": 0,
+  "new_knowledge_ids": 0,
+  "knowledge_ids": 44,
+  "FCP01": "CLOSED_PRESERVED",
+  "FCP02": "CLOSED_PRESERVED",
+  "next": "Author exact targeted R01 correction only and canonical preregistration candidate for Owner lock; no additional experimental arms, qualification or implementation."
+}

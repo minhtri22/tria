@@ -1,0 +1,150 @@
+{
+  "schema": "FCP01_P01_NATIVE_IDENTIFICATION_RECEIPT_V01",
+  "parent_checkpoint": 115,
+  "scope": "IDENTIFICATION_ONLY",
+  "records": [
+    {
+      "result": {
+        "acked_event_id": 0,
+        "exit_code": 0,
+        "job_id": "job_1c02afea518e49a447ed81b20f927710",
+        "node_job_id": "job_1c02afea518e49a447ed81b20f927710",
+        "proxy_job_id": "rjob_8d64899210ba5a16d06fd5a6ac6d75bb",
+        "result": {
+          "exit_code": 0,
+          "finished_at_ms": 1796916115013,
+          "job_id": "job_1c02afea518e49a447ed81b20f927710",
+          "protocol_version": 1,
+          "state": "SUCCEEDED"
+        },
+        "state": "SUCCEEDED",
+        "terminal": true,
+        "terminal_event_id": 6500,
+        "routing": {
+          "device_id": "dev_dd73ebfa742f468f2d212bade88c175b",
+          "device_name": "machine-1",
+          "hostname": "DESKTOP-4PSD0G2",
+          "device_state": "ONLINE",
+          "project_id": "prj_d2c68ce0aa26bdd659083cb0",
+          "task_id": "tsk_bf304825fea617d4e5ab1d53",
+          "binding_generation": 1
+        }
+      },
+      "stdout": {
+        "cursor": 0,
+        "data": "{\"elapsed_s\": 2.094000000040978, \"exe\": \"C:\\\\Users\\\\minht\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python312\\\\python.exe\", \"lp_calls\": 0, \"model_calls\": 0, \"packages\": {\"numpy\": {\"files\": {\"C:\\\\Users\\\\minht\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python312\\\\Lib\\\\site-packages\\\\numpy.libs\\\\libscipy_openblas64_-63c857e738469261263c764a36be9436.dll\": \"63c857e738469261263c764a36be9436ebdeaa272e340a828f42047a97131080\", \"C:\\\\Users\\\\minht\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python312\\\\Lib\\\\site-packages\\\\numpy.libs\\\\msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll\": \"a4c2229bdc2a2a630acdc095b4d86008e5c3e3bc7773174354f3da4f5beb9cde\", \"C:\\\\Users\\\\minht\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python312\\\\Lib\\\\site-packages\\\\numpy\\\\__init__.py\": \"b16a4f347c6583c878e1973a208564e01686b79cc70911ad0157e05d8eecda37\", \"C:\\\\Users\\\\minht\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python312\\\\Lib\\\\site-packages\\\\numpy\\\\_core\\\\_multiarray_umath.cp312-win_amd64.pyd\": \"f4523c2dfe641a904605029ce4a5046388bd61b18afc0594d34018b5e6d848f8\"}, \"root\": \"C:\\\\Users\\\\minht\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python312\\\\Lib\\\\site-packages\", \"version\": \"2.4.4\"}, \"scipy\": {\"files\": {\"C:\\\\Users\\\\minht\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python312\\\\Lib\\\\site-packages\\\\scipy.libs\\\\libscipy_openblas-64eda39e79589aedb16f58e5547eb599.dll\": \"64eda39e79589aedb16f58e5547eb599f0b5855505d56b9d40022e2eee354a0b\", \"C:\\\\Users\\\\minht\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python312\\\\Lib\\\\site-packages\\\\scipy\\\\__init__.py\": \"4c3ab17c56609249056db732aa2e196b3f21c923f8d4967a46cb63aa9f739b28\", \"C:\\\\Users\\\\minht\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python312\\\\Lib\\\\site-packages\\\\scipy\\\\io\\\\_fast_matrix_market\\\\_fmm_core.cp312-win_amd64.pyd\": \"3918a898ade2c78d93ddd302f1447a4442e5bef7d63107b73655d4d64aa8e814\", \"C:\\\\Users\\\\minht\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python312\\\\Lib\\\\site-packages\\\\scipy\\\\optimize\\\\_highspy\\\\_core.cp312-win_amd64.pyd\": \"99d5c437bca5ee91c8785721fe69b235b6b348cff9c27a7436501f4cc419baad\", \"C:\\\\Users\\\\minht\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python312\\\\Lib\\\\site-packages\\\\scipy\\\\optimize\\\\_highspy\\\\_highs_options.cp312-win_amd64.pyd\": \"98acb3f762673688fc402e893d3313d267733135f0e1c07ef508cbcdb4b2ad8f\", \"C:\\\\Users\\\\minht\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python312\\\\Lib\\\\site-packages\\\\scipy\\\\optimize\\\\_highspy\\\\_highs_wrapper.py\": \"1f2a701c25725dc78b53f0185ac802e74f74d484695c6c2127d51d907302994d\", \"C:\\\\Users\\\\minht\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python312\\\\Lib\\\\site-packages\\\\scipy\\\\optimize\\\\_linprog.py\": \"ecca09ba6dd109aff5ffa52beb4433dd63dfe1b7dea047e5fbe3abee728ae85b\", \"C:\\\\Users\\\\minht\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python312\\\\Lib\\\\site-packages\\\\scipy\\\\optimize\\\\_linprog_highs.py\": \"c7f71ee2c03dfc3a34283483708d7a940f8f3865ba0a4d1384b1c1748f3050a9\"}, \"root\": \"C:\\\\Users\\\\minht\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python312\\\\Lib\\\\site-packages\", \"version\": \"1.17.1\"}, \"threadpoolctl\": {\"files\": {\"C:\\\\Users\\\\minht\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python312\\\\Lib\\\\site-packages\\\\threadpoolctl.py\": \"12fb9526b6a74d2e686b7ec148dc165c3587999b14fa86984aa180e10802400b\"}, \"root\": \"C:\\\\Users\\\\minht\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python312\\\\Lib\\\\site-packages\", \"version\": \"3.6.0\"}}, \"python\": \"3.12.10\", \"python_sha256\": \"4d6f5f81a4bca11191c4c7c6b43632694d0a4ce74e068619d8fdc161d469859a\", \"scope\": \"IDENTIFICATION_ONLY_NO_MODEL_NO_LP\"}\r\n",
+        "eof": true,
+        "job_id": "job_1c02afea518e49a447ed81b20f927710",
+        "next_cursor": 3322,
+        "node_job_id": "job_1c02afea518e49a447ed81b20f927710",
+        "proxy_job_id": "rjob_8d64899210ba5a16d06fd5a6ac6d75bb",
+        "stream": "stdout",
+        "readback_state": "READ_OK",
+        "observation_refresh": "SUCCEEDED",
+        "routing": {
+          "device_id": "dev_dd73ebfa742f468f2d212bade88c175b",
+          "device_name": "machine-1",
+          "hostname": "DESKTOP-4PSD0G2",
+          "device_state": "ONLINE",
+          "project_id": "prj_d2c68ce0aa26bdd659083cb0",
+          "task_id": "tsk_bf304825fea617d4e5ab1d53",
+          "binding_generation": 1
+        }
+      },
+      "stderr": {
+        "cursor": 0,
+        "data": "",
+        "eof": true,
+        "job_id": "job_1c02afea518e49a447ed81b20f927710",
+        "next_cursor": 0,
+        "node_job_id": "job_1c02afea518e49a447ed81b20f927710",
+        "proxy_job_id": "rjob_8d64899210ba5a16d06fd5a6ac6d75bb",
+        "stream": "stderr",
+        "readback_state": "READ_OK",
+        "observation_refresh": "SUCCEEDED",
+        "routing": {
+          "device_id": "dev_dd73ebfa742f468f2d212bade88c175b",
+          "device_name": "machine-1",
+          "hostname": "DESKTOP-4PSD0G2",
+          "device_state": "ONLINE",
+          "project_id": "prj_d2c68ce0aa26bdd659083cb0",
+          "task_id": "tsk_bf304825fea617d4e5ab1d53",
+          "binding_generation": 1
+        }
+      }
+    },
+    {
+      "result": {
+        "acked_event_id": 0,
+        "exit_code": 0,
+        "job_id": "job_5f5d2246268155343b50977f4d4713ad",
+        "node_job_id": "job_5f5d2246268155343b50977f4d4713ad",
+        "proxy_job_id": "rjob_ac39c7f6ae9130140753088cc900b1fd",
+        "result": {
+          "exit_code": 0,
+          "finished_at_ms": 1796916190229,
+          "job_id": "job_5f5d2246268155343b50977f4d4713ad",
+          "protocol_version": 1,
+          "state": "SUCCEEDED"
+        },
+        "state": "SUCCEEDED",
+        "terminal": true,
+        "terminal_event_id": 6502,
+        "routing": {
+          "device_id": "dev_dd73ebfa742f468f2d212bade88c175b",
+          "device_name": "machine-1",
+          "hostname": "DESKTOP-4PSD0G2",
+          "device_state": "ONLINE",
+          "project_id": "prj_d2c68ce0aa26bdd659083cb0",
+          "task_id": "tsk_bf304825fea617d4e5ab1d53",
+          "binding_generation": 1
+        }
+      },
+      "stdout": {
+        "cursor": 0,
+        "data": "{\"_highspy/_highs_wrapper.py\": {\"excerpt\": [[151, \"            continue\"], [152, \"        else:\"], [153, \"            if key in (\\\"presolve\\\", \\\"parallel\\\"):\"], [154, \"                # handle fake bools (require bool -> str conversions)\"], [155, \"                if isinstance(val, bool):\"], [156, \"                    val = \\\"on\\\" if val else \\\"off\\\"\"], [164, \"                    continue\"], [165, \"            opt_type = _h.HighsOptionType(opt_type)\"], [166, \"            status, msg = check_option(highs, key, val)\"], [167, \"            if opt_type == _h.HighsOptionType.kBool:\"], [168, \"                if not isinstance(val, bool):\"], [169, \"                    warn(\"], [181, \"                setattr(highs_options, key, val)\"], [182, \"\"], [183, \"    opt_status = highs.passOptions(highs_options)\"], [184, \"    if opt_status == _h.HighsStatus.kError:\"], [185, \"        res.update(\"], [186, \"            {\"], [204, \"\"], [205, \"    # Solve the LP\"], [206, \"    run_status = highs.run()\"], [207, \"    if run_status == _h.HighsStatus.kError:\"], [208, \"        res.update(\"], [209, \"            {\"], [304, \"\"], [305, \"\"], [306, \"def check_option(highs_inst, option, value):\"], [307, \"    status, option_type = highs_inst.getOptionType(option)\"], [308, \"    hoptmanager = hopt.HighsOptionsManager()\"], [309, \"\"]], \"sha256\": \"1f2a701c25725dc78b53f0185ac802e74f74d484695c6c2127d51d907302994d\"}, \"_linprog_highs.py\": {\"excerpt\": [[95, \"                   mip_rel_gap=None,\"], [96, \"                   mip_max_nodes=None,\"], [97, \"                   **unknown_options):\"], [98, \"    r\\\"\\\"\\\"\"], [99, \"    Solve the following linear programming problem using one of the HiGHS\"], [100, \"    solvers:\"], [163, \"        the largest possible value for a ``HighsInt`` on the platform.\"], [164, \"        Ignored if not using the MIP solver.\"], [165, \"    unknown_options : dict\"], [166, \"        Optional arguments not used by this particular solver. If\"], [167, \"        ``unknown_options`` is non-empty, a warning is issued listing all\"], [168, \"        unused options.\"], [169, \"\"], [170, \"    Returns\"], [284, \"            simplex algorithm.\\\" Mathematical Programming 12.1 (1977): 361-371.\"], [285, \"    \\\"\\\"\\\"\"], [286, \"    if unknown_options:\"], [287, \"        message = (f\\\"Unrecognized options detected: {unknown_options}. \\\"\"], [288, \"                   \\\"These will be passed to HiGHS verbatim.\\\")\"], [289, \"        warn(message, OptimizeWarning, stacklevel=3)\"], [290, \"\"], [321, \"    A = csc_array(A)\"], [322, \"\"], [323, \"    options = {\"], [324, \"        'presolve': presolve,\"], [325, \"        'sense': ObjSense.kMinimize,\"], [326, \"        'solver': solver,\"], [335, \"        'simplex_dual_edge_weight_strategy':\"], [336, \"            simplex_dual_edge_weight_strategy_enum,\"], [337, \"        'simplex_strategy': s_c.SimplexStrategy.kSimplexStrategyDual,\"], [338, \"        'ipm_iteration_limit': maxiter,\"], [339, \"        'simplex_iteration_limit': maxiter,\"], [340, \"        'mip_rel_gap': mip_rel_gap,\"], [341, \"    }\"], [342, \"    options.update(unknown_options)\"], [343, \"\"], [344, \"    # np.inf doesn't work; use very large constant\"], [345, \"    rhs = _replace_inf(rhs)\"]], \"sha256\": \"c7f71ee2c03dfc3a34283483708d7a940f8f3865ba0a4d1384b1c1748f3050a9\"}, \"highs_version_constants\": {\"HIGHS_VERSION_MAJOR\": 1, \"HIGHS_VERSION_MINOR\": 12, \"HIGHS_VERSION_PATCH\": 0}, \"loaded_files\": {\"C:\\\\Users\\\\minht\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python312\\\\Lib\\\\site-packages\\\\numpy.libs\\\\libscipy_openblas64_-63c857e738469261263c764a36be9436.dll\": \"63c857e738469261263c764a36be9436ebdeaa272e340a828f42047a97131080\", \"C:\\\\Users\\\\minht\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python312\\\\Lib\\\\site-packages\\\\numpy\\\\__init__.py\": \"b16a4f347c6583c878e1973a208564e01686b79cc70911ad0157e05d8eecda37\", \"C:\\\\Users\\\\minht\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python312\\\\Lib\\\\site-packages\\\\scipy.libs\\\\libscipy_openblas-64eda39e79589aedb16f58e5547eb599.dll\": \"64eda39e79589aedb16f58e5547eb599f0b5855505d56b9d40022e2eee354a0b\", \"C:\\\\Users\\\\minht\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python312\\\\Lib\\\\site-packages\\\\scipy\\\\__init__.py\": \"4c3ab17c56609249056db732aa2e196b3f21c923f8d4967a46cb63aa9f739b28\", \"C:\\\\Users\\\\minht\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python312\\\\Lib\\\\site-packages\\\\scipy\\\\optimize\\\\_highspy\\\\_core.cp312-win_amd64.pyd\": \"99d5c437bca5ee91c8785721fe69b235b6b348cff9c27a7436501f4cc419baad\", \"C:\\\\Users\\\\minht\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python312\\\\Lib\\\\site-packages\\\\scipy\\\\optimize\\\\_highspy\\\\_highs_options.cp312-win_amd64.pyd\": \"98acb3f762673688fc402e893d3313d267733135f0e1c07ef508cbcdb4b2ad8f\", \"C:\\\\Users\\\\minht\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python312\\\\Lib\\\\site-packages\\\\scipy\\\\optimize\\\\_linprog_highs.py\": \"c7f71ee2c03dfc3a34283483708d7a940f8f3865ba0a4d1384b1c1748f3050a9\"}, \"lp_calls\": 0, \"model_calls\": 0, \"numpy\": \"2.4.4\", \"option_object_readback\": {\"dual_feasibility_tolerance\": {\"matches\": true, \"value\": 1e-09}, \"presolve\": {\"matches\": true, \"value\": \"off\"}, \"primal_feasibility_tolerance\": {\"matches\": true, \"value\": 1e-09}, \"random_seed\": {\"matches\": true, \"value\": 0}, \"simplex_iteration_limit\": {\"matches\": true, \"value\": 10000}, \"simplex_strategy\": {\"matches\": true, \"value\": 1}, \"solver\": {\"matches\": true, \"value\": \"simplex\"}, \"threads\": {\"matches\": true, \"value\": 1}, \"time_limit\": {\"matches\": true, \"value\": 10.0}}, \"pools\": [{\"architecture\": \"Haswell\", \"filepath\": \"C:\\\\Users\\\\minht\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python312\\\\Lib\\\\site-packages\\\\numpy.libs\\\\libscipy_openblas64_-63c857e738469261263c764a36be9436.dll\", \"internal_api\": \"openblas\", \"num_threads\": 1, \"prefix\": \"libscipy_openblas\", \"threading_layer\": \"pthreads\", \"user_api\": \"blas\", \"version\": \"0.3.31.188.0\"}, {\"architecture\": \"Haswell\", \"filepath\": \"C:\\\\Users\\\\minht\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python312\\\\Lib\\\\site-packages\\\\scipy.libs\\\\libscipy_openblas-64eda39e79589aedb16f58e5547eb599.dll\", \"internal_api\": \"openblas\", \"num_threads\": 1, \"prefix\": \"libscipy_openblas\", \"threading_layer\": \"pthreads\", \"user_api\": \"blas\", \"version\": \"0.3.30\"}], \"python\": \"3.12.10\", \"scipy\": \"1.17.1\", \"scope\": \"BACKEND_IDENTITY_AND_OPTION_INSPECTION_ONLY\"}\r\n",
+        "eof": true,
+        "job_id": "job_5f5d2246268155343b50977f4d4713ad",
+        "next_cursor": 6154,
+        "node_job_id": "job_5f5d2246268155343b50977f4d4713ad",
+        "proxy_job_id": "rjob_ac39c7f6ae9130140753088cc900b1fd",
+        "stream": "stdout",
+        "readback_state": "READ_OK",
+        "observation_refresh": "SUCCEEDED",
+        "routing": {
+          "device_id": "dev_dd73ebfa742f468f2d212bade88c175b",
+          "device_name": "machine-1",
+          "hostname": "DESKTOP-4PSD0G2",
+          "device_state": "ONLINE",
+          "project_id": "prj_d2c68ce0aa26bdd659083cb0",
+          "task_id": "tsk_bf304825fea617d4e5ab1d53",
+          "binding_generation": 1
+        }
+      },
+      "stderr": {
+        "cursor": 0,
+        "data": "",
+        "eof": true,
+        "job_id": "job_5f5d2246268155343b50977f4d4713ad",
+        "next_cursor": 0,
+        "node_job_id": "job_5f5d2246268155343b50977f4d4713ad",
+        "proxy_job_id": "rjob_ac39c7f6ae9130140753088cc900b1fd",
+        "stream": "stderr",
+        "readback_state": "READ_OK",
+        "observation_refresh": "SUCCEEDED",
+        "routing": {
+          "device_id": "dev_dd73ebfa742f468f2d212bade88c175b",
+          "device_name": "machine-1",
+          "hostname": "DESKTOP-4PSD0G2",
+          "device_state": "ONLINE",
+          "project_id": "prj_d2c68ce0aa26bdd659083cb0",
+          "task_id": "tsk_bf304825fea617d4e5ab1d53",
+          "binding_generation": 1
+        }
+      }
+    }
+  ],
+  "disposition": "INSTALLED_PINS_AND_PRE_SOLVE_OPTION_OBJECT_MATCH; ACTUAL_LP_EFFECTIVENESS_PENDING_Q04; EXACT_QUALIFICATION_ADMISSION_PENDING",
+  "qualification_run": false,
+  "scientific_attempts_consumed": 0
+}

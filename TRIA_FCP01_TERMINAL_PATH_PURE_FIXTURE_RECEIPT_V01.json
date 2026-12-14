@@ -1,0 +1,32 @@
+{
+  "schema": "FCP01_PURE_PATH_FIXTURE_V01",
+  "execution_scope": "Author local Python standard-library pure pathlib fixture; no Machine-1 job; no model, solver, training or scientific data",
+  "source_delta": {
+    "predecessor": "884d5bcb658d51c99ac1514a703cb073d22b268340618731126b331ec6416b73",
+    "successor": "2a255b15687df1872b41777a412d1051eda8b84d3250c34d3f12cdc734b62b9e",
+    "behavioral_line": 317,
+    "manifest_reference_line": 14
+  },
+  "tests": [
+    {
+      "path_type": "PureWindowsPath",
+      "old_manifest_check": false,
+      "new_manifest_check": true,
+      "distinct_keys": 3,
+      "paths": 3,
+      "missing_manifest_check": false
+    },
+    {
+      "path_type": "PurePosixPath",
+      "old_manifest_check": true,
+      "new_manifest_check": true,
+      "distinct_keys": 3,
+      "paths": 3,
+      "missing_manifest_check": false
+    }
+  ],
+  "verdict": "PASS_SCOPED_PURE_PATH",
+  "model_calls": 0,
+  "lp_calls": 0,
+  "native_jobs": 0
+}

@@ -1,0 +1,51 @@
+{
+  "schema": "TRIA_FCP01_TARGETED_INTEGRATION_SOURCE_CANDIDATE_V03",
+  "parent_cp": 106,
+  "prereg_sha256": "d226a1671adfadb3efa801955738697808d657da1deab4ae766bf9e101c81fa8",
+  "predecessor_manifest_sha256": "439900cfe41a3befcab8093c6ec21360358d8fb6fb090aeefc40cd2ae40c8898",
+  "source": {
+    "TRIA_FCP01_CONTROL_V01.py": "318e123c791eaec08e971c3608ba4ac241a53955e13935ee9f9dee698e250f72",
+    "TRIA_FCP01_CORE_V01.py": "f4437659e4f2464522161008c8d1eb0a8bd66c674e73fe8c360ed1a4b51da0da",
+    "TRIA_FCP01_CUSTODY_V01.py": "b76a8d58704440c987fcf367bd937107399dd74f542b3c7434185540820800fe",
+    "TRIA_FCP01_INTEGRATION_V02.py": "dd096b3893b6ab2fba0758924793e3f1023fdf394ad3c95168289afca5b412b5",
+    "TRIA_FCP01_OFFLINE_V01.py": "0159f98d32b1dbe88d3c8c382f8ce284a43b4af94bea8ea74850e400abf94487",
+    "TRIA_FCP01_ROLE_V01.py": "0e9c5522003649868d19f30a788ade6a26473d46865387b245efcc6981b437b7",
+    "TRIA_FCP01_ROLE_V02.py": "622cdeb103a8f8d13423b038a10a138bce61dab5ff098c40e2f0e0eabbcdf122",
+    "TRIA_FCP01_SCORER_V01.py": "2b3decb9d2e62d815bd86425e573f4d3b098232cae4775d80027e64f7b12d714",
+    "TRIA_FCP01_ROLE_V03.py": "66d2393f6cbe444382a56fb83148c302edf9500bc9394bd53fdea4dff93c8205",
+    "TRIA_FCP01_INTEGRATION_V03.py": "b9947a895bf51ef023f350559cba47d940dee0aa96895a3aa1a17ad78989a17c",
+    "TRIA_FCP01_DUMMY_QUALIFICATION_ENTRY_V01.py": "6ec01a89bbeb8b61a761640c3c1709b854ce663b7a16ff6ca5e25a0ebe6f70e2"
+  },
+  "new_source": {
+    "TRIA_FCP01_ROLE_V03.py": "66d2393f6cbe444382a56fb83148c302edf9500bc9394bd53fdea4dff93c8205",
+    "TRIA_FCP01_INTEGRATION_V03.py": "b9947a895bf51ef023f350559cba47d940dee0aa96895a3aa1a17ad78989a17c",
+    "TRIA_FCP01_DUMMY_QUALIFICATION_ENTRY_V01.py": "6ec01a89bbeb8b61a761640c3c1709b854ce663b7a16ff6ca5e25a0ebe6f70e2"
+  },
+  "predecessor_exact_pins_verified": 8,
+  "new_exact_pins_verified": 3,
+  "host_inventory_readonly": {
+    "TRIA/TRIA_PPB_EXTERNAL_SUPERVISOR_V01.py": "52fab465100281a1c61d5002633c80cd53b78e12f275f85a098335e53da26cc1",
+    "TRIA/TRIA_JC01_STREAM_CUSTODY_QA_V01.py": "07712244c3dae40b9f4d1af7846c77a6ca5239bdf80bfe4df21c96f10b1b738c",
+    "ICC/lc01/physical_supervisor.py": "d5c9f9e188ebc2640c8aeb52c4ad1952931afbb177e8970a7d38216ab0559589",
+    "ICC/lc01/scientific_supervisor.py": "52a5a7c2fb4ba740d29ae02beb9649a70c04c791e724feb504152f0ef5ab29a1",
+    "ICC/lc01/runtime_image_fixture.py": "9e5d272a03337ca9a57156df9dd38d877f716bc2bca10c040e0a8a24a0a938c8",
+    "ICC/lc01/runtime_order.py": "77f3656418df11b763f765aab13bf6ae614e8d1c51760f5e573fbd473269b009",
+    "ICC/srm_v01_runtime_binding.py": "d0a7e9eb5ff6e6d66ff18950c30246828cfd07f6e9435b43097c55786bb506e9"
+  },
+  "author_static_text_inspection_only": true,
+  "ast_compile_run": false,
+  "active_role_source": [
+    "TRIA_FCP01_CORE_V01.py",
+    "TRIA_FCP01_ROLE_V03.py"
+  ],
+  "controller_source": "TRIA_FCP01_INTEGRATION_V03.py",
+  "qualification_entry_source": "TRIA_FCP01_DUMMY_QUALIFICATION_ENTRY_V01.py",
+  "scientific_entry": "LOCKED_R03_NO_ACTUAL_HOST_BINDING",
+  "qualification_entry": "LOCKED_R03_NO_ACTUAL_HOST_BINDING",
+  "host_binding": "HOLD_NO_ELIGIBLE_BINDING_ESTABLISHED_IN_INSPECTED_EXISTING_MECHANISMS",
+  "qualification_fixture_scope": "Q01_Q02_SOURCE_PREPARED_Q03_DUMMY_INPUT_EXPECTATION_PREPARED_Q03_Q07_ACTUAL_HOST_INTEGRATION_PENDING",
+  "distinct_review": "PENDING",
+  "reviewer_report_status": "OWNER_SUPPLIED_READ_ONLY_REVIEW_NOT_CANONICALLY_ATTESTED_BY_REVIEWER",
+  "knowledge_ids": 38,
+  "scientific_attempts_consumed": 0
+}

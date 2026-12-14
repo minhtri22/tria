@@ -1,0 +1,99 @@
+{
+  "schema": "FCP01_PRACTICAL_SCIENTIFIC_ADMISSION_V03",
+  "parent_checkpoint": 126,
+  "reviewer_publication_lease_epoch": 126,
+  "purpose": "FCP01_SCIENTIFIC_ONE_SHOT",
+  "authorized": true,
+  "qualification_authorized": false,
+  "scientific_execution_authorized": true,
+  "prereg_sha256": "d226a1671adfadb3efa801955738697808d657da1deab4ae766bf9e101c81fa8",
+  "assurance_sha256": "994747d07da35be499ed6282463f46ec2a0816e310b5990a7646e693cce4650f",
+  "source_manifest_sha256": "867a51ece15d53378415df4c2722100a2a505ee038ef22bd7d49478636dde3e9",
+  "owner_receipt": {
+    "path": "TRIA_FCP01_OWNER_SCIENTIFIC_ONE_SHOT_GRANT_V01.json",
+    "sha256": "da2e042b713e7e8c301642b0cb17ac2faf58a25df2649a0d89fb3c292f8852be"
+  },
+  "distinct_static_review": {
+    "path": "TRIA_FCP01_DISTINCT_P01_P02_REVIEWER_RECEIPT_V01.json",
+    "sha256": "1da4a7235737c7b5e0adb6bd4947696e2fa4bb5791775c9b81569f2b026a4426"
+  },
+  "solver_runtime_review": {
+    "path": "TRIA_FCP01_DISTINCT_P01_P02_REVIEWER_RECEIPT_V01.json",
+    "sha256": "1da4a7235737c7b5e0adb6bd4947696e2fa4bb5791775c9b81569f2b026a4426"
+  },
+  "distinct_qualification_acceptance": {
+    "path": "TRIA_FCP01_DISTINCT_QUALIFICATION_ACCEPTANCE_V01.json",
+    "sha256": "f17baca070d6147a9676d0fba8a3e068a8cf7e69a2e040eb247d8b24af3e813a"
+  },
+  "preflight_receipt": {
+    "path": "TRIA_FCP01_P01_RUNTIME_PREFLIGHT_RECEIPT_V01.json",
+    "sha256": "a62cc751a46966de41195e76d83ffc4c1a84e8e33236212187e3e6114f712cbd"
+  },
+  "runtime": {
+    "python_exe": "C:\\Users\\minht\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+    "python_sha256": "4d6f5f81a4bca11191c4c7c6b43632694d0a4ce74e068619d8fdc161d469859a",
+    "files": {
+      "C:\\Users\\minht\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-63c857e738469261263c764a36be9436.dll": "63c857e738469261263c764a36be9436ebdeaa272e340a828f42047a97131080",
+      "C:\\Users\\minht\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\numpy.libs\\msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll": "a4c2229bdc2a2a630acdc095b4d86008e5c3e3bc7773174354f3da4f5beb9cde",
+      "C:\\Users\\minht\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\numpy\\__init__.py": "b16a4f347c6583c878e1973a208564e01686b79cc70911ad0157e05d8eecda37",
+      "C:\\Users\\minht\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\numpy\\_core\\_multiarray_umath.cp312-win_amd64.pyd": "f4523c2dfe641a904605029ce4a5046388bd61b18afc0594d34018b5e6d848f8",
+      "C:\\Users\\minht\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\scipy.libs\\libscipy_openblas-64eda39e79589aedb16f58e5547eb599.dll": "64eda39e79589aedb16f58e5547eb599f0b5855505d56b9d40022e2eee354a0b",
+      "C:\\Users\\minht\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\scipy\\__init__.py": "4c3ab17c56609249056db732aa2e196b3f21c923f8d4967a46cb63aa9f739b28",
+      "C:\\Users\\minht\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\scipy\\io\\_fast_matrix_market\\_fmm_core.cp312-win_amd64.pyd": "3918a898ade2c78d93ddd302f1447a4442e5bef7d63107b73655d4d64aa8e814",
+      "C:\\Users\\minht\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\scipy\\optimize\\_highspy\\_core.cp312-win_amd64.pyd": "99d5c437bca5ee91c8785721fe69b235b6b348cff9c27a7436501f4cc419baad",
+      "C:\\Users\\minht\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\scipy\\optimize\\_highspy\\_highs_options.cp312-win_amd64.pyd": "98acb3f762673688fc402e893d3313d267733135f0e1c07ef508cbcdb4b2ad8f",
+      "C:\\Users\\minht\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\scipy\\optimize\\_highspy\\_highs_wrapper.py": "1f2a701c25725dc78b53f0185ac802e74f74d484695c6c2127d51d907302994d",
+      "C:\\Users\\minht\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\scipy\\optimize\\_linprog.py": "ecca09ba6dd109aff5ffa52beb4433dd63dfe1b7dea047e5fbe3abee728ae85b",
+      "C:\\Users\\minht\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\scipy\\optimize\\_linprog_highs.py": "c7f71ee2c03dfc3a34283483708d7a940f8f3865ba0a4d1384b1c1748f3050a9",
+      "C:\\Users\\minht\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\threadpoolctl.py": "12fb9526b6a74d2e686b7ec148dc165c3587999b14fa86984aa180e10802400b"
+    }
+  },
+  "solver_attestation": {
+    "version": "1.17.1",
+    "backend_verified": true,
+    "verification_scope": "INSTALLED_BUILD_AND_PRE_SOLVE_OPTION_OBJECT_ONLY; ACTUAL_LP_EFFECTIVENESS_PENDING_Q04",
+    "effective_options": {
+      "presolve": false,
+      "primal_feasibility_tolerance": 1e-9,
+      "dual_feasibility_tolerance": 1e-9,
+      "time_limit": 10,
+      "maxiter": 10000,
+      "threads": 1,
+      "random_seed": 0
+    },
+    "runtime_review_sha256": "1da4a7235737c7b5e0adb6bd4947696e2fa4bb5791775c9b81569f2b026a4426",
+    "permitted_warnings": [
+      "Unrecognized options detected: {'threads': 1, 'random_seed': 0}. These will be passed to HiGHS verbatim."
+    ]
+  },
+  "runtime_sha256": "31f466eeb180e5bd34503478e82af2a55565a69c8ee4b73361f280c85a15e9c0",
+  "kernel_path": "D:\\WORK\\RESEARCH\\ICC\\lc01\\model.py",
+  "kernel_sha256": "78b7b0aec72821d0cad6e110e31abd910652611da3133d0da88810a9df5cfec5",
+  "icc_root": "D:\\WORK\\RESEARCH\\ICC",
+  "frozen_checkpoint": 41,
+  "frozen_docs_pre_dispatch": "11/11 MATCH; binary and slice pins checked in locked custodian before model computation",
+  "limits": {
+    "base": 1024,
+    "candidate": 7168,
+    "lp": 8
+  },
+  "seconds": 180,
+  "rss": 1073741824,
+  "blas_threads": 1,
+  "solver_threads": 1,
+  "artifact_limit": 268435456,
+  "terminal_reserve": 1048576,
+  "invocations": 1,
+  "retry": 0,
+  "assurance": "TRUSTED_PROCEDURAL_ONLY",
+  "operation_id": "fcp01-practical-scientific-v03-once",
+  "route": "ORDINARY_NATIVE_CORE",
+  "scientific_anchors": true,
+  "train_test": false,
+  "optimizer": false,
+  "qualification_native_terminal_preserved": {
+    "event": 6508,
+    "state": "FAILED"
+  },
+  "scope_limitation": "Qualification accepted scoped; no independent in-solve thread measurement or hard OS isolation. Preserve exact runtime identity digest and originally qualified solver attestation; acceptance receipt separately binds actual qualification evidence."
+}

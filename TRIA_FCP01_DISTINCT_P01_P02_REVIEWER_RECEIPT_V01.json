@@ -1,0 +1,105 @@
+{
+  "schema": "FCP01_DISTINCT_P01_P02_REVIEWER_RECEIPT_V01",
+  "operation": "TRIA_FCP01_P01_P02_FOCUSED_DISPOSITION_AND_OWNER_QUALIFICATION_ADMISSION",
+  "review_checkpoint": 119,
+  "publication_parent_checkpoint": 120,
+  "icc_frozen_checkpoint": 41,
+  "reviewer": "Rex — Reviewer B",
+  "provenance": {
+    "source": "Direct publication by the conversational assistant that authored the preceding CP119 independent review in this conversation; not an Author transcription or a new review.",
+    "agent_id": "agt_a8a5a5c916b7c2387a38bb7f48ea80e2",
+    "session_id": "ses_76740b2521b7b48cf2261c2ab9c1af7b",
+    "lease_epoch": 121,
+    "authentication_scope": "Native Core registered publication session and task lease; retrospective publication of existing conversational review, not a claim of a historical signed Reviewer session or independently cryptographically verified chat identity.",
+    "owner_recorded_attachment_sha256": "d88e4f0e896c7465d09a0b7b8ade77377977ff1f8b129f9b3ef776a645583af1",
+    "attachment_hash_independently_verified": false
+  },
+  "verdict": "ACCEPTED FOR BOUNDED QUALIFICATION",
+  "P01": "PASS_SCOPED_IDENTIFICATION_PRE_SOLVE",
+  "P02": "PASS_SCOPED_STATIC_READINESS",
+  "qualification_entry_readiness": "ACCEPTED_SCOPED",
+  "implementation_corrections_required": 0,
+  "prereg_sha256": "d226a1671adfadb3efa801955738697808d657da1deab4ae766bf9e101c81fa8",
+  "assurance_sha256": "994747d07da35be499ed6282463f46ec2a0816e310b5990a7646e693cce4650f",
+  "source_manifest_sha256": "142319537f33dff7d60de0755e85525c9bb19a3066fa826545214aaf9236ca81",
+  "readiness_report_sha256": "9a7038cb71300ab1a227ea584e2a2aba8c8ca01f663006f02cc7af16d2514fc8",
+  "preflight_receipt_sha256": "a62cc751a46966de41195e76d83ffc4c1a84e8e33236212187e3e6114f712cbd",
+  "owner_grant_sha256": "176689997f142b775e3db4768e9d7b4b092ec0a277668692b2b49779021de1b3",
+  "evidence": {
+    "native_terminal_events": [
+      6500,
+      6502
+    ],
+    "native_terminal_disposition": "2/2 SUCCEEDED EXIT0",
+    "stdout_stderr": "4/4 EXACT MATCH EOF",
+    "runtime": {
+      "python": "3.12.10",
+      "numpy": "2.4.4",
+      "scipy": "1.17.1",
+      "highs": "1.12.0",
+      "threadpoolctl": "3.6.0",
+      "historical_pins": "MATCH",
+      "openblas_pools": [
+        1,
+        1
+      ],
+      "option_object_readback": "9/9 MATCH",
+      "actual_LP_effectiveness": "PENDING_Q04"
+    },
+    "source_delta": {
+      "exact_new_pins": "4/4 MATCH",
+      "predecessor_manifest_pins": "16/16 PRESERVED",
+      "new_source": {
+        "TRIA_FCP01_TERMINAL_POLICY_V01.py": "96bf961a7349938d4ffa521f2b89abf040cd125a8eb31fa115987a3ebd60d2f7",
+        "TRIA_FCP01_READINESS_FIXTURES_V02.py": "0428c0670545db8c0a1532ee631b64886a64d0041b742b202ef1c511278d6ca2",
+        "TRIA_FCP01_PRACTICAL_RUNNER_V02.py": "884d5bcb658d51c99ac1514a703cb073d22b268340618731126b331ec6416b73",
+        "TRIA_FCP01_PRACTICAL_DUMMY_ENTRY_V02.py": "7bc6efbca861058724ef444f1d0790543df79d72e35bfffb240b23f9d0b848cb"
+      }
+    },
+    "historical_PPB_primitives": "receipt, exit7, stop exact readback matched; not equivalence of new supervisor",
+    "Q02": "fixture design accepted; not run",
+    "Q06": "practical assurance readiness accepted; synthetic policy not run",
+    "Q07": "fixture design accepted; not run"
+  },
+  "qualification_scope": {
+    "groups": [
+      "Q01",
+      "Q02",
+      "Q03",
+      "Q04",
+      "Q05",
+      "Q06",
+      "Q07"
+    ],
+    "purpose": "FCP01_NONSCIENTIFIC_DUMMY_QUALIFICATION_ONLY",
+    "entry": "TRIA_FCP01_PRACTICAL_DUMMY_ENTRY_V02.py",
+    "interpreter": "C:\\Users\\minht\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+    "cwd": ".",
+    "operation_id": "fcp01-practical-dummy-qualification-v02-once",
+    "admission_file": "TRIA_FCP01_PRACTICAL_DUMMY_ADMISSION_V02.json",
+    "limits": {
+      "base": 512,
+      "candidate": 3584,
+      "lp": 4,
+      "elapsed_seconds": 180,
+      "rss_per_process": 1073741824,
+      "blas_threads": 1,
+      "solver_threads": 1,
+      "artifact_limit": 268435456,
+      "terminal_reserve": 1048576,
+      "invocations": 1,
+      "retry": 0
+    },
+    "assurance": "TRUSTED_PROCEDURAL_ONLY",
+    "actual_os_isolation_claim": false
+  },
+  "conditions": "Owner grant CP120 already recorded. Author must bind authentic receipt provenance and exact admission file digest, verify ordinary native admission; actual LP effectiveness and Q01-Q07 remain untested. No repeat static review required absent concrete discrepancy. No scientific anchors, TRAIN/TEST, optimizer, retry or Research Adapter.",
+  "publication_only": true,
+  "qualification_run": false,
+  "scientific_execution_authorized": false,
+  "new_execution_jobs": 0,
+  "new_model_forwards": 0,
+  "new_solver_calls": 0,
+  "scientific_attempts_consumed": 0,
+  "knowledge_ids": 38
+}

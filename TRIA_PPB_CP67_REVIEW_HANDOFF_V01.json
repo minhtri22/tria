@@ -1,0 +1,174 @@
+{
+  "status": "AUTHOR_HANDOFF_READY_NOT_REVIEWER_ACCEPTANCE",
+  "operation": "TRIA_PROTECTION_PROGRESS_MINIMAL_IMPLEMENTATION_AND_NO_MODEL_QUALIFICATION",
+  "reviewer": "Reviewer B — distinct independent review",
+  "checkpoint": 67,
+  "task_id": "tsk_bf304825fea617d4e5ab1d53",
+  "project_id": "prj_d2c68ce0aa26bdd659083cb0",
+  "device": "machine-1",
+  "attempt_id": "PPB_A001",
+  "prereg_sha256": "5da1033d9161825b7ea748d8bebc212f1259e2604b52fbe00e5ae3b17a5daee5",
+  "execution_source_pins": {
+    "MSSE_R8_XOR_CONTEXT_RETENTION_V01.py": "970eacf6c9ceb06710b8c71082de060fc06874eb277ffe5a43cb607d10333d42",
+    "TRIA_PPB_CODEC_V01.py": "a2db7d1b86b90d3aeb414c87387c11a46c61723432877532e575a5e67fdcd89b",
+    "TRIA_PPB_EXTERNAL_SUPERVISOR_V01.py": "52fab465100281a1c61d5002633c80cd53b78e12f275f85a098335e53da26cc1",
+    "TRIA_PPB_OFFLINE_READER_V01.py": "941283096d49c4c340c719b43abba337fa80db317d9dc14f11ad12ac5f80ab94",
+    "TRIA_PPB_POLICY_V01.py": "b6edca35186270b66a65b5cddab7074c166e12ade57d7a843f579d45c1547f24",
+    "TRIA_PPB_QUALIFY_V01.py": "2fb2be3b27a9bfa769a60450c5b821293e37efc4ccdccb567b812c0c57c72f50",
+    "TRIA_PPB_ROUTE_V01.py": "2e74f87e74dcffab457f6c5835dbb70151ff4e105b8a85bc9d29459dc5dd8b9e",
+    "TRIA_PPB_SCORER_V01.py": "3a9f94ad7034abc62972122b3651e09acc99ab5a7beffcd92118116d62543a70",
+    "TRIA_PPB_WORKER_V01.py": "33200e7b21c62b787d66e74bf1fd9c7047231cc3769f23ef637a3102bdbcc8d3",
+    "TRIA_PPB_WORKER_V02.py": "c18c48780e8af1caba8bcc9203b5136e14e8053153b90645bd95badf3185c3d3",
+    "TRIA_PPB_WORKER_V03.py": "aaf05d8648925b44b9aa1cd8b4592efa0aba64da8afa0398809a26c786e473ed",
+    "TRIA_PROTECTION_PROGRESS_MATCHED_FORK_PREREG_V01_VI.md": "5da1033d9161825b7ea748d8bebc212f1259e2604b52fbe00e5ae3b17a5daee5",
+    "src/tria_stage0/graphs/common.py": "6367647320778f90e8a3811388cfc78b3145a344d9e5b2d13845cd71ad11cdf0",
+    "src/tria_stage0/graphs/modular.py": "91c110e352191ce894724115ea94e4feb7cec568e817bf5d492e0eb67aabded6",
+    "src/tria_stage0/measurement/path_primitives.py": "8724cc85bfcd3316c2e1efab56abb1e11f273f606aab559c439fa1109ad74e45"
+  },
+  "matched_fixture_source": {
+    "path": "TRIA_PPB_READER_MATCHED_FIXTURE_V01.py",
+    "sha256": "188b74d3540959e908b7f1d25b020431c8ff0d62499c6486b545ae891ce2dcab"
+  },
+  "evidence_root": "evidence/PROTECTION_PROGRESS",
+  "receipt_pins": {
+    "QUALIFICATION_V01/receipt.json": "144be6a8999b939a25cf03420b4844abd1c6950629d888a23731a70931b9975f",
+    "RESIDUAL_QUALIFICATION_V02/receipt.json": "740971056ba599d8308656adec865f96c90b9ab0b6f1dd5921239894efdeed40",
+    "EXTERNAL_SUPERVISOR_QUAL_V01/receipt.json": "c6e134610f4ceb1076203920629d3797a33bc84c01711633b2ebabf788667ede",
+    "ROUTE_INTEGRATION_QUAL_V01/receipt.json": "9d157043d297775240a9cbddfcf3ea579e0a1c5f87823bf5acd7f58226b1268a",
+    "READER_MATCHED_QUAL_V01/receipt.json": "36ec2bdd5facb749f456edbec7edb09ebf7b2bec628500af00ce051b067eaf78",
+    "ROUTE_INTEGRATION_QUAL_V01/primary/manifest.json": "7b00c10bf6828aaca67d764026acf2fd084bbd98d775062605c1bab54db9bea8",
+    "ROUTE_INTEGRATION_QUAL_V01/backup/manifest.json": "7b00c10bf6828aaca67d764026acf2fd084bbd98d775062605c1bab54db9bea8",
+    "READER_MATCHED_QUAL_V01/decision/manifest.json": "f2fa22fbe71d5157299704930f0d4c7a630f554c69a637b8c838c44134293ce4"
+  },
+  "author_audit": {
+    "admission_exists": false,
+    "attempt_exists": false,
+    "custody_audit": {
+      "admission_exists": false,
+      "attempt_exists": false,
+      "backup_files": 404,
+      "exit_code": 0,
+      "job_id": "rjob_aeea624797d838b9d3bb02791f953039",
+      "matched_fixture_files": 497,
+      "matched_manifest_sha256": "f2fa22fbe71d5157299704930f0d4c7a630f554c69a637b8c838c44134293ce4",
+      "node_job_id": "job_9bcb19ebb4043bba0cfe7494f1ec6fdd",
+      "operation_id": "TRIA_PPB_CP66_READONLY_EXACT_CUSTODY_AUDIT_V01",
+      "payloads_rehashed": true,
+      "primary_backup_manifest_sha256": "7b00c10bf6828aaca67d764026acf2fd084bbd98d775062605c1bab54db9bea8",
+      "primary_files": 404,
+      "stderr_empty": true,
+      "terminal_event_id": 6370
+    },
+    "distinct_implementation_acceptance": false,
+    "findings": [
+      {
+        "detail": "Exact frozen 15 execution/dependency pins plus matched fixture source verified; eight receipt/manifest pins and 1305 payload entries across both route copies and matched decision rehashed.",
+        "id": "CP66-A01",
+        "status": "PASS_SCOPED"
+      },
+      {
+        "detail": "OpenBLAS and both OpenMP pools all one thread under current OMP/MKL config; PyTorch compute/interop each one. Future runtime guard remains necessary.",
+        "id": "CP66-A02",
+        "status": "PASS_SCOPED_CURRENT_RUNTIME"
+      },
+      {
+        "detail": "Worker TRAIN-only; offline reader separate process checks sealed index, primary score, decomposition, then probes; separate backup and resource observer. Model-specific runtime guards not executed.",
+        "id": "CP66-A03",
+        "status": "PASS_SCOPED_STATIC_AND_FIXTURE"
+      },
+      {
+        "detail": "Observed aggregate supervisor plus sequential child CPU user+kernel, conservative sum of supervisor peak and largest child peak RSS, sampled limits and retained output. No hard aggregate CPU/RSS/filesystem containment; outer Native terminal required, actual feasibility unknown; cap or missing evidence HOLD.",
+        "id": "CP66-A04",
+        "status": "OWNER_ACCEPTANCE_REQUIRED"
+      },
+      {
+        "detail": "Route admission validates source/receipt binding and a reviewer receipt hash field; authenticity and substantive independent adjudication are external authority obligations. No distinct reviewer receipt supplied or available from this author context.",
+        "id": "CP66-A05",
+        "status": "DISTINCT_REVIEW_REQUIRED"
+      },
+      {
+        "detail": "Worker stores raw panels, metric predicates and candidate valid flags but ROOT_INELIGIBLE does not separately encode numeric-ineligible reason; candidate failure predicates are reconstructible from retained operands, but exact reason completeness requires reviewer disposition against prereg section 3/4. No threshold or scientific contract change.",
+        "id": "CP66-A06",
+        "status": "REVIEW_DISPOSITION_REQUIRED"
+      }
+    ],
+    "independence_limitation": "Different authenticated task session but same conversation assistant/author; not independent reviewer acceptance.",
+    "model_constructed": false,
+    "owner_observed_resource_acceptance": false,
+    "parent_checkpoint": 66,
+    "prior_qualification_rerun": false,
+    "receipt_manifest_pins_verified": 8,
+    "resource_caps": {
+      "compute_threads": 1,
+      "cpu_s": 600,
+      "output_bytes": 8589934592,
+      "rss_bytes": 2147483648,
+      "scientific_workers": 1,
+      "wall_s": 900
+    },
+    "reviewer_agent_id": "agt_ad7b0283b7089eaa7abc3bb74f943517",
+    "reviewer_session_id": "ses_83d1832baf4e72c3922dad140b5a4331",
+    "scientific_execution_authorized": false,
+    "scientific_lineage_mutated": false,
+    "scientific_updates": 0,
+    "source_changed": false,
+    "source_pins_verified": 16,
+    "source_readback": "EOF_HASH_MATCH",
+    "status": "AUTHOR_SIDE_EXACT_TECHNICAL_AUDIT_PASS_SCOPED_DISTINCT_REVIEW_PENDING",
+    "thread_pool_observation": {
+      "exit_code": 0,
+      "job_id": "rjob_bc852bdd4f621974f93b344587881b55",
+      "node_job_id": "job_cad541d080975a4bdfba3578ea4e4eca",
+      "openblas_threads": 1,
+      "openmp_pool_threads": [
+        1,
+        1
+      ],
+      "operation_id": "TRIA_PPB_CP66_READONLY_THREAD_POOL_OBSERVATION_V01",
+      "scope": "Current runtime under worker-equivalent OMP/MKL environment, no model, not a perpetual guarantee.",
+      "stderr_empty": true,
+      "terminal_event_id": 6368,
+      "torch_interop": 1,
+      "torch_threads": 1
+    }
+  },
+  "resource_caps": {
+    "compute_threads": 1,
+    "cpu_s": 600,
+    "output_bytes": 8589934592,
+    "rss_bytes": 2147483648,
+    "scientific_workers": 1,
+    "wall_s": 900
+  },
+  "scope": "Read exact current candidate, frozen prereg and existing evidence via Native Core. No Research Adapter, no model construction, no scientific execution, no new architecture or research, no repeat of passed fixtures unless materially affected. Review candidate guard and reason completeness (CP66-A06), source/receipt binding, decision/probe separation, workload caps, resource measurement limits and exact backup custody. Inspect actual code and raw evidence, not author verdict alone.",
+  "review_return": {
+    "decision": "ACCEPTED_EXACT_CANDIDATE | REVISION_REQUIRED | HOLD",
+    "required": [
+      "distinct reviewer identity and session provenance",
+      "exact 15 execution/dependency source pins",
+      "integration receipt SHA-256",
+      "matched-reader fixture receipt SHA-256",
+      "explicit disposition CP66-A06",
+      "observed-resource scope and limitations",
+      "material findings with source anchors",
+      "receipt SHA-256 if published"
+    ],
+    "owner_separate_admission_required": true
+  },
+  "owner_decision_pending": {
+    "one_shot": "PPB_A001",
+    "observed_resource_authority": "not yet accepted",
+    "backup_authority": "not yet accepted",
+    "scientific_execution_authorized": false
+  },
+  "invariants": {
+    "model_constructed": false,
+    "scientific_updates": 0,
+    "attempt_created": false,
+    "knowledge_ids": 26,
+    "formal_pillars": 0,
+    "lineage_mutated": false,
+    "prior_qualification_preserved": true,
+    "source_changed": false
+  }
+}

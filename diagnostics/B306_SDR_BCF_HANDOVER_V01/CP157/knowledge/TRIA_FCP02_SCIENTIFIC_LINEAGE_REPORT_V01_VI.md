@@ -1,0 +1,28 @@
+# TRIA FCP02 — Additive scientific lineage V01
+2026-12-12 · Owner scientific settlement · Parent CP142 · Frozen ICC CP41.
+Operation: TRIA_FCP02_OWNER_SCIENTIFIC_RESULT_SETTLEMENT.
+Owner decision supplied in current conversation: accept distinct scientific result ACCEPTED_SCIENTIFIC_PASS_SCOPED, primary PASS_SCOPED, adaptive NOT_ESTABLISHED, evidence resolution COMPLETE and disclosed limitations; authorize additive settlement of FCP02-K01–K03 and scoped closure. Author records the supplied decision; no claim of cryptographic Owner signature.
+Canonical Reviewer receipt: TRIA_FCP02_DISTINCT_SCIENTIFIC_RESULT_ACCEPTANCE_V01.json SHA-256 21d55a4cc8461189990d4d58d35c7f0e1519e6ba5dd51c73dd9576058927ff28. Native scientific terminal 6532 SUCCEEDED, exit 0; distinct offline reconstruction terminal 6536 SUCCEEDED.
+## Immutable predecessor register bindings
+| Register | SHA-256 | IDs |
+|---|---|---:|
+| MSSE_R1_R8_SCIENTIFIC_KNOWLEDGE_REGISTER_V01_VI.md | 6f2ad9e4f0ff8cac38c0b6c4c5449b09499e924c30f5381dd49659c2a3284fe0 | 10 |
+| TRIA_S3_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md | 409a50eeae4c538139177496f26b42638d4c57ee3d573ab002c19fffe2ef8aa9 | 7 |
+| TRIA_PR03_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md | 88eefb63eefeaed089b3c9b8aef2bede6ecd48d6b5f799cdf0b2530d8b9c412c | 6 |
+| TRIA_JC01_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md | 4513a0dcfb48b9d6bf6a8e43b5e481618b073d93c7f8edc597ccf366e6247f8c | 3 |
+| TRIA_PPB_A001_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md | 7696eb5cc8270cca98bb64ffe0f5890dc1bc3378042373bc6c9d39684f303cb8 | 4 |
+| TRIA_JCL_A001_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md | 4f3b8007b70882d72e42728072a4d874ff4a62d5df9612bc27ac80fdb6e1ad78 | 3 |
+| TRIA_ICC_CCC_A001_FBS_A001_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md | 63e8c34578d7e3bd9f33e9e8c325ac3961699fc4e191b310db54feb6544c96ed | 5 |
+| TRIA_FCP01_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md | e87f7266a8d797f0ccea7e4f8d3e0d4970f2b1c89a8f9a682e9f0a1ad34a0707 | 3 |
+## Accepted additive scientific knowledge
+| ID | Disposition | Scientific finding and boundary |
+|---|---|---|
+| FCP02-K01 | PASS_SCOPED | At two fixed eligible historical W500 B306 states (S227 and S349), a K2-current-only external two-phase LP procedure using prospective caps generated nonzero function-preserving candidates at both registered scales. Four of four robust witnesses satisfy G01–G03 at all three gamma values; all K1 panels 256/256. This extends FCP01-K01/K02 by eliminating historical successor-derived caps from the selector; not a proof of LP superiority over plain gradient, universal feasibility, or multi-step retention. |
+| FCP02-K02 | PASS_SCOPED | With information cutoff simulated at W500, K2-only fixed selection rule chose full at both anchors without direct K1 rows or historical successor input; selections sealed before K1 scoring under trusted procedural separation. R01 and R02 PASS_SCOPED. Selected minimum K2 margin gains +0.32511270248607005/+0.38756242626622495, K1 minimum margins +6.291676822298567/+5.700952417092549 and K1 correct 256/256 each. K2 correct 128/256 and 92/256; K2 minima remain negative. This is external rule-based single-step progress, not full acquisition, architecture-native autonomy, generalization, or continuous learning. |
+| FCP02-K03 | UNRESOLVED | Adaptive scale advantage NOT_ESTABLISHED (R03): fixed-full and fixed-half both pass both anchors, full chosen both times. Half gains +0.16272514883632283/+0.19387758649665088; exact full-minus-half gains +0.16238755364974722/+0.19368483976957407 exceed epsilon. Evidence resolution COMPLETE; no evidence of unique benefit of scale adaptation in this assay, no universal no-benefit claim, no missing-data or execution failure. |
+New distinct IDs: 3. Total accepted scoped knowledge IDs: 44 (41+3), not 44 independent experiments. All predecessor records remain unchanged. FCP01 CLOSED_SCIENTIFIC_PASS_SCOPED preserved.
+## Scope and evidence
+Canonical V02 f0a698e1fec0a431fbe8d9cba3b51441e3be1bf46b7110fcf2304d4fcdd2b156; source manifest 1d7f9d13bfbbc705e02cb46ffb1aa42c468e42f7373d7aa5ea9c77cb6e7be7ae; exact execution admission e0e1d308ef5a724e90646be11e4f2495f8a73002b8d7376c72d4c791671cb3c8; evidence manifest d0495c4fe407f41c03efaf7e7c7f93dd52b3f951e939161c612f98b73c604f29; selector release ea81628c8d07b08610335c2b176536d3a0ce3a64b5d70fe8549b1af8c4a74ce9. Distinct review: 82/82 inventory, 76/76 assay pins, 13/13 source pins, 56/56 release pins, 28/28 journal files, 156672/156672 Jacobian elements, 2/2 cap reconstructions, 4/4 LP certificates and candidate bytes, 2/2 selections, 4/4 scores, 36/36 independent gates. Numerical certificate validity under registered tolerances only; not rigorous exact optimality or upper bound. Trusted procedural separation only; no OS-enforced isolation. Jacobian reconstructed from saved cache, not a new model forward. Runtime assurance sampled; pre-solve thread configuration, not independently measured in-solve thread count. Known eligible historical anchors, fixed TRAIN roster; no held-out or autonomous learning claim.
+## Scientific closure
+FCP02 CLOSED_SCOPED_WITH_POSITIVE_AND_UNRESOLVED_FINDINGS. One scientific attempt consumed, zero remaining; no repeat, no qualification, no TRAIN/TEST, no optimizer updates, no architecture modification, no new scientific job authorized by settlement. FCP03 scientific execution LOCKED / NOT_ADMITTED. Next: separate Owner research-direction decision based on 44-ID accepted knowledge, prioritizing multi-step function preservation on B306. No scientific conclusion or ID for untested future direction. Scientific entries only; infrastructure and review-code errors excluded.
+Scientific Knowledge First — Capability Before Efficiency — Infrastructure at Scale.

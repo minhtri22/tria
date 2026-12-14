@@ -1,0 +1,46 @@
+{
+  "schema": "FCP01_PRACTICAL_SOURCE_MANIFEST_V01",
+  "parent_checkpoint": 111,
+  "prereg_sha256": "d226a1671adfadb3efa801955738697808d657da1deab4ae766bf9e101c81fa8",
+  "assurance_sha256": "994747d07da35be499ed6282463f46ec2a0816e310b5990a7646e693cce4650f",
+  "predecessor_manifest_sha256": "67079ba5f3946cf24a160172e4dbda81fb49a003f18f8bb09c0dcafd9016e96a",
+  "active_source": {
+    "TRIA_FCP01_CONTROL_V01.py": "318e123c791eaec08e971c3608ba4ac241a53955e13935ee9f9dee698e250f72",
+    "TRIA_FCP01_CORE_V01.py": "f4437659e4f2464522161008c8d1eb0a8bd66c674e73fe8c360ed1a4b51da0da",
+    "TRIA_FCP01_CUSTODY_V01.py": "b76a8d58704440c987fcf367bd937107399dd74f542b3c7434185540820800fe",
+    "TRIA_FCP01_DUMMY_QUALIFICATION_ENTRY_V01.py": "6ec01a89bbeb8b61a761640c3c1709b854ce663b7a16ff6ca5e25a0ebe6f70e2",
+    "TRIA_FCP01_INTEGRATION_V02.py": "dd096b3893b6ab2fba0758924793e3f1023fdf394ad3c95168289afca5b412b5",
+    "TRIA_FCP01_INTEGRATION_V03.py": "b9947a895bf51ef023f350559cba47d940dee0aa96895a3aa1a17ad78989a17c",
+    "TRIA_FCP01_OFFLINE_V01.py": "0159f98d32b1dbe88d3c8c382f8ce284a43b4af94bea8ea74850e400abf94487",
+    "TRIA_FCP01_ROLE_V01.py": "0e9c5522003649868d19f30a788ade6a26473d46865387b245efcc6981b437b7",
+    "TRIA_FCP01_ROLE_V02.py": "622cdeb103a8f8d13423b038a10a138bce61dab5ff098c40e2f0e0eabbcdf122",
+    "TRIA_FCP01_ROLE_V03.py": "66d2393f6cbe444382a56fb83148c302edf9500bc9394bd53fdea4dff93c8205",
+    "TRIA_FCP01_SCORER_V01.py": "2b3decb9d2e62d815bd86425e573f4d3b098232cae4775d80027e64f7b12d714",
+    "TRIA_PPB_EXTERNAL_SUPERVISOR_V01.py": "52fab465100281a1c61d5002633c80cd53b78e12f275f85a098335e53da26cc1",
+    "TRIA_PPB_CODEC_V01.py": "a2db7d1b86b90d3aeb414c87387c11a46c61723432877532e575a5e67fdcd89b",
+    "TRIA_FCP01_PRACTICAL_RUNNER_V01.py": "8a1c5d2dc9f7a578f72bb918b54b66b5c7f93367298699dffbb92c996e175e17",
+    "TRIA_FCP01_PRACTICAL_REPLAY_V01.py": "a2286452ad6873e3b0fb2658f0997a34e912ced867f4002ef4159000627e1d65",
+    "TRIA_FCP01_PRACTICAL_DUMMY_ENTRY_V01.py": "b045070436a3380a37705a09e188eee9a83a21d2d95a4849ad8e2e00451b3e9f"
+  },
+  "new_source": {
+    "TRIA_FCP01_PRACTICAL_RUNNER_V01.py": "8a1c5d2dc9f7a578f72bb918b54b66b5c7f93367298699dffbb92c996e175e17",
+    "TRIA_FCP01_PRACTICAL_REPLAY_V01.py": "a2286452ad6873e3b0fb2658f0997a34e912ced867f4002ef4159000627e1d65",
+    "TRIA_FCP01_PRACTICAL_DUMMY_ENTRY_V01.py": "b045070436a3380a37705a09e188eee9a83a21d2d95a4849ad8e2e00451b3e9f"
+  },
+  "reused_supervisor": {
+    "TRIA_PPB_EXTERNAL_SUPERVISOR_V01.py": "52fab465100281a1c61d5002633c80cd53b78e12f275f85a098335e53da26cc1",
+    "TRIA_PPB_CODEC_V01.py": "a2db7d1b86b90d3aeb414c87387c11a46c61723432877532e575a5e67fdcd89b"
+  },
+  "static_text_inspection": true,
+  "ast_compile_run": false,
+  "qualification_run": false,
+  "scientific_execution_run": false,
+  "assurance": "TRUSTED_PROCEDURAL_ONLY",
+  "os_isolation": "HOLD_DEFERRED_NOT_PASS",
+  "qualification_entry": "TRIA_FCP01_PRACTICAL_DUMMY_ENTRY_V01.py --supervise <exact dummy admission filename> <sha256>",
+  "scientific_entry": "TRIA_FCP01_PRACTICAL_RUNNER_V01.py --supervise <exact scientific admission filename> <sha256>",
+  "route": "Ordinary Native Core task_job_submit only after applicable authority; no verified dispatch yet",
+  "runtime_solver_identity": "UNVERIFIED",
+  "distinct_review": "PENDING",
+  "knowledge_ids": 38
+}

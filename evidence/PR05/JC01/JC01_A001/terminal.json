@@ -1,0 +1,1 @@
+{"attempt_id":"JC01_A001","backup_pending":true,"manifest_sha256":"1656e4d72de6c04bb188439dc22e4c43c9bee9d23a4469d7f089a989ebf1da81","observed_worker":{"cpu_s":0.9375,"peak_rss_bytes":32002048,"wall_s":1.3439999999827705},"scientific_verdict_candidate":"FAIL_SCOPED","status":"WORKER_EVIDENCE_COMPLETE_PENDING_EXTERNAL_ACCEPTANCE"}

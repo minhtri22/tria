@@ -1,0 +1,129 @@
+{
+  "schema": "FCP02_SCIENTIFIC_EXECUTION_ADMISSION_V01",
+  "purpose": "FCP02_SCIENTIFIC_ONE_SHOT",
+  "authorized": true,
+  "scientific_execution_authorized": true,
+  "qualification_authorized": false,
+  "prereg_sha256": "f0a698e1fec0a431fbe8d9cba3b51441e3be1bf46b7110fcf2304d4fcdd2b156",
+  "reviewer_sha256": "d1dde35051917c55e0f4ab140f6040bf02218e5c2a60dc6a13cdec4811bdb21e",
+  "source_manifest_sha256": "1d7f9d13bfbbc705e02cb46ffb1aa42c468e42f7373d7aa5ea9c77cb6e7be7ae",
+  "owner_receipt": {
+    "path": "TRIA_FCP02_OWNER_SCIENTIFIC_EXECUTION_GRANT_V01.json",
+    "sha256": "4eb7330c11627fc37df0adb13cef9bf08e3ca5d37414fa59399b646021bc4b91"
+  },
+  "solver_runtime_review": {
+    "path": "TRIA_FCP01_DISTINCT_P01_P02_REVIEWER_RECEIPT_V01.json",
+    "sha256": "1da4a7235737c7b5e0adb6bd4947696e2fa4bb5791775c9b81569f2b026a4426"
+  },
+  "runtime": {
+    "python_exe": "C:\\Users\\minht\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+    "python_sha256": "4d6f5f81a4bca11191c4c7c6b43632694d0a4ce74e068619d8fdc161d469859a",
+    "files": {
+      "C:\\Users\\minht\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-63c857e738469261263c764a36be9436.dll": "63c857e738469261263c764a36be9436ebdeaa272e340a828f42047a97131080",
+      "C:\\Users\\minht\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\numpy.libs\\msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll": "a4c2229bdc2a2a630acdc095b4d86008e5c3e3bc7773174354f3da4f5beb9cde",
+      "C:\\Users\\minht\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\numpy\\__init__.py": "b16a4f347c6583c878e1973a208564e01686b79cc70911ad0157e05d8eecda37",
+      "C:\\Users\\minht\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\numpy\\_core\\_multiarray_umath.cp312-win_amd64.pyd": "f4523c2dfe641a904605029ce4a5046388bd61b18afc0594d34018b5e6d848f8",
+      "C:\\Users\\minht\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\scipy.libs\\libscipy_openblas-64eda39e79589aedb16f58e5547eb599.dll": "64eda39e79589aedb16f58e5547eb599f0b5855505d56b9d40022e2eee354a0b",
+      "C:\\Users\\minht\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\scipy\\__init__.py": "4c3ab17c56609249056db732aa2e196b3f21c923f8d4967a46cb63aa9f739b28",
+      "C:\\Users\\minht\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\scipy\\io\\_fast_matrix_market\\_fmm_core.cp312-win_amd64.pyd": "3918a898ade2c78d93ddd302f1447a4442e5bef7d63107b73655d4d64aa8e814",
+      "C:\\Users\\minht\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\scipy\\optimize\\_highspy\\_core.cp312-win_amd64.pyd": "99d5c437bca5ee91c8785721fe69b235b6b348cff9c27a7436501f4cc419baad",
+      "C:\\Users\\minht\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\scipy\\optimize\\_highspy\\_highs_options.cp312-win_amd64.pyd": "98acb3f762673688fc402e893d3313d267733135f0e1c07ef508cbcdb4b2ad8f",
+      "C:\\Users\\minht\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\scipy\\optimize\\_highspy\\_highs_wrapper.py": "1f2a701c25725dc78b53f0185ac802e74f74d484695c6c2127d51d907302994d",
+      "C:\\Users\\minht\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\scipy\\optimize\\_linprog.py": "ecca09ba6dd109aff5ffa52beb4433dd63dfe1b7dea047e5fbe3abee728ae85b",
+      "C:\\Users\\minht\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\scipy\\optimize\\_linprog_highs.py": "c7f71ee2c03dfc3a34283483708d7a940f8f3865ba0a4d1384b1c1748f3050a9",
+      "C:\\Users\\minht\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\threadpoolctl.py": "12fb9526b6a74d2e686b7ec148dc165c3587999b14fa86984aa180e10802400b"
+    }
+  },
+  "solver_attestation": {
+    "version": "1.17.1",
+    "backend_verified": true,
+    "verification_scope": "INSTALLED_BUILD_AND_PRE_SOLVE_OPTION_OBJECT_ONLY; ACTUAL_LP_EFFECTIVENESS_PENDING_Q04",
+    "effective_options": {
+      "presolve": false,
+      "primal_feasibility_tolerance": 1e-9,
+      "dual_feasibility_tolerance": 1e-9,
+      "time_limit": 10,
+      "maxiter": 10000,
+      "threads": 1,
+      "random_seed": 0
+    },
+    "runtime_review_sha256": "1da4a7235737c7b5e0adb6bd4947696e2fa4bb5791775c9b81569f2b026a4426",
+    "permitted_warnings": [
+      "Unrecognized options detected: {'threads': 1, 'random_seed': 0}. These will be passed to HiGHS verbatim."
+    ]
+  },
+  "runtime_sha256": "31f466eeb180e5bd34503478e82af2a55565a69c8ee4b73361f280c85a15e9c0",
+  "kernel_path": "D:\\WORK\\RESEARCH\\ICC\\lc01\\model.py",
+  "kernel_sha256": "78b7b0aec72821d0cad6e110e31abd910652611da3133d0da88810a9df5cfec5",
+  "icc_root": "D:\\WORK\\RESEARCH\\ICC",
+  "frozen_checkpoint": 41,
+  "route": "ORDINARY_NATIVE_CORE",
+  "architecture": "B306",
+  "anchors": [
+    "S227/W500",
+    "S349/W500"
+  ],
+  "scales": [
+    "1",
+    "1/2"
+  ],
+  "limits": {
+    "base": 512,
+    "k2": 1024,
+    "k1": 1024,
+    "lp": 4
+  },
+  "max_batches": 10,
+  "max_logical_rows": 2560,
+  "seconds": 120,
+  "active_seconds": 105,
+  "rss": 1073741824,
+  "artifact_limit": 100663296,
+  "terminal_reserve": 8388608,
+  "blas_threads": 1,
+  "solver_threads": 1,
+  "invocations": 1,
+  "retry": 0,
+  "assurance": "TRUSTED_PROCEDURAL_ONLY",
+  "train_test": false,
+  "optimizer": false,
+  "operation_id": "fcp02-v02-scientific-one-shot",
+  "future_admission_name": "TRIA_FCP02_SCIENTIFIC_EXECUTION_ADMISSION_V01.json",
+  "future_owner_grant_name": "TRIA_FCP02_OWNER_SCIENTIFIC_EXECUTION_GRANT_V01.json",
+  "future_argv": [
+    "C:\\Users\\minht\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+    "-B",
+    "-s",
+    "TRIA_FCP02_PRACTICAL_RUNNER_V01.py",
+    "--supervise",
+    "TRIA_FCP02_SCIENTIFIC_EXECUTION_ADMISSION_V01.json",
+    "<SHA256_OF_FUTURE_OWNER_AUTHORIZED_ADMISSION>"
+  ],
+  "cwd": ".",
+  "ready_for_dispatch": false,
+  "static_check": "PASS_SCOPED_COMPILE_AND_PURE_POLICY",
+  "limits_note": "Scientific row/LP design ceilings accepted; runtime/artifact proposed, not measured. Verify exact installed runtime and custody before any model/LP.",
+  "no_retry_no_fallback": true,
+  "parent_checkpoint": 138,
+  "static_check_count": 126,
+  "implementation_complete": true,
+  "disposition": "OWNER_AUTHORIZED_EXACT_SCOPE_NATIVE_ROUTED_ADMISSION_REQUIRED",
+  "task_id": "tsk_bf304825fea617d4e5ab1d53",
+  "output_rel": "diagnostics/FCP02_A001_V01",
+  "future_owner_grant_requirements": {
+    "path": "TRIA_FCP02_OWNER_SCIENTIFIC_EXECUTION_GRANT_V01.json",
+    "schema": "FCP02_OWNER_SCIENTIFIC_EXECUTION_GRANT_V01",
+    "required_pins": [
+      "source_manifest_sha256",
+      "runtime_sha256",
+      "prereg_sha256",
+      "reviewer_sha256"
+    ],
+    "exact_scope": "EXACT_SCOPE in the pinned FCP02 runner",
+    "present": true
+  },
+  "future_native_dispatch": "Requires separate affirmative Owner grant and Native Core admission for the exact argv, cwd, task, source manifest, and admission digest.",
+  "runtime_evidence": "Pinned Python and 13 runtime file hashes matched. Reviewed FCP01 solver identity is inherited. FCP02 runtime, solver effectiveness, peak RSS and artifact size remain unmeasured.",
+  "proposal_sha256": "1fae277b84df280600d211bd4772f46885d6c71bbd9b6275cff3abf0464c4ca9",
+  "native_admission": "The only authorized dispatch is the exact argv and cwd via ordinary task_job_submit; no fallback or retry. Local admission receipt does not imply gateway admission."
+}

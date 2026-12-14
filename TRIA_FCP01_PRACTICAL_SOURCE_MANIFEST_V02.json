@@ -1,0 +1,164 @@
+{
+  "schema": "FCP01_PRACTICAL_SOURCE_MANIFEST_V02",
+  "parent_checkpoint": 115,
+  "prereg_sha256": "d226a1671adfadb3efa801955738697808d657da1deab4ae766bf9e101c81fa8",
+  "assurance_sha256": "994747d07da35be499ed6282463f46ec2a0816e310b5990a7646e693cce4650f",
+  "predecessor_manifest_sha256": "9e59bc4feb1d7e0936062e58904bce716d595194b799e2e008deb214549e403d",
+  "active_source": {
+    "TRIA_FCP01_CONTROL_V01.py": "318e123c791eaec08e971c3608ba4ac241a53955e13935ee9f9dee698e250f72",
+    "TRIA_FCP01_CORE_V01.py": "f4437659e4f2464522161008c8d1eb0a8bd66c674e73fe8c360ed1a4b51da0da",
+    "TRIA_FCP01_CUSTODY_V01.py": "b76a8d58704440c987fcf367bd937107399dd74f542b3c7434185540820800fe",
+    "TRIA_FCP01_DUMMY_QUALIFICATION_ENTRY_V01.py": "6ec01a89bbeb8b61a761640c3c1709b854ce663b7a16ff6ca5e25a0ebe6f70e2",
+    "TRIA_FCP01_INTEGRATION_V02.py": "dd096b3893b6ab2fba0758924793e3f1023fdf394ad3c95168289afca5b412b5",
+    "TRIA_FCP01_INTEGRATION_V03.py": "b9947a895bf51ef023f350559cba47d940dee0aa96895a3aa1a17ad78989a17c",
+    "TRIA_FCP01_OFFLINE_V01.py": "0159f98d32b1dbe88d3c8c382f8ce284a43b4af94bea8ea74850e400abf94487",
+    "TRIA_FCP01_PRACTICAL_DUMMY_ENTRY_V01.py": "b045070436a3380a37705a09e188eee9a83a21d2d95a4849ad8e2e00451b3e9f",
+    "TRIA_FCP01_PRACTICAL_REPLAY_V01.py": "a2286452ad6873e3b0fb2658f0997a34e912ced867f4002ef4159000627e1d65",
+    "TRIA_FCP01_PRACTICAL_RUNNER_V01.py": "8a1c5d2dc9f7a578f72bb918b54b66b5c7f93367298699dffbb92c996e175e17",
+    "TRIA_FCP01_ROLE_V01.py": "0e9c5522003649868d19f30a788ade6a26473d46865387b245efcc6981b437b7",
+    "TRIA_FCP01_ROLE_V02.py": "622cdeb103a8f8d13423b038a10a138bce61dab5ff098c40e2f0e0eabbcdf122",
+    "TRIA_FCP01_ROLE_V03.py": "66d2393f6cbe444382a56fb83148c302edf9500bc9394bd53fdea4dff93c8205",
+    "TRIA_FCP01_SCORER_V01.py": "2b3decb9d2e62d815bd86425e573f4d3b098232cae4775d80027e64f7b12d714",
+    "TRIA_PPB_CODEC_V01.py": "a2db7d1b86b90d3aeb414c87387c11a46c61723432877532e575a5e67fdcd89b",
+    "TRIA_PPB_EXTERNAL_SUPERVISOR_V01.py": "52fab465100281a1c61d5002633c80cd53b78e12f275f85a098335e53da26cc1",
+    "TRIA_FCP01_TERMINAL_POLICY_V01.py": "96bf961a7349938d4ffa521f2b89abf040cd125a8eb31fa115987a3ebd60d2f7",
+    "TRIA_FCP01_READINESS_FIXTURES_V02.py": "0428c0670545db8c0a1532ee631b64886a64d0041b742b202ef1c511278d6ca2",
+    "TRIA_FCP01_PRACTICAL_RUNNER_V02.py": "884d5bcb658d51c99ac1514a703cb073d22b268340618731126b331ec6416b73",
+    "TRIA_FCP01_PRACTICAL_DUMMY_ENTRY_V02.py": "7bc6efbca861058724ef444f1d0790543df79d72e35bfffb240b23f9d0b848cb"
+  },
+  "new_source": {
+    "TRIA_FCP01_TERMINAL_POLICY_V01.py": "96bf961a7349938d4ffa521f2b89abf040cd125a8eb31fa115987a3ebd60d2f7",
+    "TRIA_FCP01_READINESS_FIXTURES_V02.py": "0428c0670545db8c0a1532ee631b64886a64d0041b742b202ef1c511278d6ca2",
+    "TRIA_FCP01_PRACTICAL_RUNNER_V02.py": "884d5bcb658d51c99ac1514a703cb073d22b268340618731126b331ec6416b73",
+    "TRIA_FCP01_PRACTICAL_DUMMY_ENTRY_V02.py": "7bc6efbca861058724ef444f1d0790543df79d72e35bfffb240b23f9d0b848cb"
+  },
+  "staged_not_active": {
+    "TRIA_FCP01_READINESS_FIXTURES_V01.py": "6723be5fce2db3a04cd107a7074aba7a3d0f213e727c04e65d5be45bb682db73"
+  },
+  "preflight_receipt_sha256": "a62cc751a46966de41195e76d83ffc4c1a84e8e33236212187e3e6114f712cbd",
+  "ppb_reuse_pins": {
+    "receipt": "c6e134610f4ceb1076203920629d3797a33bc84c01711633b2ebabf788667ede",
+    "stop_result": "af63d8379432f4fc41b48f93704d82f277d3b9e1bee35f02fa91101b6fbb0a95",
+    "exit7_result": "539b2318fd6fc5e7629c98f6cb8e4e5585064cdfd9b0cfafb4f08507517b2533",
+    "reviewer_cp71": "0618b32bf50a8b3d24fc5754c49325d22f3eac03ada89163ca358aa41d4a1f11"
+  },
+  "runtime_identification": {
+    "python_exe": "C:\\Users\\minht\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+    "python_sha256": "4d6f5f81a4bca11191c4c7c6b43632694d0a4ce74e068619d8fdc161d469859a",
+    "files": {
+      "C:\\Users\\minht\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-63c857e738469261263c764a36be9436.dll": "63c857e738469261263c764a36be9436ebdeaa272e340a828f42047a97131080",
+      "C:\\Users\\minht\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\numpy.libs\\msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll": "a4c2229bdc2a2a630acdc095b4d86008e5c3e3bc7773174354f3da4f5beb9cde",
+      "C:\\Users\\minht\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\numpy\\__init__.py": "b16a4f347c6583c878e1973a208564e01686b79cc70911ad0157e05d8eecda37",
+      "C:\\Users\\minht\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\numpy\\_core\\_multiarray_umath.cp312-win_amd64.pyd": "f4523c2dfe641a904605029ce4a5046388bd61b18afc0594d34018b5e6d848f8",
+      "C:\\Users\\minht\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\scipy.libs\\libscipy_openblas-64eda39e79589aedb16f58e5547eb599.dll": "64eda39e79589aedb16f58e5547eb599f0b5855505d56b9d40022e2eee354a0b",
+      "C:\\Users\\minht\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\scipy\\__init__.py": "4c3ab17c56609249056db732aa2e196b3f21c923f8d4967a46cb63aa9f739b28",
+      "C:\\Users\\minht\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\scipy\\io\\_fast_matrix_market\\_fmm_core.cp312-win_amd64.pyd": "3918a898ade2c78d93ddd302f1447a4442e5bef7d63107b73655d4d64aa8e814",
+      "C:\\Users\\minht\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\scipy\\optimize\\_highspy\\_core.cp312-win_amd64.pyd": "99d5c437bca5ee91c8785721fe69b235b6b348cff9c27a7436501f4cc419baad",
+      "C:\\Users\\minht\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\scipy\\optimize\\_highspy\\_highs_options.cp312-win_amd64.pyd": "98acb3f762673688fc402e893d3313d267733135f0e1c07ef508cbcdb4b2ad8f",
+      "C:\\Users\\minht\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\scipy\\optimize\\_highspy\\_highs_wrapper.py": "1f2a701c25725dc78b53f0185ac802e74f74d484695c6c2127d51d907302994d",
+      "C:\\Users\\minht\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\scipy\\optimize\\_linprog.py": "ecca09ba6dd109aff5ffa52beb4433dd63dfe1b7dea047e5fbe3abee728ae85b",
+      "C:\\Users\\minht\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\scipy\\optimize\\_linprog_highs.py": "c7f71ee2c03dfc3a34283483708d7a940f8f3865ba0a4d1384b1c1748f3050a9",
+      "C:\\Users\\minht\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\threadpoolctl.py": "12fb9526b6a74d2e686b7ec148dc165c3587999b14fa86984aa180e10802400b"
+    },
+    "highs_version": [
+      1,
+      12,
+      0
+    ],
+    "options_readback": {
+      "dual_feasibility_tolerance": {
+        "matches": true,
+        "value": 1e-9
+      },
+      "presolve": {
+        "matches": true,
+        "value": "off"
+      },
+      "primal_feasibility_tolerance": {
+        "matches": true,
+        "value": 1e-9
+      },
+      "random_seed": {
+        "matches": true,
+        "value": 0
+      },
+      "simplex_iteration_limit": {
+        "matches": true,
+        "value": 10000
+      },
+      "simplex_strategy": {
+        "matches": true,
+        "value": 1
+      },
+      "solver": {
+        "matches": true,
+        "value": "simplex"
+      },
+      "threads": {
+        "matches": true,
+        "value": 1
+      },
+      "time_limit": {
+        "matches": true,
+        "value": 10
+      }
+    },
+    "pools": [
+      {
+        "architecture": "Haswell",
+        "filepath": "C:\\Users\\minht\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-63c857e738469261263c764a36be9436.dll",
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libscipy_openblas",
+        "threading_layer": "pthreads",
+        "user_api": "blas",
+        "version": "0.3.31.188.0"
+      },
+      {
+        "architecture": "Haswell",
+        "filepath": "C:\\Users\\minht\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\site-packages\\scipy.libs\\libscipy_openblas-64eda39e79589aedb16f58e5547eb599.dll",
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libscipy_openblas",
+        "threading_layer": "pthreads",
+        "user_api": "blas",
+        "version": "0.3.30"
+      }
+    ]
+  },
+  "qualification_invocation": {
+    "argv_prefix": [
+      "C:\\Users\\minht\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "-B",
+      "-s",
+      "TRIA_FCP01_PRACTICAL_DUMMY_ENTRY_V02.py",
+      "--supervise",
+      "TRIA_FCP01_PRACTICAL_DUMMY_ADMISSION_V02.json"
+    ],
+    "last_arg": "SHA256_OF_FUTURE_AUTHORIZED_ADMISSION_FILE",
+    "cwd": ".",
+    "operation_id": "fcp01-practical-dummy-qualification-v02-once",
+    "admission_file": "TRIA_FCP01_PRACTICAL_DUMMY_ADMISSION_V02.json",
+    "admission_sha256": null,
+    "admission_issued": false,
+    "proposed_artifact_limit": 268435456,
+    "proposed_terminal_reserve": 1048576,
+    "limits": {
+      "base": 512,
+      "candidate": 3584,
+      "lp": 4,
+      "elapsed_s": 180,
+      "rss_per_process": 1073741824,
+      "blas_threads": 1,
+      "solver_threads": 1,
+      "invocations": 1,
+      "retry": 0
+    }
+  },
+  "qualification_run": false,
+  "scientific_execution_run": false,
+  "distinct_delta_acceptance": "PENDING",
+  "actual_native_route": "TWO_IDENTIFICATION_JOBS_SUCCEEDED; EXACT_QUALIFICATION_NOT_SUBMITTED_OR_ADMITTED",
+  "effective_LP_options": "PRE_SOLVE_OBJECT_READBACK_MATCH; Q04_ACTUAL_PENDING",
+  "knowledge_ids": 38
+}
