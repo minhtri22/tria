@@ -1,0 +1,146 @@
+{
+  "records": [
+    {
+      "path": "TRIA_ICC_CCC_A001_FBS_A001_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md",
+      "sha256": "63e8c34578d7e3bd9f33e9e8c325ac3961699fc4e191b310db54feb6544c96ed",
+      "entries": [
+        {
+          "id": "CCC-A001-K01",
+          "line": 10,
+          "text": "| CCC-A001-K01 | FAIL_SCOPED | Strict sequential sufficiency (H-ACC-01) failed on B306, one fixed assignment, three seeds, two exposure schedules, 1,000 Adam updates per trajectory, identical paired W0, no explicit old-group replay in S phase 2, continuous optimizer state. S 0/3 versus I 3/3 at gamma 0.04999/0.05/0.05001. S113 never formed K1 joint competence (W500 240/256); S227/S349 formed K1 and subsequently lost it before acquiring K2. All S zero joint states in 1,001 observations. Failure is scientific, not technical; not universal impossibility of sequential learning or proof that replay is necessary. |"
+        },
+        {
+          "id": "CCC-A001-K02",
+          "line": 11,
+          "text": "| CCC-A001-K02 | PASS_SCOPED | Interleaved exposure suffices in this assignment/architecture/budget: 3/3 seeds, final TRAIN 512/512, TEST 256/256, routes 64/64, contrasts 1,152/1,152, H/S composition 21,504/21,504 per interface. First joint W107/107/102 and 894/894/899 successive qualifying observed states through W1000, no relapse, positive late updates. This is continued old-group access, not autonomous strict sequential accumulation. TEST only W0/W500/W1000; no unsampled held-out retention claim. CCC-A001-K05 MERGED_INTO_K02; no sixth ID. |"
+        },
+        {
+          "id": "CCC-A001-K03",
+          "line": 12,
+          "text": "| CCC-A001-K03 | PASS_SCOPED | Observational temporal localization: S227/S349 K1 256/256 at W500, min margins +6.302641546/+5.911796913; first loss W508→509 q0 (32 rows) and W509→510 q1 (4 rows), all ordered operands (1,0); 9/501 and 10/501 phase-2 qualifying states; K2 first group hit W526/W544; end K2 256/256 each and K1 192/256, 140/256. Discrete routing correct on the loss transitions and final route 64/64 despite old errors. Continuous routing changes; discrete routing sign failure is insufficient as an explanation here. K03 is observation, not block-intervention causality; no gradient/Adam attribution. |"
+        },
+        {
+          "id": "CCC-A001-K04",
+          "line": 13,
+          "text": "| CCC-A001-K04 | PASS_SCOPED | Observational composition loss in the two eligible S trajectories: K1 H/S 1,792/1,792 per interface at W500; W1000 old-only depth-3 H 420/1,024 and 164/1,024; S 444/1,024 and 188/1,024. K2-only H/S 1,792/1,792 per interface at W1000; mixed depth-3 3,983/6,144 and 2,574/6,144. Loss of old composition coexists with new composition. Atomic errors can propagate; no independent composition-specific forgetting mechanism or continuous composition-retention claim. |"
+        },
+        {
+          "id": "FBS-A001-K01",
+          "line": 14,
+          "text": "| FBS-A001-K01 | PASS_SCOPED | CONDITIONAL_C_SUFFICIENCY on B306 at S227 W508→509 and S349 W509→510, locked TRAIN roster, all three gamma thresholds. Factorial frozen states F00(R−,C−) and F10(R+,C−) pass K1; F01(R−,C+) and F11(R+,C+) fail. C={M,b,V,d}, 290 parameters; R=16, not A562 block C. F01 reproduces precisely 36/36 first-loss witnesses (32+4), no other K1 failure; F10 restores 36/36 and K1 256/256 per seed. Every corner route-correct 512/512, zero ties. Changing R alone with old C does not cross threshold, but R reduces witness margins; interaction positive on all 36. Every corner fails joint K2, so restoring C is not a demonstrated simultaneous acquisition/retention remedy. Only local conditional block sufficiency established; no attribution to individual M,b,V,d, gradients, Adam history, freezing during training, arbitrary seeds/rosters, TEST, composition, other architectures or general learning dynamics. |"
+        }
+      ]
+    },
+    {
+      "path": "TRIA_FCP01_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md",
+      "sha256": "e87f7266a8d797f0ccea7e4f8d3e0d4970f2b1c89a8f9a682e9f0a1ad34a0707",
+      "entries": [
+        {
+          "id": "FCP01-K01",
+          "line": 8,
+          "text": "| FCP01-K01 | PASS_SCOPED | Q-E: finite local functional-preserving endpoint exists at both frozen B306 anchors S227 W508 and S349 W509, within exact retrospective L1/Linf caps from historical successor, fixed roster and G01–G03 at gamma 0.04999/0.05/0.05001. 10/14 registered candidates robust, H alone witnesses both. Observed CCC forgetting is not inevitable local infeasibility at these anchors; no connected trajectory, complete K2 acquisition, generalization or universal existence. |"
+        },
+        {
+          "id": "FCP01-K02",
+          "line": 9,
+          "text": "| FCP01-K02 | PASS_SCOPED | Q-S: N K2-only and O direct-K1 oracle registered two-phase LP procedures each construct at least one robust endpoint per anchor, under trusted procedural separation and external scoring. N half scale preserves K1 256/256 at both anchors, with minimum K2 margin gains +0.682683711048/+1.324997652036; O half scale also passes both. N receives no direct K1 rows, but theta0 and retrospective caps carry historical information; no autonomous prospective update selection or OS isolation claim. |"
+        },
+        {
+          "id": "FCP01-K03",
+          "line": 10,
+          "text": "| FCP01-K03 | PASS_SCOPED observational comparison | Q-I: matched N/O both succeed at anchor level; N 2/4, O 3/4 candidate witnesses. Full N fails G01 both anchors; full O passes seed227 but at seed349 fails G03 with 11 K2 preservation implications FALSE at all gamma despite 256/256 K1. Both half-scale arms pass both anchors. Scale and direct K1 constraints affect finite endpoint outcomes; direct K1 input not necessary for success of this specific registered search, no general necessity, superiority, statistical or causal mediation inference. |"
+        }
+      ]
+    },
+    {
+      "path": "TRIA_FCP02_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md",
+      "sha256": "468c84e7c365dde48cfa16c78c37ba67d0af3488ef93096b06ec344eac80dfbd",
+      "entries": [
+        {
+          "id": "FCP02-K01",
+          "line": 20,
+          "text": "| FCP02-K01 | PASS_SCOPED | At two fixed eligible historical W500 B306 states (S227 and S349), a K2-current-only external two-phase LP procedure using prospective caps generated nonzero function-preserving candidates at both registered scales. Four of four robust witnesses satisfy G01–G03 at all three gamma values; all K1 panels 256/256. This extends FCP01-K01/K02 by eliminating historical successor-derived caps from the selector; not a proof of LP superiority over plain gradient, universal feasibility, or multi-step retention. |"
+        },
+        {
+          "id": "FCP02-K02",
+          "line": 21,
+          "text": "| FCP02-K02 | PASS_SCOPED | With information cutoff simulated at W500, K2-only fixed selection rule chose full at both anchors without direct K1 rows or historical successor input; selections sealed before K1 scoring under trusted procedural separation. R01 and R02 PASS_SCOPED. Selected minimum K2 margin gains +0.32511270248607005/+0.38756242626622495, K1 minimum margins +6.291676822298567/+5.700952417092549 and K1 correct 256/256 each. K2 correct 128/256 and 92/256; K2 minima remain negative. This is external rule-based single-step progress, not full acquisition, architecture-native autonomy, generalization, or continuous learning. |"
+        },
+        {
+          "id": "FCP02-K03",
+          "line": 22,
+          "text": "| FCP02-K03 | UNRESOLVED | Adaptive scale advantage NOT_ESTABLISHED (R03): fixed-full and fixed-half both pass both anchors, full chosen both times. Half gains +0.16272514883632283/+0.19387758649665088; exact full-minus-half gains +0.16238755364974722/+0.19368483976957407 exceed epsilon. Evidence resolution COMPLETE; no evidence of unique benefit of scale adaptation in this assay, no universal no-benefit claim, no missing-data or execution failure. |"
+        }
+      ]
+    },
+    {
+      "path": "TRIA_SDR_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md",
+      "sha256": "0a3006af59d981d9089f60f232e1036e950f0786aa55b8f3b46ffd835d2ad550",
+      "entries": [
+        {
+          "id": "SDR-K01",
+          "line": 7,
+          "text": "| SDR-K01 | PASS_SCOPED | Frozen B306 feedback-only intervention: H and C 4096/4096 prefixes each on both selected seeds; S227 sigmoid 3629/4096, S349 sigmoid 4096/4096. BCF removes 467 failing S227 prefixes on this fixed new chain roster, without weight changes; no benefit in S349 accuracy established. Not a universal mechanism or necessity claim. |"
+        },
+        {
+          "id": "SDR-K02",
+          "line": 8,
+          "text": "| SDR-K02 | PASS_SCOPED | Conditional invariant-tube construction from R/M/V and prior gamma=.04999 maintained all 8192 BCF pre/post tube and margin gates without ambiguity. Max errors 3.8484994915031436e-5 and 4.430748291403586e-6 below rho 1.6800730864416613e-4 and 3.4587513596773874e-5. Sufficient in this finite assay; real-arithmetic argument conditional on binary margin, not formal FP64 or universal depth certificate. |"
+        },
+        {
+          "id": "SDR-K03",
+          "line": 9,
+          "text": "| SDR-K03 | PASS_SCOPED | Hard quantization is not necessary in this assay: BCF has zero saturated written outputs; distinct FP64 values by target 1233/1229 and 1068/959; each seed 626 interior dependency witnesses. Near-binary, no demonstration of richer continuous semantics, autonomy or transfer. |"
+        }
+      ]
+    },
+    {
+      "path": "TRIA_KNOWLEDGE_TRANSFER_K3_SCIENTIFIC_LINEAGE_V01_VI.md",
+      "sha256": "e417806b322237e08bdc874856c35ceb6c48571d595ff549f964963a7f868f7a",
+      "entries": [
+        {
+          "id": "KT-K01",
+          "line": 34,
+          "text": "- **KT-K01.** Ở bước 128, khởi tạo kế thừa B306 vượt cả hai đối chứng về độ chính xác K3, nhưng cả hai seed đều không đạt ngưỡng học K3 đã định. Đây là lợi thế điểm hữu hạn ở endpoint và giới hạn về mức thu nhận của giao thức V01."
+        },
+        {
+          "id": "KT-K02",
+          "line": 35,
+          "text": "- **KT-K02.** Cả hai bản sao kế thừa đạt 768/768 trước cập nhật và đã mất bảo toàn ở mốc 8. Biên định tuyến vẫn dương trên mọi nhóm tại mọi mốc, trong khi các nhóm mất bảo toàn có biên logit âm. Phán quyết về bảo toàn áp dụng cho các mốc quan sát."
+        }
+      ]
+    },
+    {
+      "path": "TRIA_K3_ACTIVATION_AWARE_DIRECTION_FEASIBILITY_SCIENTIFIC_LINEAGE_V01_VI.md",
+      "sha256": "ed93fd7b51652e5043bd4c1f505f6eda66da0c2c1bc7f95bfae5b6732d5770ab",
+      "entries": [
+        {
+          "id": "AAF-K01",
+          "line": 18,
+          "text": "- AAF-K01 — PASS_SCOPED: sign-selective activation-aware LP produces nonzero finite direction within inherited caps improving fit and fresh observer K3 CE and preserving full reference and fresh near-binary K1/K2 observer margins for both anchors; retains 99.957% and 99.145% of old LP fit CE improvement. One local step only, no conclusion of complete K3 acquisition, autonomous learning or long-horizon retention."
+        },
+        {
+          "id": "AAF-K02",
+          "line": 19,
+          "text": "- AAF-K02 — PASS_SCOPED: real-arithmetic lower-bound design is consistent with all observed reference margins/routes within fixed numerical tolerance for both selected candidates while allowing activation flips. Not a universal or formal FP64 certificate; no claim about all possible directions or unseen semantic tasks."
+        }
+      ]
+    },
+    {
+      "path": "TRIA_K3_ACTIVATION_AWARE_MULTI_STEP_TRANSFER_SCIENTIFIC_LINEAGE_V01_VI.md",
+      "sha256": "d79f4c96158ccd931901085e4285cabdecb8b6b9c0babcf7fc0b8f72bcc7a611",
+      "entries": [
+        {
+          "id": "AAM-K01",
+          "line": 27,
+          "text": "- AAM-K01 — PASS_SCOPED: activation-aware direction có thể lặp lại trên trạng thái do nó tạo ra; 7 và 4 bước tổng (bao gồm AAF step1), 13/13 trạng thái giữ K1/K2 trên reference và observer, observer CE giảm 0.25872509008512284 và 0.5625907818280335. Không suy ra autonomous learning, bảo toàn trên mọi input hay cả đường liên tục giữa trạng thái."
+        },
+        {
+          "id": "AAM-K02",
+          "line": 28,
+          "text": "- AAM-K02 — FAIL_SCOPED: joint K3 acquisition không đạt và horizon 8 không hoàn tất với fixed-cap full-step method; cả hai dừng vì predicted gain dương nhưng actual fit CE tăng dù reference envelope còn bảo toàn. Đây là giới hạn objective prediction của ứng viên được thử, chưa định vị nguyên nhân phi tuyến hoặc chứng minh bất khả thi toàn cục."
+        }
+      ]
+    }
+  ]
+}
