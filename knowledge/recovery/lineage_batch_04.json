@@ -1,0 +1,89 @@
+{
+  "records": [
+    {
+      "path": "TRIA_K3_FUNCTIONAL_TRANSFER_GEOMETRY_LOCALIZATION_SCIENTIFIC_LINEAGE_V01_VI.md",
+      "sha256": "926add799592d8d96b66a97c3aae9c944972485648c20fbef5dedfd670a709d0",
+      "entries": [
+        {
+          "id": "FTG-K01",
+          "line": 23,
+          "text": "FTG-K01 — PASS_SCOPED: S227 target's q/operand family was0/12 correct on fresh observer and acquired8/12, S349 target family already12/12 correct and acquired0; nearest-wrong fit rule is not a sufficient witness of missing transferable function. No causal claim about alternative target selection."
+        },
+        {
+          "id": "FTG-K02",
+          "line": 24,
+          "text": "FTG-K02 — PASS_SCOPED: Source-derived K3 input domains are much broader than retention boxes, and finite fit correctness does not imply correctness on even corresponding source fit boxes. Exact stable-affine counterexamples include S349 target after update and lost observer376; mixed fit/observer loss cases explain limitation of point protection. CP180 principle can be extended as a sufficient mathematical domain bound, but demanding full boxes for all correct fit points violates anchor zero-feasibility in observed scope; no positive-domain acquisition feasibility established. 75+2=77 IDs. No infrastructure record in scientific lineage."
+        }
+      ]
+    },
+    {
+      "path": "TRIA_K3_OBJECTIVE_NONLINEAR_RESIDUAL_LOCALIZATION_SCIENTIFIC_LINEAGE_V01_VI.md",
+      "sha256": "81f407a5b45b92de761db1833b9c5a1d32e5fef7fbd5e41d03617f437504c0d5",
+      "entries": [
+        {
+          "id": "ONR-K01",
+          "line": 29,
+          "text": "ONR-K01 — PASS_SCOPED: CE curvature along actual K3 fit margin changes dominates the predicted-versus-actual CE gain gap for both rejected candidates; unlike CP168 reference-margin localization, ReLU does not dominate. All 13 decompositions and saved LP objective parity verified."
+        },
+        {
+          "id": "ONR-K02",
+          "line": 30,
+          "text": "ONR-K02 — PASS_SCOPED: positive aggregate linear CE gain and fewer fit label errors can coexist with negative actual mean CE gain. S349 W5 is concentrated in q2, including deterioration of already misclassified no-flip rows. Neither result proves a global capacity limitation nor implies architecture change."
+        }
+      ]
+    },
+    {
+      "path": "TRIA_K3_RETENTION_DOMAIN_AWARE_PRESERVATION_FEASIBILITY_SCIENTIFIC_LINEAGE_V01_VI.md",
+      "sha256": "2f5c3e23be2a215d1884ddcf2f4487744e4e41bd46a84d501ee0ad3be98c7803",
+      "entries": [
+        {
+          "id": "RDP-K01",
+          "line": 17,
+          "text": "RDP-K01 — PASS_SCOPED: CP180 candidate-dependent affine domain envelope excludes historical W6 and admits positive certified CE improving directions at both anchors with sufficient retention box and route bounds; no observed breach. Not claim tightest bound."
+        },
+        {
+          "id": "RDP-K02",
+          "line": 18,
+          "text": "RDP-K02 — PASS_SCOPED: Both candidates improve fit and fresh K3 observer CE while preserving all768 fresh K1/K2 cases. S349 retains essentially same local CE gain as failed W6 with restored domain preservation. Accuracy declines3 observer rows, so not full acquisition or monotonic accuracy."
+        }
+      ]
+    },
+    {
+      "path": "TRIA_K3_RETENTION_DOMAIN_MARGIN_LOCALIZATION_SCIENTIFIC_LINEAGE_V01_VI.md",
+      "sha256": "d43514bc9cbaa43a7399c4eb3dd9b3bd7c8c74d348b60aab193231c9f3728def",
+      "entries": [
+        {
+          "id": "RDM-K01",
+          "line": 17,
+          "text": "RDM-K01 — PASS_SCOPED: CP178 S349-W6 failure localized to one semantic cell, positive label margin and correct routes, zero ReLU switches across paired inputs; source-derived input algebra closes observed gap. Loss of reference margin headroom, not increase of input sensitivity, explains crossing of strict retention threshold. Numerical gate discrepancy distinct."
+        },
+        {
+          "id": "RDM-K02",
+          "line": 18,
+          "text": "RDM-K02 — PASS_SCOPED: Under exact near-binary jitter domain and frozen state, stable-region affine box analysis identifies same W6 cell as violating domain minimum, W5 and all other 15 states have sufficient lower bounds on all cells. Finite reference preservation alone not sufficient for this input domain. Numerical witness and real-arithmetic derivation, not formal FP64 certificate or general domain theorem. 66+2=68 IDs."
+        }
+      ]
+    },
+    {
+      "path": "TRIA_K3_SOURCE_DOMAIN_FUNCTIONAL_PRESERVATION_FEASIBILITY_V02_SCIENTIFIC_LINEAGE_VI.md",
+      "sha256": "21d0ae19941de2216e4791293c125aa1980345c729cb41ea1c8dc89d3161fcc1",
+      "entries": [
+        {
+          "id": "SDF-K01",
+          "line": 14,
+          "text": "SDF-K01 — PASS_SCOPED: uniform incremental source-domain envelope with point and CP180 preservation is feasible for both fixed CP182 anchors and preregistered targets. Both acquire one previously proven incomplete source union while preserving all previously certified component boxes and correct fit points, with positive CE gain."
+        },
+        {
+          "id": "SDF-K02",
+          "line": 15,
+          "text": "SDF-K02 — PASS_SCOPED: domain-level knowledge gain can occur without new correct sampled fit cases (S227 172->172 and one new union), distinguishing robust functional acquisition from point correctness count."
+        },
+        {
+          "id": "SDF-K03",
+          "line": 16,
+          "text": "SDF-K03 — FAIL_SCOPED: certified coverage restricted to represented192 cells does not suffice for strict global observer transfer. Both fail strict criterion, seven total CW all outside prior protected transfer boxes; six from unrepresented cells. No evidence of bound failure inside certified scope. No conclusion of architecture incapacity or inevitability of tradeoff. 77+3=80 scientific IDs."
+        }
+      ]
+    }
+  ]
+}

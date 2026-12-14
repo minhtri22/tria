@@ -1,0 +1,22 @@
+# TRIA — Bảo toàn miền ngữ nghĩa: kiểm chứng khả thi V01
+Parent CP180, 68 ID khoa học. One-shot Native Core, source b258f91920087436b856551ce1dc6afedc20b984266b337d67d6e2c60a88c6ab, design 8d3ce93cabfe8d21803c4dba09928cb508e0498a3b56867d81373b727d3d658c. Proxy rjob_11f50e13fac1ca2e258a6e2dc8bdd794, event6794 exit0. Terminal c820c8d800921749211443e91be89702e980223fb92da754ff139a250920388f. 39 members 3416169 bytes excluding terminal, release ec0675926fa5e925f5d811f07ec3e59b4b3bd42c3367304e2b1eca35838eb17b, 30/30 manifest bindings verified, sealed before observer at LP2 batches8 rows3840. Runner verified 156 CP178,1 CP179,113 CP171,32 CP176 members and release bindings. Seven selected critical remote hashes matched; not independent full raw rescore. Initial session expired after terminal; recovered only for publication. One job,2 LP,16 batches,9984 rows,0 commits,3.813s runner, no retry or scale search.
+
+## Scientific result PASS_SCOPED
+Both anchors yield positive rounded certificate, actual fit and fresh observer CE gains, robust and static domain preservation over all 768 near-binary boxes and signed routes, fresh retention768/768. No new LP variables or rows, CP174 objective unchanged. Historical W6 offline rejected before LP1: cell734 old point bound .04999100009998644, new domain bound .04967356239472087, static bound .04968914535721635, exact affine cell min CP179 .049967823841414814, actual reference .04999100009998614. 1 cell bound below G. Kbar338.07071948044734 >= actual K321.47488585640167. No new forward on W6.
+
+|seed|cert|actual fit gain|fresh observer CE gain|min robust domain|min static domain|
+|---|---:|---:|---:|---:|---:|
+|227|.0019942169585149827|.002260561326595578|.002312054001674335|.12800931218363204|.1289281800475235|
+|349|.00942212583910551|.009488874395944702|.010469859678274962|.04999099902564529|.050006582017840404|
+
+G=.0499900001, gate=.0499910001. S349 robust margin exceeds G by 9.9892564529e-7; gate shortfall 1.07435471e-9 within tau1e-8. Static lower above nominal gate. Kbar/actual K S227 76.406659523912/75.7813793007443, S349 338.07018733536813/321.47432208122444. Min robust routes .34410387111484664/.3332208650214841. All 384 fit margins,1536 reference margins,3072 reference routes,1536 static-vs-robust domain margins,3072 static-vs-robust domain routes no breaches. Fresh retention comparisons to both robust and static bounds also zero. Residual 2.438049762076844e-13/1.074353768492145e-9. LP nnz232732/244498. L1 actual1.0928990450082279/1.3084404474813198, exact Fraction caps pass. S349 retains ~99.984% of historical W6 fit gain .009490398790414911 on same W5 anchor and fit.
+
+Fresh K3 S227 CE .29162610751315743 -> .2893140535114831, correct666->667/768; S349 CE .2938664960115505 -> .28339663633327555, correct672->669/768, q1 +3 and q3 -6. Both fit correct172->172/192. Both anchor/candidate fresh retention768/768. S349 observer accuracy decline explicit; CE progress not K3 acquisition. Candidate SHA S227 806fa7d0639fb4d9c55ce504a956349400a89d4f80646ff2f1712f1dc28caeb1; S349 6f76acebca8f4566aabd37ec0cd8e1b622cce571e073e0329b28b7c88ad1b804. Real arithmetic sufficient bounds with FP64 checks, not formal interval certificate; exact generator domains only.
+
+## Append-only scientific additions
+RDP-K01 — PASS_SCOPED: CP180 candidate-dependent affine domain envelope excludes historical W6 and admits positive certified CE improving directions at both anchors with sufficient retention box and route bounds; no observed breach. Not claim tightest bound.
+RDP-K02 — PASS_SCOPED: Both candidates improve fit and fresh K3 observer CE while preserving all768 fresh K1/K2 cases. S349 retains essentially same local CE gain as failed W6 with restored domain preservation. Accuracy declines3 observer rows, so not full acquisition or monotonic accuracy.
+68+2=70 IDs. No operational event IDs.
+
+## Next sole action — offline analysis, NOT_RUN
+TRIA_K3_DOMAIN_AWARE_ACQUISITION_OBJECTIVE_LOCALIZATION. Analyze sealed K3 fit/observer logits and margins for both candidates, focus S349 q1+3/q3-6 and CP178 W2->W6 decline despite CE gains. Distinguish confidence gain on existing correct/incorrect rows from label flips and per-q tradeoff. Preserve CP180 domain protection. Determine evidence for minimal functional acquisition criterion before changing objective. No new model calls, LP, candidates, observer tuning, threshold changes or long trajectory.
