@@ -1,0 +1,267 @@
+{
+  "LP": 0,
+  "checks": {
+    "SQ01": "PASS_SCOPED",
+    "SQ02": "PASS_SCOPED",
+    "SQ03": "PASS_SCOPED",
+    "SQ04": "PASS_SCOPED",
+    "SQ05": "PASS_SCOPED",
+    "SQ06": "PASS_SCOPED",
+    "SQ07": "PASS_SCOPED",
+    "SQ08": "PASS_SCOPED"
+  },
+  "completed_state_component_comparisons": 1536,
+  "execution_route": "OPERATOR_LOCAL",
+  "full_domain_admission": false,
+  "historical_artifacts_modified": false,
+  "knowledge_ids_preserved": 80,
+  "model_calls": 0,
+  "new_knowledge_ids": 0,
+  "numpy_version": "2.4.4",
+  "observer_reads": 0,
+  "operation": "TRIA_K3_SOURCE_DOMAIN_AFFINE_INTERCEPT_CORRECTION_AND_STATIC_QUALIFICATION",
+  "parent_checkpoint": 193,
+  "pins": {
+    "TRIA_K3_SOURCE_DOMAIN_FUNCTIONAL_PRESERVATION_FEASIBILITY_V02.py": {
+      "bytes": 53222,
+      "sha256": "aca6c1a3be7716851025ad469fba970b69b67de07978c9cac210e70c390ad69c"
+    },
+    "TRIA_KNOWLEDGE_TRANSFER_K3_V01.py": {
+      "bytes": 19814,
+      "sha256": "2bef539940212a49dd14ee8c968718e795513ac33e180079dc2498c203d79529"
+    },
+    "diagnostics/TRIA_K3_RETENTION_DOMAIN_AWARE_PRESERVATION_FEASIBILITY_V01/227_candidate.bin": {
+      "bytes": 2448,
+      "sha256": "806fa7d0639fb4d9c55ce504a956349400a89d4f80646ff2f1712f1dc28caeb1"
+    },
+    "diagnostics/TRIA_K3_RETENTION_DOMAIN_AWARE_PRESERVATION_FEASIBILITY_V01/227_fit_prediction.bin": {
+      "bytes": 6144,
+      "sha256": "89a3e630a4df69c5fc1d842d072a2cbd737d6e8a93d4eb1b493aa02fa01c0d13"
+    },
+    "diagnostics/TRIA_K3_RETENTION_DOMAIN_AWARE_PRESERVATION_FEASIBILITY_V01/349_candidate.bin": {
+      "bytes": 2448,
+      "sha256": "6f76acebca8f4566aabd37ec0cd8e1b622cce571e073e0329b28b7c88ad1b804"
+    },
+    "diagnostics/TRIA_K3_RETENTION_DOMAIN_AWARE_PRESERVATION_FEASIBILITY_V01/349_fit_prediction.bin": {
+      "bytes": 6144,
+      "sha256": "5990ef7035269dd75cccbfaaf0aafd25f945360115a0c36f7db80a33ecfde774"
+    },
+    "diagnostics/TRIA_K3_RETENTION_DOMAIN_AWARE_PRESERVATION_FEASIBILITY_V01/fit.bin": {
+      "bytes": 24576,
+      "sha256": "b36378ea70ef4bbf9f6b4daff6609e971af50941c4b81e5e7a3b9089483822d0"
+    },
+    "diagnostics/TRIA_K3_RETENTION_DOMAIN_AWARE_PRESERVATION_FEASIBILITY_V01/terminal.json": {
+      "bytes": 15633,
+      "sha256": "c820c8d800921749211443e91be89702e980223fb92da754ff139a250920388f"
+    },
+    "diagnostics/TRIA_K3_SOURCE_DOMAIN_FUNCTIONAL_PRESERVATION_FEASIBILITY_V02/227_anchor.bin": {
+      "bytes": 2448,
+      "sha256": "806fa7d0639fb4d9c55ce504a956349400a89d4f80646ff2f1712f1dc28caeb1"
+    },
+    "diagnostics/TRIA_K3_SOURCE_DOMAIN_FUNCTIONAL_PRESERVATION_FEASIBILITY_V02/227_anchor_K3_certificates.bin": {
+      "bytes": 12288,
+      "sha256": "b77c3c331e9a5d5bfc713847f77f6e0f737289eb20b7ae711de5e61f7c1211e6"
+    },
+    "diagnostics/TRIA_K3_SOURCE_DOMAIN_FUNCTIONAL_PRESERVATION_FEASIBILITY_V02/227_candidate.bin": {
+      "bytes": 2448,
+      "sha256": "d9078185d884e9f2ba6b0c35e0eec1d0b5e95cdfc4eb47fe1371ed240ee42d12"
+    },
+    "diagnostics/TRIA_K3_SOURCE_DOMAIN_FUNCTIONAL_PRESERVATION_FEASIBILITY_V02/227_candidate_K3_certificates.bin": {
+      "bytes": 15360,
+      "sha256": "fed140a5dd1a6aa97cf1111eb3a0a087dbaa14a9fbac64bbf708e13617df83b2"
+    },
+    "diagnostics/TRIA_K3_SOURCE_DOMAIN_FUNCTIONAL_PRESERVATION_FEASIBILITY_V02/227_fit_prediction.bin": {
+      "bytes": 6144,
+      "sha256": "25b6c326f532ef74b758d623838b0badec5c74d7773aad7baabf110c2472941f"
+    },
+    "diagnostics/TRIA_K3_SOURCE_DOMAIN_FUNCTIONAL_PRESERVATION_FEASIBILITY_V02/227_rounded_increment_certificates.bin": {
+      "bytes": 3072,
+      "sha256": "82b8f06fd21e7ea0f037a723251cd01f7bdbc9dd3478476b9c7b295a619f78d0"
+    },
+    "diagnostics/TRIA_K3_SOURCE_DOMAIN_FUNCTIONAL_PRESERVATION_FEASIBILITY_V02/227_target_lock.json": {
+      "bytes": 1582,
+      "sha256": "72286298a79adb2bd361458b29012728f63d865447b22b52634072be66091c2a"
+    },
+    "diagnostics/TRIA_K3_SOURCE_DOMAIN_FUNCTIONAL_PRESERVATION_FEASIBILITY_V02/349_anchor.bin": {
+      "bytes": 2448,
+      "sha256": "6f76acebca8f4566aabd37ec0cd8e1b622cce571e073e0329b28b7c88ad1b804"
+    },
+    "diagnostics/TRIA_K3_SOURCE_DOMAIN_FUNCTIONAL_PRESERVATION_FEASIBILITY_V02/349_anchor_K3_certificates.bin": {
+      "bytes": 12288,
+      "sha256": "d8552f838b89c0540b85b3199b9a937f0042b47f36b6f4baf5adffc8517351b7"
+    },
+    "diagnostics/TRIA_K3_SOURCE_DOMAIN_FUNCTIONAL_PRESERVATION_FEASIBILITY_V02/349_candidate.bin": {
+      "bytes": 2448,
+      "sha256": "690b76b6fb58878fb59217989fb9c66cb2d89f71a25059228fb7576a4a7fc8d5"
+    },
+    "diagnostics/TRIA_K3_SOURCE_DOMAIN_FUNCTIONAL_PRESERVATION_FEASIBILITY_V02/349_candidate_K3_certificates.bin": {
+      "bytes": 15360,
+      "sha256": "035b74ee371e2ab33d9faafde639e0e64d5c4d4b5c8a4aeffbab9478856205a6"
+    },
+    "diagnostics/TRIA_K3_SOURCE_DOMAIN_FUNCTIONAL_PRESERVATION_FEASIBILITY_V02/349_fit_prediction.bin": {
+      "bytes": 6144,
+      "sha256": "d680329715676d57f7974bd3b0e143082d53d01681295bea843d85eac14619cb"
+    },
+    "diagnostics/TRIA_K3_SOURCE_DOMAIN_FUNCTIONAL_PRESERVATION_FEASIBILITY_V02/349_rounded_increment_certificates.bin": {
+      "bytes": 3072,
+      "sha256": "3f37609eb26686276c4e7c01796830e8d3da2b6c40e9c2687ba4810fee38a2eb"
+    },
+    "diagnostics/TRIA_K3_SOURCE_DOMAIN_FUNCTIONAL_PRESERVATION_FEASIBILITY_V02/349_target_lock.json": {
+      "bytes": 1571,
+      "sha256": "dd75148d2892a0376d03e2c0a5fb3d99470023710f8d5091ca29facfdf1fdb77"
+    },
+    "diagnostics/TRIA_K3_SOURCE_DOMAIN_FUNCTIONAL_PRESERVATION_FEASIBILITY_V02/candidate_release.json": {
+      "bytes": 8511,
+      "sha256": "27426c0339f1da1b6d11ad381d80e55c96f4ded4cccc7b580d50f8f83dc7aaaf"
+    },
+    "diagnostics/TRIA_K3_SOURCE_DOMAIN_FUNCTIONAL_PRESERVATION_FEASIBILITY_V02/fit.bin": {
+      "bytes": 24576,
+      "sha256": "b36378ea70ef4bbf9f6b4daff6609e971af50941c4b81e5e7a3b9089483822d0"
+    },
+    "diagnostics/TRIA_K3_SOURCE_DOMAIN_FUNCTIONAL_PRESERVATION_FEASIBILITY_V02/terminal.json": {
+      "bytes": 19412,
+      "sha256": "3fd9e56ee2c55ff7088284bd7ad07a46fd1816027658a2ad2c3967a0561482c9"
+    }
+  },
+  "planned_cells_per_state": 192,
+  "planned_components_per_state": 384,
+  "planned_state_component_comparisons": 1536,
+  "post_read_integrity": "PASS",
+  "python_version": "3.12.10",
+  "qualification_scope": "CP192 represented 192 cells only; no new scientific adjudication; inherited increment proof not independently re-proved",
+  "results": {
+    "227": {
+      "anchor": {
+        "changed_certificate_signs": 0,
+        "corrected_counts": {
+          "boxes": 293,
+          "unions": 143
+        },
+        "corrected_max_error": 1.0658141036401503e-14,
+        "legacy_max_error": 0.0,
+        "nonzero_delta_count": 0,
+        "old_counts": {
+          "boxes": 293,
+          "unions": 143
+        },
+        "stable_components": 180,
+        "witnesses": []
+      },
+      "candidate": {
+        "carried_proof": "HISTORICAL_PREMISE_AND_CONSISTENCY_PRESERVED",
+        "carry_min_floor_slack": -6.4382934086734374e-15,
+        "changed_certificate_signs": 0,
+        "corrected_counts": {
+          "boxes": 296,
+          "unions": 144
+        },
+        "corrected_max_error": 1.0658141036401503e-14,
+        "legacy_max_error": 0.0,
+        "nonzero_delta_count": 0,
+        "old_counts": {
+          "boxes": 296,
+          "unions": 144
+        },
+        "stable_components": 179,
+        "target": 171,
+        "target_acquired": true,
+        "target_corrected_bounds": [
+          0.004748243885802417,
+          0.3462868542865491
+        ],
+        "target_key": [
+          3,
+          2,
+          0,
+          3,
+          2
+        ],
+        "witnesses": []
+      }
+    },
+    "349": {
+      "anchor": {
+        "changed_certificate_signs": 0,
+        "corrected_counts": {
+          "boxes": 285,
+          "unions": 135
+        },
+        "corrected_max_error": 7.105427357601002e-14,
+        "legacy_max_error": 0.0,
+        "nonzero_delta_count": 0,
+        "old_counts": {
+          "boxes": 285,
+          "unions": 135
+        },
+        "stable_components": 179,
+        "witnesses": []
+      },
+      "candidate": {
+        "carried_proof": "HISTORICAL_PREMISE_AND_CONSISTENCY_PRESERVED",
+        "carry_min_floor_slack": -1.9462597266307305e-14,
+        "changed_certificate_signs": 0,
+        "corrected_counts": {
+          "boxes": 287,
+          "unions": 136
+        },
+        "corrected_max_error": 7.815970093361102e-14,
+        "legacy_max_error": 0.0,
+        "nonzero_delta_count": 1,
+        "old_counts": {
+          "boxes": 287,
+          "unions": 136
+        },
+        "stable_components": 183,
+        "target": 182,
+        "target_acquired": true,
+        "target_corrected_bounds": [
+          0.03318603051722424,
+          0.7222251623776739
+        ],
+        "target_key": [
+          3,
+          3,
+          0,
+          2,
+          3
+        ],
+        "witnesses": [
+          {
+            "component": 1,
+            "delta": 0.00759659889697425,
+            "key": [
+              1,
+              1,
+              2,
+              0,
+              0
+            ],
+            "new_lower": 3.4660637276517017,
+            "new_upper": 7.927108282069416,
+            "old_lower": 3.4584671287547275,
+            "old_upper": 7.919511683172442,
+            "row": 64,
+            "units": [
+              {
+                "C": -1.56541865309386,
+                "active_in_box": true,
+                "box_preactivation_high": 0.13300743911715335,
+                "box_preactivation_low": 0.00650275949250609,
+                "fit_preactivation": -0.004852758641888222,
+                "term": 0.00759659889697425,
+                "unit": 16
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "runner_sha256": "2e960bf133674899e6944daf83d83c39c47e16cca6e3ab8ad0dd6eb1803faf44",
+  "scientific_verdict": "NOT_ADJUDICATED",
+  "source_checkpoint": 192,
+  "status": "STATIC_QUALIFICATION_PASS_SCOPED",
+  "synthetic_fixtures": 18,
+  "tolerance": 1e-08,
+  "updates": 0
+}
