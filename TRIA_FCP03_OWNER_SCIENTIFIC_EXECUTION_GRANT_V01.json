@@ -1,0 +1,49 @@
+{
+  "schema": "FCP03_OWNER_SCIENTIFIC_EXECUTION_GRANT_V01",
+  "purpose": "FCP03_SCIENTIFIC_ONE_SHOT",
+  "prereg_sha256": "a318316c5f60e2f5fa7cacdf5254e36f76a54c69bb50f59e33bc3eff282592bd",
+  "reviewer_sha256": "d906f24a37180f830c4cc8ee85c3a4272f6a61324991ac31fc45dfa1226f58e1",
+  "route": "ORDINARY_NATIVE_CORE",
+  "architecture": "B306",
+  "anchors": [
+    "S227/W500",
+    "S349/W500"
+  ],
+  "scales": [
+    "1"
+  ],
+  "arms": [
+    "LP_FIXED_FULL",
+    "DIRECT_GRADIENT_FULL"
+  ],
+  "horizon": 16,
+  "limits": {
+    "base": 16384,
+    "k2": 16384,
+    "k1": 16384,
+    "lp": 64
+  },
+  "max_batches": 192,
+  "max_logical_rows": 49152,
+  "cwd": ".",
+  "seconds": 900,
+  "active_seconds": 870,
+  "rss": 1073741824,
+  "artifact_limit": 1073741824,
+  "terminal_reserve": 33554432,
+  "blas_threads": 1,
+  "solver_threads": 1,
+  "invocations": 1,
+  "retry": 0,
+  "frozen_checkpoint": 41,
+  "train_test": false,
+  "optimizer": false,
+  "qualification_authorized": false,
+  "assurance": "TRUSTED_PROCEDURAL_ONLY",
+  "operation_id": "fcp03-v02-scientific-one-shot",
+  "scientific_execution_authorized": true,
+  "source_manifest_sha256": "2f22fac4cea225e8182fab3859c5738e1fae53408179bfaffe2255a4e4f8468c",
+  "runtime_sha256": "31f466eeb180e5bd34503478e82af2a55565a69c8ee4b73361f280c85a15e9c0",
+  "authority_provenance": "Owner current conversation agrees six foundations and instructs continue FCP03 following agreed problem-focused workflow; Author interprets as bounded one-operation V02 implementation and experiment only. No claim of cryptographic signature.",
+  "canonical_design_locked": true
+}

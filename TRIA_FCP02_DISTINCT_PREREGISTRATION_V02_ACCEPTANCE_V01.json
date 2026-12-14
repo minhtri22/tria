@@ -1,0 +1,85 @@
+{
+  "schema": "FCP02_DISTINCT_PREREGISTRATION_V02_ACCEPTANCE_V01",
+  "operation": "TRIA_FCP02_MINIMAL_PROSPECTIVE_DESIGN_PREREGISTRATION_LOCK",
+  "parent_checkpoint": 131,
+  "reviewer": "Rex — Reviewer B",
+  "provenance": {
+    "source": "Direct independent review of exact library artifact, local raw-file SHA-256 and full text, plus direct Ordinary Native Core source readbacks; current authenticated registered publication session, not historical cryptographic chat attestation.",
+    "agent_id": "agt_b98439541c483611bb0072fb08a61380",
+    "session_id": "ses_422e607c07621eb55a3c97cb714c5cbe",
+    "lease_epoch": 132
+  },
+  "candidate": {
+    "name": "TRIA_FCP02_MINIMAL_PROSPECTIVE_PREREGISTRATION_V02_FOR_REVIEW_VI.md",
+    "sha256": "f0a698e1fec0a431fbe8d9cba3b51441e3be1bf46b7110fcf2304d4fcdd2b156",
+    "bytes": 32626,
+    "local_raw_sha256_match": true,
+    "full_text_reviewed": true,
+    "managed_task_candidate_cas_verified": false
+  },
+  "verdict": "ACCEPTED_DESIGN_SCOPED",
+  "dispositions": {
+    "R01": "PASS_SCOPED",
+    "R02": "PASS_SCOPED",
+    "R03": "PASS_SCOPED",
+    "information_cutoff": "PASS_SCOPED_TRUSTED_PROCEDURAL_DESIGN",
+    "prospective_caps": "PASS_SCOPED",
+    "source_reuse": "PASS_SCOPED",
+    "budget": "PASS_SCOPED_DESIGN_CEILINGS_NOT_ADMITTED",
+    "historical_missing_sources": "DISCLOSED_DEFERRED_NO_IDENTIFIED_MATERIAL_CONFLICT"
+  },
+  "direct_source_readbacks": {
+    "ICC/lc01/model.py": "78b7b0aec72821d0cad6e110e31abd910652611da3133d0da88810a9df5cfec5",
+    "ICC/CCC_A001_RUNNER_V02.py": "b7344db6ce3edb39b1c36d3532ee67925e34d76f00990bc4610f05553dbeb266",
+    "TRIA_FCP01_CORE_V01.py": "f4437659e4f2464522161008c8d1eb0a8bd66c674e73fe8c360ed1a4b51da0da",
+    "TRIA_FCP01_SCORER_V01.py": "2b3decb9d2e62d815bd86425e573f4d3b098232cae4775d80027e64f7b12d714"
+  },
+  "predecessor": {
+    "FCP01": "CLOSED_SCIENTIFIC_PASS_SCOPED",
+    "acceptance_sha256": "85c0adec7c100ac4a0cb5f1c7b5266870e23b50766bce744747b69f1291682dd",
+    "lineage_sha256": "e87f7266a8d797f0ccea7e4f8d3e0d4970f2b1c89a8f9a682e9f0a1ad34a0707",
+    "draft_sha256": "7da38a8cddbfeb865dceb2bf853537d90199a40b714e229e65f80a416f4b0cc9",
+    "knowledge_ids": 41
+  },
+  "scope": {
+    "architecture": "B306",
+    "anchors": [
+      "S227/W500",
+      "S349/W500"
+    ],
+    "scales": [
+      "1",
+      "1/2"
+    ],
+    "max_rows": 2560,
+    "max_lp": 4,
+    "attempts": 1,
+    "retries": 0,
+    "wall_seconds_proposed": 120,
+    "rss_per_process_proposed": 1073741824,
+    "artifact_bytes_proposed": 100663296,
+    "terminal_reserve_bytes_proposed": 8388608
+  },
+  "limitations": [
+    "Retrospective time-cutoff simulation on two known eligible anchors; external controller rather than architecture-native learned controller. No generalization or multi-step retention claim.",
+    "No independently demonstrated OS isolation or runtime/resource qualification; W500 raw binary pins inherited from Author prior readback and to be verified before use.",
+    "Historical missing sources disclosed; no identified material conflict in reviewed scope, not a claim that unavailable documents contain none.",
+    "0.01 is a fixed design hyperparameter, not autonomously learned; gradient proposal sizes caps only. No independent LP-direction advantage claim.",
+    "Artifact ceiling must include hex/JSON overhead. Runtime and resource ceilings proposed, not measured or admitted."
+  ],
+  "required_design_corrections": 0,
+  "implementation_notes": [
+    "Preserve explicit ZERO_PROPOSAL as valid definite-ineligible/no-call disposition; do not pass it to helpers expecting positive caps.",
+    "Bind exact candidate bytes by CAS/readback before canonical lock; verify only relevant reused helpers and frozen source/inputs during authorized implementation; no new qualification loop requested."
+  ],
+  "canonical_design_locked": false,
+  "implementation_authorized": false,
+  "scientific_execution_authorized": false,
+  "train_test_locked": true,
+  "FCP03": "NOT_ADMITTED",
+  "new_jobs": 0,
+  "new_model_calls": 0,
+  "new_lp_calls": 0,
+  "new_knowledge_ids": 0,
+  "next": "Author publishes exact V02 candidate and binds this receipt for canonical design lock; Owner separately authorizes minimal implementation; execution remains locked."
+}

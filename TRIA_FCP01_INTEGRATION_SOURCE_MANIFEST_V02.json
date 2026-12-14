@@ -1,0 +1,67 @@
+{
+  "schema": "FCP01_I06_I07_INTEGRATION_SOURCE_SUCCESSOR_V02",
+  "parent_cp": 104,
+  "source_parent_cp": 103,
+  "prereg_sha256": "d226a1671adfadb3efa801955738697808d657da1deab4ae766bf9e101c81fa8",
+  "prereg_review_sha256": "d57c4b0823702c748ae3b3c6743ff49f41f86f2ef4f17fdd2b0f32741b1aad8e",
+  "static_review_sha256": "1bd34976e1ca70a1839ec3e46770d43c535cb86fcb2b0693b5882e7df520fbfc",
+  "predecessor_source_manifest_sha256": "b474834fb2f0fcccc833b3094c2ba72e9768ec053823aa7ff3a07a26a2d05e9c",
+  "source": {
+    "TRIA_FCP01_CONTROL_V01.py": "318e123c791eaec08e971c3608ba4ac241a53955e13935ee9f9dee698e250f72",
+    "TRIA_FCP01_CORE_V01.py": "f4437659e4f2464522161008c8d1eb0a8bd66c674e73fe8c360ed1a4b51da0da",
+    "TRIA_FCP01_CUSTODY_V01.py": "b76a8d58704440c987fcf367bd937107399dd74f542b3c7434185540820800fe",
+    "TRIA_FCP01_OFFLINE_V01.py": "0159f98d32b1dbe88d3c8c382f8ce284a43b4af94bea8ea74850e400abf94487",
+    "TRIA_FCP01_ROLE_V01.py": "0e9c5522003649868d19f30a788ade6a26473d46865387b245efcc6981b437b7",
+    "TRIA_FCP01_SCORER_V01.py": "2b3decb9d2e62d815bd86425e573f4d3b098232cae4775d80027e64f7b12d714",
+    "TRIA_FCP01_ROLE_V02.py": "622cdeb103a8f8d13423b038a10a138bce61dab5ff098c40e2f0e0eabbcdf122",
+    "TRIA_FCP01_INTEGRATION_V02.py": "dd096b3893b6ab2fba0758924793e3f1023fdf394ad3c95168289afca5b412b5"
+  },
+  "active_role_allowlist": [
+    "TRIA_FCP01_CORE_V01.py",
+    "TRIA_FCP01_ROLE_V02.py",
+    "exact original lc01/model.py (separately verified)"
+  ],
+  "entry": "TRIA_FCP01_INTEGRATION_V02.execute (future explicit host invocation only)",
+  "offline": "TRIA_FCP01_INTEGRATION_V02.replay (future separately admitted reviewer)",
+  "retired_entrypoints": [
+    "TRIA_FCP01_ROLE_V01.construct",
+    "TRIA_FCP01_CONTROL_V01.construct_role",
+    "TRIA_FCP01_CONTROL_V01.score_sealed",
+    "TRIA_FCP01_OFFLINE_V01.verify_slots"
+  ],
+  "unchanged_utilities": [
+    "CORE_V01",
+    "CUSTODY_V01",
+    "SCORER_V01",
+    "CONTROL_V01 canonical/SCHEDULE/SEEDS",
+    "OFFLINE_V01 verify_lp/equal/read_manifest"
+  ],
+  "static_text_checks": [
+    {
+      "path": "TRIA_FCP01_ROLE_V02.py",
+      "sha256": "622cdeb103a8f8d13423b038a10a138bce61dab5ff098c40e2f0e0eabbcdf122",
+      "lines": 85,
+      "no_main": true,
+      "no_process_launch": true,
+      "no_direct_forward_or_solver": true,
+      "no_optimizer": true,
+      "no_full_custody_import": true
+    },
+    {
+      "path": "TRIA_FCP01_INTEGRATION_V02.py",
+      "sha256": "dd096b3893b6ab2fba0758924793e3f1023fdf394ad3c95168289afca5b412b5",
+      "lines": 338,
+      "no_main": true,
+      "no_process_launch": true,
+      "no_direct_forward_or_solver": true,
+      "no_optimizer": true
+    }
+  ],
+  "ast_compile_run": false,
+  "qualification_run": false,
+  "actual_host_adapter": "NOT_BOUND_OR_VERIFIED",
+  "distinct_review": "PENDING",
+  "scientific_execution_authorized": false,
+  "scientific_attempts_consumed": 0,
+  "knowledge_ids": 38
+}

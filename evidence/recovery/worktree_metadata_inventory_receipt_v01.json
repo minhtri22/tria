@@ -1,0 +1,40 @@
+{
+  "status": "METADATA_INVENTORY_PASS_SCOPED",
+  "file_count": 4790,
+  "bytes": 3112522975,
+  "manifest_sha256": "a814f2302069cbdaabd672989e98a8432a7ad166745f3c15e220e02ddd649c0e",
+  "totals": {
+    "diagnostics": {
+      "bytes": 876169247,
+      "files": 2033
+    },
+    "docs": {
+      "bytes": 523945,
+      "files": 41
+    },
+    "evidence": {
+      "bytes": 2229334781,
+      "files": 2483
+    },
+    "root": {
+      "bytes": 6406524,
+      "files": 223
+    },
+    "src": {
+      "bytes": 88478,
+      "files": 10
+    }
+  },
+  "exclusions": [
+    ".git",
+    "recovery",
+    "src/tria_stage0/fixtures/train_only/__pycache__",
+    "src/tria_stage0/graphs/__pycache__",
+    "src/tria_stage0/measurement/__pycache__"
+  ],
+  "raw_hashing_complete": false,
+  "job_id": "rjob_8f0bd70ad18ef04405fced17a45398be",
+  "prior_full_hash_job": "rjob_f497e79cd2c3856f14a1d1a10741cc0a",
+  "prior_full_hash_result": "inventory deadline",
+  "replica_restore": false
+}

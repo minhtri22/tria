@@ -1,0 +1,205 @@
+{
+  "records": [
+    {
+      "path": "MSSE_R1_R8_SCIENTIFIC_KNOWLEDGE_REGISTER_V01_VI.md",
+      "sha256": "6f2ad9e4f0ff8cac38c0b6c4c5449b09499e924c30f5381dd49659c2a3284fe0",
+      "entries": [
+        {
+          "id": "TRIA-K01",
+          "line": 8,
+          "text": "| TRIA-K01 | Loss giảm không đủ chứng minh học quy luật | R1 true/sham A +4.69 pp, B 0; NLL cả hai giảm | Một seed, exposure16; cần contrast và probe |"
+        },
+        {
+          "id": "TRIA-K02",
+          "line": 9,
+          "text": "| TRIA-K02 | Học giao thức đầu ra không đồng nghĩa học nội dung | R2 EOS100% cả6 arms, 0/3 full fit, true không vượt sham trên probe | Parity H4, một optimizer |"
+        },
+        {
+          "id": "TRIA-K03",
+          "line": 10,
+          "text": "| TRIA-K03 | A/B/C có thể học COPY và NOT một bit | R3 semantic gates, native COPY3/3 | Restricted khác native; context probes, không tổ hợp mới |"
+        },
+        {
+          "id": "TRIA-K04",
+          "line": 11,
+          "text": "| TRIA-K04 | A/B truy cập cả hai vị trí và học AND/OR | R4 19/30 semantic gates; A/B pass 4 nhiệm vụ ở cả hai objective | Majority baseline75%, kiểm intervention; không composition tổng quát |"
+        },
+        {
+          "id": "TRIA-K05",
+          "line": 12,
+          "text": "| TRIA-K05 | Loại nuisance biến thiên không đủ để C-binary học XOR ổn định theo lịch R5 | Fixed75% step48→50% step64; varying50% cuối | Khác token identity/diversity |"
+        },
+        {
+          "id": "TRIA-K06",
+          "line": 13,
+          "text": "| TRIA-K06 | Context invariance có thể đồng thời mất phân biệt nhãn | R5 spread1.776540→0.007380; interaction L2 11.154621→0.000552; 50% cuối | Query/logit cụ thể, không root cause |"
+        },
+        {
+          "id": "TRIA-K07",
+          "line": 14,
+          "text": "| TRIA-K07 | C-binary có thể học đủ XOR cố định; full truth-table batch tạo lợi thế seed1729 không tăng parameters | R6 full100% step48/64, min margin4.823593, NLL0.005338, axis100%; mini50% cuối exact replay | Existence witness, train fit, seed203 không xác nhận |"
+        },
+        {
+          "id": "TRIA-K08",
+          "line": 15,
+          "text": "| TRIA-K08 | Batch balance không đủ cho seed-stable learning; gradient agreement/cancellation không đủ cho nghiệm đúng | R6 seed203 full75% cuối; mini100% step32/48→75%; mini cuối R_g0.977534, 3/4 dot âm; seed1729 full0/6 pair âm cuối | Descriptive checkpoint gradients, không mediation hay nguyên nhân duy nhất |"
+        },
+        {
+          "id": "TRIA-K09",
+          "line": 34,
+          "text": "| TRIA-K09 | Giảm peak LR từ 0.001 xuống 0.0005 với balanced full truth-table batch giúp cả hai seed đạt fixed XOR tại gate 48/64, nhưng không đủ cho continuous retention | R7 seed1729/203 100% step48/64, min margins cuối 1.153582/2.023252; mất nghiệm đúng ở các update giữa gate, 0/2 continuous 48–64; đúng từ55–64 | Hai seed, 4 known patterns, restricted binary; không chứng minh context invariance, native generation hoặc generalization; không kết luận LR tối ưu phổ quát |"
+        },
+        {
+          "id": "TRIA-K10",
+          "line": 43,
+          "text": "| TRIA-K10 | Khả năng đạt nghiệm XOR đúng trên context chưa gặp không đồng nghĩa với khả năng duy trì nghiệm ổn định. | R8 C-binary, seed203 đạt 16/16 tại 55,56,60,61,62; margin>=0.05 tại56,60,61,62. Seed1729 không có full16/16; cả hai không đạt gate checkpoint48/64 và retention48..64. | Hai seed, bốn context được xác định, all logical patterns đã train, restricted binary, 64 updates/seed; context identity/diversity/order cùng thay đổi. Không chứng minh root cause, general reasoning, native generation hoặc transfer. |"
+        }
+      ]
+    },
+    {
+      "path": "TRIA_S3_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md",
+      "sha256": "409a50eeae4c538139177496f26b42638d4c57ee3d573ab002c19fffe2ef8aa9",
+      "entries": [
+        {
+          "id": "S3-K01",
+          "line": 30,
+          "text": "| S3-K01 | CONFIRMED | Neither M0 nor M1 meets joint V03 competence on either seed. |"
+        },
+        {
+          "id": "S3-K02",
+          "line": 31,
+          "text": "| S3-K02 | CONFIRMED | Three of four True/Sham pairs reach attribution A; learning signal is not target operator competence. |"
+        },
+        {
+          "id": "S3-K03",
+          "line": 32,
+          "text": "| S3-K03 | CONFIRMED | The three A-positive arms exhibit exact OR rather than XOR on all 16 layouts at W64. This is an observed input/output mapping, not proof of an internal OR circuit. |"
+        },
+        {
+          "id": "S3-K04",
+          "line": 33,
+          "text": "| S3-K04 | CONFIRMED | Both M0 seeds exhibit exact OR throughout W48–W64 (17/17 states each). No True arm has a fully correct XOR64 state over W0–W64. |"
+        },
+        {
+          "id": "S3-K05",
+          "line": 34,
+          "text": "| S3-K05 | CONFIRMED | M0 AND 64/64 coexists with COPY-L 48/64, COPY-R 48/64 and XOR 48/64 in both seeds. Role-specific failure and XOR failure coexist; causal mediation not established. |"
+        },
+        {
+          "id": "S3-K06",
+          "line": 35,
+          "text": "| S3-K06 | CONFIRMED_DIAGNOSTIC | 10240 native first-token evaluations, 543 valid answer tokens, 530 correct first answers, 0 correct EOS, 0 full native exact. Native diagnostic is outside the primary V03 decision; not a trained native-objective failure. |"
+        },
+        {
+          "id": "S3-K07",
+          "line": 36,
+          "text": "| S3-K07 | NOT_ESTABLISHED | M1 does not establish a solution to M0 limitations, necessity, superiority or a preferred architecture under this test. |"
+        }
+      ]
+    },
+    {
+      "path": "TRIA_PR03_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md",
+      "sha256": "88eefb63eefeaed089b3c9b8aef2bede6ecd48d6b5f799cdf0b2530d8b9c412c",
+      "entries": [
+        {
+          "id": "PR03-K01",
+          "line": 15,
+          "text": "| PR03-K01 | PASS_SCOPED | 0/4,480 complete XOR quartets correct under sign-only scoring (tie 0); none meet all four margin constraints. Observed failure occurs already at each individual layout/state, not merely in global aggregation. |"
+        },
+        {
+          "id": "PR03-K02",
+          "line": 16,
+          "text": "| PR03-K02 | PASS_SCOPED | Necessary output interaction bound d<=-4gamma met in 1,767/4,160 True quartets and 0/320 Sham, with zero correct XOR quartets. Absence of nonlinear output interaction is contradicted as the explanation for W64 OR in three True arms. Output decomposition is descriptive, not internal circuit identification. |"
+        },
+        {
+          "id": "PR03-K03",
+          "line": 17,
+          "text": "| PR03-K03 | PASS_SCOPED | All 48 terminal OR quartets meet 00/01/10 constraints and violate 11; conditional gap m11+gamma spans 1.205872..1.601797. Reducing d with a,b,c fixed is an algebraic counterfactual only, not an authorized parameter intervention or evidence of independent controllability. |"
+        },
+        {
+          "id": "PR03-K04",
+          "line": 18,
+          "text": "| PR03-K04 | PASS_SCOPED | M1 seed203 W64 constant zero: 00/11 satisfy and 01/10 violate all 16 layout margin constraints. Different observed failure mode, not proof of different root cause. |"
+        },
+        {
+          "id": "PR03-K05",
+          "line": 19,
+          "text": "| PR03-K05 | PASS_SCOPED | All four True arms preserve predicted XOR label across 480/480 layout edges at W64; correct endpoints 360/480 for three arms and 240/480 for one. COPY AND/OR substitution 32/32, 30/32, 25/32 for the three OR arms; constant zero for M1 seed203. Neither output invariance nor symmetric behavior establishes internal role information loss. |"
+        },
+        {
+          "id": "PR03-K06",
+          "line": 20,
+          "text": "| PR03-K06 | PASS_SCOPED | Retention-only explanation requiring a previously correct observed XOR is refuted on recorded S3 states (0/260 True full XOR panel hits and no correct local quartet). Unobserved sub-update states and broader retention hypotheses not adjudicated; H1-H4 causal root unresolved. |"
+        }
+      ]
+    },
+    {
+      "path": "TRIA_JC01_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md",
+      "sha256": "4513a0dcfb48b9d6bf6a8e43b5e481618b073d93c7f8edc597ccf366e6247f8c",
+      "entries": [
+        {
+          "id": "JC01-K01",
+          "line": 36,
+          "text": "| JC01-K01 | FAIL_SCOPED | The preregistered material acquisition advantage of this protected-constraint policy C over B is not supported on the exact finite affine roster. Delta per geometry (both mirrored starts) +1/+3/0 for rho=0/-.60/-.96. Two of four negative cases win and sum gain six; both primary acquisition gates fail. No general claim that all constraint-aware updates fail, no monotonic benefit with stronger negative coupling established. |"
+        },
+        {
+          "id": "JC01-K02",
+          "line": 37,
+          "text": "| JC01-K02 | PASS_SCOPED | Both policies attain joint margin competence in all six respective cases, 12/12 total, no censored arms or observed post-acquisition joint relapse. All 12 satisfy W48..W64 retention with nonzero actual updates, approximately 3.2 total path length each. Retention gate cannot distinguish B and C in this roster. For C, protection is imposed by the rule and analytically guaranteed under its contract, not independent evidence of a learned stability mechanism. |"
+        },
+        {
+          "id": "JC01-K03",
+          "line": 38,
+          "text": "| JC01-K03 | PASS_SCOPED | Strict preservation of each already-satisfied constraint is not necessary for eventual joint acquisition on this finite affine roster. G96 B loses the initially satisfied margin on its first update (.055 to .03892730455) while C preserves it (.0500000001); violated margin improvement B .0286867408 vs C .0187298240, yet both hit W22 and retain. Both mirrored cases show the same qualitative result. C has zero threshold breaches across its six arms; B has one breach in each G96 arm. This is a scoped observation of the protection/progress tradeoff, not proof that allowing violations causes faster acquisition, or an identification of a neural mechanism. First-step localization is posthoc descriptive, not a new prereg gate. |"
+        }
+      ]
+    },
+    {
+      "path": "TRIA_PPB_A001_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md",
+      "sha256": "7696eb5cc8270cca98bb64ffe0f5890dc1bc3378042373bc6c9d39684f303cb8",
+      "entries": [
+        {
+          "id": "PPB-K01",
+          "line": 11,
+          "text": "| PPB-K01 | UNRESOLVED | PB-H1 yêu cầu cả hai seed cố định có fork đủ điều kiện. Seed 203 đạt 5/5 gate ở cả ngưỡng danh định và hai mức kiểm tra độ nhạy. Seed 1729 không đủ điều kiện ở cả bốn mốc W8, W16, W24 và W32, nên không có nhánh P. Đây là kết quả của phép so sánh có điều kiện riêng của PPB. JC01-K01 xét một dự đoán khác trên bộ ca affine. |"
+        },
+        {
+          "id": "PPB-K02",
+          "line": 12,
+          "text": "| PPB-K02 | PASS_SCOPED | Tại fork neural duy nhất đủ điều kiện, seed 203, B vi phạm ngưỡng của tập được bảo vệ ở W1, phục hồi ở W2, đạt joint TRAIN margin ở W7 và kết thúc đúng 8/8. P không đạt joint margin đến hết W16 và kết thúc 7/8. Phần bổ sung là quan sát phục hồi trong một fork neural cùng gốc, dùng chung trạng thái optimizer và RNG sau bước B. TRIA-K07 đã ghi nhận khả năng học XOR và JC01-K03 đã ghi nhận phục hồi trong ca affine. Phép đối chiếu PPB xác lập hiệu ứng cục bộ của thay thế tham số trong fork này. Tác động riêng của việc cho phép vi phạm ngưỡng vẫn chưa được xác định. |"
+        },
+        {
+          "id": "PPB-K03",
+          "line": 13,
+          "text": "| PPB-K03 | FAIL_SCOPED | Cả hai nhánh trượt tiêu chí duy trì joint TRAIN margin liên tục W12–W16. B duy trì tập được bảo vệ trong cửa sổ này nhưng mất joint margin ở W14. P có debt bằng 0 ở W1 rồi vi phạm ngưỡng của tập được bảo vệ từ W4. Phần bổ sung so với TRIA-K09/K10 là quan sát trực tiếp sự tách biệt giữa bảo vệ một tập con và duy trì chuẩn trên toàn bộ TRAIN trong cùng fork. FAIL_SCOPED áp dụng cho endpoint retention. |"
+        },
+        {
+          "id": "PPB-K04",
+          "line": 14,
+          "text": "| PPB-K04 | UNRESOLVED | Trong 592 dòng PROBE offline trên 74 trạng thái đã lưu, không panel nào đạt joint margin tại gamma=0.05. Seed 1729 đúng theo dấu 8/8 duy nhất ở prefix W18, với margin nhỏ nhất 0.0320830941. B và P kết thúc lần lượt 3/8 và 1/8. Phần bổ sung so với TRIA-K10 là kết quả PROBE của chính quỹ đạo PPB trên hai context đã biết 01/10. Bằng chứng về khái quát hóa vẫn chưa được xác lập. |"
+        }
+      ]
+    },
+    {
+      "path": "TRIA_JCL_A001_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md",
+      "sha256": "4f3b8007b70882d72e42728072a4d874ff4a62d5df9612bc27ac80fdb6e1ad78",
+      "entries": [
+        {
+          "id": "JCL-K01",
+          "line": 9,
+          "text": "| JCL-K01 | FAIL_SCOPED | Thay mean CE bằng smooth worst-row CE tại mọi update với T=0.25 không đủ thiết lập đồng thời P0 và P1 trên roster neural hữu hạn đã kiểm tra. Acquisition đúng hạn A0/2 J1/2, continuous retention A0/2 J0/2, joint A0/2 J0/2. JCL-H1 FAIL_SCOPED theo preregistration, không phải UNRESOLVED hay lỗi vận hành. Phần mới so với TRIA-K08/K09, JC01-K01, PPB-K01 là đối chiếu tổng hợp loss phi tuyến xuyên suốt quỹ đạo neural, không phải batch/LR, bảo vệ affine hay thay thế tham số một bước tại fork. Không kết luận mọi worst-case objective thất bại, mean CE vượt trội tổng quát, hay suy rộng sang temperature/optimizer khác. |"
+        },
+        {
+          "id": "JCL-K02",
+          "line": 10,
+          "text": "| JCL-K02 | PASS_SCOPED | Trong cặp seed203 cùng W0, J đạt joint margin W33, A W56, sớm hơn 23 updates; J chỉ có một trạng thái quan sát đạt chuẩn, mất tại W34 và không phục hồi; A có năm trạng thái đạt chuẩn W56,61,62,63,64, mất tại W57 rồi phục hồi W61. W64 J7/8 min margin -0.3773968518, A8/8 min margin 1.2458748221. Cả hai trượt continuous retention đã đăng ký. Bổ sung đối chiếu objective trên toàn quỹ đạo so với TRIA-K07/K09/K10 và PPB-K02/K03. Dùng số trạng thái quan sát đạt chuẩn ít hơn, không suy diễn thời lượng ổn định liên tục ngoài các trạng thái đã lưu; không chứng minh đánh đổi tất yếu acquisition/retention hoặc mediator gradient riêng. Seed1729 cả hai không có joint hit, không gọi đó đơn thuần là quên kiến thức. |"
+        },
+        {
+          "id": "JCL-K03",
+          "line": 11,
+          "text": "| JCL-K03 | PASS_SCOPED — DESCRIPTIVE | T11-00 (context11, bits00, gold0) là mẫu duy nhất sai nhãn tại W64 trong 1729/A,1729/J,203/J; đúng trong 203/A. Signed margins cuối tương ứng -0.1014119610,-1.1917484999,-0.3773968518,+3.5163919926. Hệ số tổng hợp loss trung bình A=.125, J1729=.1520112005, J203=.1625007337; J đạt trọng số lớn nhất trong roster tại 12/64 và 20/64 updates, cực đại .8674577475 và .7021670341. Quan sát mới so với PR03-K03/K04, TRIA-K08 là sự đồng tồn tại giữa lỗi endpoint của mẫu cụ thể và lịch sử trọng số loss trong đối chiếu objective thực tế. Không đồng nhất loss weight với gradient norm/alignment, credit assignment hay tác động AdamW; không xác lập nguyên nhân context/representation/routing hoặc bất khả học. Mẫu duy nhất sai nhãn không có nghĩa mọi mẫu khác đạt margin .05. |"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "LP": 0,
+  "added": 649,
+  "already_exact": 57,
+  "commit": "9f562465c9b8065fd9a5100f980039edbaefe764",
+  "conflicts": [],
+  "elapsed": 17.10999999998603,
+  "excluded": [
+    {
+      "path": "diagnostics/TRIA_K3_AFFINE_INTERCEPT_STATIC_QUALIFICATION_V01_OPERATOR_LOCAL/stdout.txt",
+      "reason": "non_UTF8"
+    }
+  ],
+  "local_head_unchanged": true,
+  "manifest_sha256": "f1fbaf1fe1179fdba6fee206e317384733927ec78d75488061de52064a7bb920",
+  "model_calls": 0,
+  "parent": "5b1ee85a2f05f3af541ab7946b774b9ea32e6036",
+  "selected": 706,
+  "selected_bytes": 5930149,
+  "status": "SOURCE_PUBLICATION_PASS_SCOPED",
+  "tree": "b1dc4a5f2c14b5f4eb8e55fafc80b6faea181e06",
+  "updates": 0,
+  "weight_paths": 12
+}

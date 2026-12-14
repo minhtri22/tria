@@ -1,0 +1,70 @@
+{
+  "schema": "FCP01_OWNER_BOUNDED_QUALIFICATION_GRANT_V01",
+  "parent_checkpoint": 119,
+  "operation": "TRIA_FCP01_OWNER_BOUNDED_QUALIFICATION_ADMISSION_AND_EXECUTION",
+  "owner_authorization_source": "Explicit Owner message in current conversation, 2026-12-11; recorded by Author, not a Reviewer attestation",
+  "owner_authorization_verbatim": "Tôi phê duyệt thực hiện đúng một lượt qualification Q01–Q07 hợp nhất theo báo cáo nghiệm thu CP119, với toàn bộ ngân sách và giới hạn đã được Reviewer B chấp nhận.\n\nCho phép công bố biên nhận Reviewer có nguồn gốc xác thực, Owner admission, khóa exact admission SHA-256 và thực thi ngay bằng Ordinary Native Core.\n\nKhông thêm vòng nghiệm thu tĩnh, không sửa implementation nếu không phát hiện sai lệch thực tế, không retry, không sử dụng scientific anchors, không TRAIN/TEST.\n\nSau terminal, nghiệm thu qualification và trình scientific admission trong cùng một bước nếu đạt.",
+  "reviewer_report": {
+    "source": "Owner-supplied conversation attachment Pasted text(20261211-010548).txt",
+    "attachment_sha256": "d88e4f0e896c7465d09a0b7b8ade77377977ff1f8b129f9b3ef776a645583af1",
+    "reported_verdict": "ACCEPTED FOR BOUNDED QUALIFICATION",
+    "canonical_reviewer_attestation": "MISSING",
+    "author_may_not_attest_as_reviewer": true
+  },
+  "prereg_sha256": "d226a1671adfadb3efa801955738697808d657da1deab4ae766bf9e101c81fa8",
+  "assurance_sha256": "994747d07da35be499ed6282463f46ec2a0816e310b5990a7646e693cce4650f",
+  "source_manifest_sha256": "142319537f33dff7d60de0755e85525c9bb19a3066fa826545214aaf9236ca81",
+  "readiness_report_sha256": "9a7038cb71300ab1a227ea584e2a2aba8c8ca01f663006f02cc7af16d2514fc8",
+  "preflight_receipt_sha256": "a62cc751a46966de41195e76d83ffc4c1a84e8e33236212187e3e6114f712cbd",
+  "qualification_scope": {
+    "admission_file": "TRIA_FCP01_PRACTICAL_DUMMY_ADMISSION_V02.json",
+    "admission_issued": false,
+    "admission_sha256": null,
+    "argv_prefix": [
+      "C:\\Users\\minht\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "-B",
+      "-s",
+      "TRIA_FCP01_PRACTICAL_DUMMY_ENTRY_V02.py",
+      "--supervise",
+      "TRIA_FCP01_PRACTICAL_DUMMY_ADMISSION_V02.json"
+    ],
+    "cwd": ".",
+    "last_arg": "SHA256_OF_FUTURE_AUTHORIZED_ADMISSION_FILE",
+    "limits": {
+      "base": 512,
+      "blas_threads": 1,
+      "candidate": 3584,
+      "elapsed_s": 180,
+      "invocations": 1,
+      "lp": 4,
+      "retry": 0,
+      "rss_per_process": 1073741824,
+      "solver_threads": 1
+    },
+    "operation_id": "fcp01-practical-dummy-qualification-v02-once",
+    "proposed_artifact_limit": 268435456,
+    "proposed_terminal_reserve": 1048576
+  },
+  "limits": {
+    "base": 512,
+    "candidate": 3584,
+    "lp": 4,
+    "elapsed_seconds": 180,
+    "rss_per_process": 1073741824,
+    "blas_threads": 1,
+    "solver_threads": 1,
+    "artifact_limit": 268435456,
+    "terminal_reserve": 1048576,
+    "invocations": 1,
+    "retry": 0
+  },
+  "owner_qualification_grant": true,
+  "exact_qualification_admission_issued": false,
+  "qualification_dispatch_authorized_now": false,
+  "blocking_condition": "AUTHENTIC_DISTINCT_REVIEWER_RECEIPT_NOT_FOUND; must bind authentic Reviewer source before exact admission file creation",
+  "qualification_run": false,
+  "scientific_execution_authorized": false,
+  "scientific_attempts_consumed": 0,
+  "knowledge_ids": 38,
+  "next": "PUBLISH_EXISTING_REVIEWER_DISPOSITION_WITH_AUTHENTIC_PROVENANCE_THEN_EXACT_ADMISSION_AND_ONE_SHOT_EXECUTION_NO_NEW_REVIEW"
+}

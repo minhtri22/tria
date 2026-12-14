@@ -1,0 +1,36 @@
+{
+    "execution_authorized":  true,
+    "attempt_id":  "JC01_A001",
+    "parent_checkpoint":  51,
+    "owner_manual_execution":  true,
+    "implementation_settlement_sha256":  "da6f07d238654c722dba2da0ed2209bac4896068f5c3c36d2773e92f77918fd4",
+    "prereg_sha256":  "1d86954591bcebd1839a01763d9450fb2edec749d88d25db9abbd914b77a5d0d",
+    "runner_successor_sha256":  "24417326b37261f2a33b915bc6a77b645d8271db948fa343a3b6e79d5639cc76",
+    "qualification_sha256":  "e8cf783a98eac0f1b1b5f3defb0d8127a2c5a1f3ec21653899e4f1a9a7076482",
+    "qualification_manifest_sha256":  "452c754b55bf86ebc8626dc9588993b4b6892ed123901b1b75232c56cfc3fb0c",
+    "stream_qa_sha256":  "4e0c0e66d0cd5de3607de39ea930068f9319587d2ae693639a4d1be3d2ce62b6",
+    "source_pins":  {
+                        "TRIA_JC01_BOUNDED_FALSIFICATION_PREREG_V01_VI.md":  "1d86954591bcebd1839a01763d9450fb2edec749d88d25db9abbd914b77a5d0d",
+                        "TRIA_JC01_EVIDENCE_V01.py":  "534f0e4568b24286b9c6f9417f833f3ab1e6d56e5c6e394b65973f1d6faaaea3",
+                        "TRIA_JC01_INDEPENDENT_SCORER_V01.py":  "69c514610601e8a740f4471aff9d46875ae92ec98f8cc8b5bb7f91b761618e58",
+                        "TRIA_JC01_POLICY_V01.py":  "4121e846681f88ad67288582d33023580e939c0cb1780adcc47a4b631e539546",
+                        "TRIA_JC01_QUALIFY_V01.py":  "d94d349d7fdf18aa390c060b1375d9948096027c9c22fb5cee705d7d6a5da8da",
+                        "TRIA_JC01_RUNNER_V01.py":  "0f6df2157eb26b8fcb3360721a22e25cb72d8f9b7a7196a19040363d5e141feb"
+                    },
+    "external_resource_authority":  {
+                                        "wall_s":  120,
+                                        "scientific_workers":  1,
+                                        "output_bytes":  8388608,
+                                        "cpu_s":  60,
+                                        "hard_containment_claimed":  false,
+                                        "rss_bytes":  268435456,
+                                        "mode":  "OWNER_MANUAL_OBSERVED_RESOURCE_BUDGET"
+                                    },
+    "backup_custody_authority":  {
+                                     "backup":  "D:\\WORK\\RESEARCH\\TRIA\\evidence\\PR05\\JC01\\JC01_A001",
+                                     "exact_byte_verification_required":  true,
+                                     "primary":  "D:\\WORK\\RESEARCH\\.remotemcp\\w\\prj_d2c68ce0aa26bdd659083cb0\\tsk_bf304825fea617d4e5ab1d53\\evidence\\PR05\\JC01\\JC01_A001",
+                                     "binary_preflight_sha256":  "6bcddaaacb1eda41861263aea75abfb52ff2c112fa308cc267287c6fbf88d98e"
+                                 },
+    "issued_utc":  "2026-12-09T04:48:25.1760297Z"
+}

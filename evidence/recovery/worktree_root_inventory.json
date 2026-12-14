@@ -1,0 +1,1145 @@
+{
+  "scope": "root listing only, no recursive SHA-256; .git excluded",
+  "entries": [
+    {
+      "is_dir": false,
+      "name": ".gitattributes",
+      "size": 23
+    },
+    {
+      "is_dir": true,
+      "name": "diagnostics",
+      "size": null
+    },
+    {
+      "is_dir": true,
+      "name": "docs",
+      "size": null
+    },
+    {
+      "is_dir": true,
+      "name": "evidence",
+      "size": null
+    },
+    {
+      "is_dir": false,
+      "name": "MSSE_EXECUTION_BLOCKER_EVIDENCE_V01.json",
+      "size": 2065
+    },
+    {
+      "is_dir": false,
+      "name": "MSSE_MINIMAL_EXPERIMENT_C_V02.py",
+      "size": 17243
+    },
+    {
+      "is_dir": false,
+      "name": "MSSE_MINIMAL_EXPERIMENT_V01.py",
+      "size": 15916
+    },
+    {
+      "is_dir": false,
+      "name": "MSSE_R1_R6_SCIENTIFIC_KNOWLEDGE_REGISTER_V01_VI.md",
+      "size": 3668
+    },
+    {
+      "is_dir": false,
+      "name": "MSSE_R1_R7_SCIENTIFIC_KNOWLEDGE_REGISTER_V01_VI.md",
+      "size": 4688
+    },
+    {
+      "is_dir": false,
+      "name": "MSSE_R1_R8_INTEGRATED_SCIENTIFIC_SYNTHESIS_V01_VI.md",
+      "size": 12570
+    },
+    {
+      "is_dir": false,
+      "name": "MSSE_R1_R8_SCIENTIFIC_KNOWLEDGE_REGISTER_V01_VI.md",
+      "size": 6200
+    },
+    {
+      "is_dir": false,
+      "name": "MSSE_R2_BOTTLENECK_EVIDENCE_V01.json",
+      "size": 360938
+    },
+    {
+      "is_dir": false,
+      "name": "MSSE_R2_BOTTLENECK_V01.py",
+      "size": 14494
+    },
+    {
+      "is_dir": false,
+      "name": "MSSE_R3_OBJECTIVE_GRADIENT_EVIDENCE_V01.json",
+      "size": 1049949
+    },
+    {
+      "is_dir": false,
+      "name": "MSSE_R3_OBJECTIVE_GRADIENT_V01.py",
+      "size": 17360
+    },
+    {
+      "is_dir": false,
+      "name": "MSSE_R4_TWO_INPUT_EVIDENCE_V01.json",
+      "size": 906169
+    },
+    {
+      "is_dir": false,
+      "name": "MSSE_R4_TWO_INPUT_V01.py",
+      "size": 20925
+    },
+    {
+      "is_dir": false,
+      "name": "MSSE_R5_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md",
+      "size": 8727
+    },
+    {
+      "is_dir": false,
+      "name": "MSSE_R5_XOR_CONTEXT_EVIDENCE_V01.json",
+      "size": 162248
+    },
+    {
+      "is_dir": false,
+      "name": "MSSE_R5_XOR_CONTEXT_V01.py",
+      "size": 21353
+    },
+    {
+      "is_dir": false,
+      "name": "MSSE_R6_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md",
+      "size": 10652
+    },
+    {
+      "is_dir": false,
+      "name": "MSSE_R6_XOR_OPTIMIZATION_EVIDENCE_V01.json",
+      "size": 359635
+    },
+    {
+      "is_dir": false,
+      "name": "MSSE_R6_XOR_OPTIMIZATION_V01.py",
+      "size": 24401
+    },
+    {
+      "is_dir": false,
+      "name": "MSSE_R7_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md",
+      "size": 5524
+    },
+    {
+      "is_dir": false,
+      "name": "MSSE_R7_XOR_RETENTION_EVIDENCE_V01.json",
+      "size": 213946
+    },
+    {
+      "is_dir": false,
+      "name": "MSSE_R7_XOR_RETENTION_V01.py",
+      "size": 26130
+    },
+    {
+      "is_dir": false,
+      "name": "MSSE_R8_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md",
+      "size": 9980
+    },
+    {
+      "is_dir": false,
+      "name": "MSSE_R8_XOR_CONTEXT_RETENTION_EVIDENCE_V01.json",
+      "size": 555553
+    },
+    {
+      "is_dir": false,
+      "name": "MSSE_R8_XOR_CONTEXT_RETENTION_V01.py",
+      "size": 25901
+    },
+    {
+      "is_dir": false,
+      "name": "MSSE_SCIENTIFIC_EVIDENCE_C_V02.json",
+      "size": 204125
+    },
+    {
+      "is_dir": false,
+      "name": "MSSE_SCIENTIFIC_EVIDENCE_V01.json",
+      "size": 321656
+    },
+    {
+      "is_dir": true,
+      "name": "recovery",
+      "size": null
+    },
+    {
+      "is_dir": true,
+      "name": "src",
+      "size": null
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_ALTERNATIVE_LEARNING_MECHANISM_RESEARCH_V01_VI.md",
+      "size": 17172
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_ALTERNATIVE_MECHANISM_BOUNDED_DESIGN_V01_ACCEPTANCE_REVIEW_VI.md",
+      "size": 10064
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_ALTERNATIVE_MECHANISM_BOUNDED_SCIENTIFIC_DESIGN_V01_VI.md",
+      "size": 15359
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_ALTERNATIVE_MECHANISM_BOUNDED_SCIENTIFIC_DESIGN_V02_VI.md",
+      "size": 36733
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_ALTERNATIVE_MECHANISM_BOUNDED_SCIENTIFIC_DESIGN_V03_VI.md",
+      "size": 39205
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_COMPETENCE_FORMATION_MINIMAL_CAUSAL_DISCRIMINATION_FEASIBILITY_V01_VI.md",
+      "size": 20315
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_COMPETENCE_FORMATION_PRINCIPLES_KNOWLEDGE_BASELINE_V01_VI.md",
+      "size": 15070
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_COMPETENCE_FORMATION_READONLY_OPERATOR_DISCRIMINATION_V01_VI.md",
+      "size": 16536
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_COMPETENCE_FORMATION_THEORETICAL_FOUNDATIONS_V01_VI.md",
+      "size": 21862
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_CP154_OFFLINE_ACCEPTANCE_AND_HANDOVER_V01.py",
+      "size": 14836
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_CSR_SEALED_FAILURE_LOCALIZATION_V01.py",
+      "size": 10644
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_FCP01_AUTHOR_STATIC_REVIEW_AND_QUALIFICATION_PLAN_V01_VI.md",
+      "size": 10794
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_FCP01_BOUNDED_QUALIFICATION_TERMINAL_SETTLEMENT_V01_VI.md",
+      "size": 4750
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_FCP01_COMPACT_PREREG_AND_INFORMATION_CONTRACT_V01_VI.md",
+      "size": 21534
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_FCP01_COMPACT_PREREG_AND_INFORMATION_CONTRACT_V02_VI.md",
+      "size": 31673
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_FCP01_CONTROL_V01.py",
+      "size": 8959
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_FCP01_CORE_V01.py",
+      "size": 11787
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_FCP01_CUSTODY_V01.py",
+      "size": 7777
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_FCP01_DISTINCT_P01_P02_REVIEWER_RECEIPT_V01.json",
+      "size": 4787
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_FCP01_DISTINCT_PREREG_AND_INFORMATION_CONTRACT_ACCEPTANCE_V01_VI.md",
+      "size": 20467
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_FCP01_DISTINCT_PREREG_AND_INFORMATION_CONTRACT_ACCEPTANCE_V02_VI.md",
+      "size": 13395
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_FCP01_DISTINCT_PREREG_REVIEW_HANDOFF_V01_VI.md",
+      "size": 4063
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_FCP01_DISTINCT_PREREG_REVIEW_HANDOFF_V02_VI.md",
+      "size": 4621
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_FCP01_DISTINCT_QUALIFICATION_ACCEPTANCE_V01.json",
+      "size": 5107
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_FCP01_DISTINCT_SCIENTIFIC_RESULT_ACCEPTANCE_V01.json",
+      "size": 4606
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_FCP01_DISTINCT_STATIC_INTEGRATION_REVIEW_HANDOFF_V02_VI.md",
+      "size": 6966
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_FCP01_DUMMY_QUALIFICATION_ENTRY_V01.py",
+      "size": 7404
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_FCP01_FINAL_PRACTICAL_QUALIFICATION_ENTRY_READINESS_V01_VI.md",
+      "size": 5261
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_FCP01_FUNCTIONAL_PRESERVATION_FEASIBILITY_QUESTION_AND_MINIMAL_DESIGN_V01_VI.md",
+      "size": 14455
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_FCP01_IMPLEMENTATION_SOURCE_MANIFEST_V01.json",
+      "size": 4557
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_FCP01_INTEGRATION_SOURCE_MANIFEST_V02.json",
+      "size": 2902
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_FCP01_INTEGRATION_V02.py",
+      "size": 21870
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_FCP01_INTEGRATION_V03.py",
+      "size": 23729
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_FCP01_MINIMAL_IMPLEMENTATION_STATIC_LOCK_V01_VI.md",
+      "size": 5517
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_FCP01_OFFLINE_V01.py",
+      "size": 5211
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_FCP01_OWNER_BOUNDED_QUALIFICATION_GRANT_V01.json",
+      "size": 3603
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_FCP01_OWNER_SCIENTIFIC_ONE_SHOT_GRANT_V01.json",
+      "size": 2662
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_FCP01_P01_RUNTIME_PREFLIGHT_RECEIPT_V01.json",
+      "size": 15845
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_FCP01_PRACTICAL_DUMMY_ADMISSION_V02.json",
+      "size": 5632
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_FCP01_PRACTICAL_DUMMY_ENTRY_V01.py",
+      "size": 202
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_FCP01_PRACTICAL_DUMMY_ENTRY_V02.py",
+      "size": 186
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_FCP01_PRACTICAL_INTEGRATION_STATIC_LOCK_AND_REVIEW_HANDOFF_V01_VI.md",
+      "size": 6256
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_FCP01_PRACTICAL_REPLAY_V01.py",
+      "size": 10119
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_FCP01_PRACTICAL_RUNNER_V01.py",
+      "size": 19971
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_FCP01_PRACTICAL_RUNNER_V02.py",
+      "size": 22015
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_FCP01_PRACTICAL_RUNNER_V03.py",
+      "size": 22021
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_FCP01_PRACTICAL_SCIENTIFIC_ADMISSION_V03.json",
+      "size": 6284
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_FCP01_PRACTICAL_SCIENTIFIC_EXECUTION_ASSURANCE_V01_VI.md",
+      "size": 7256
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_FCP01_PRACTICAL_SOURCE_MANIFEST_V01.json",
+      "size": 3309
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_FCP01_PRACTICAL_SOURCE_MANIFEST_V02.json",
+      "size": 9404
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_FCP01_PRACTICAL_SOURCE_MANIFEST_V03.json",
+      "size": 10171
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_FCP01_READINESS_FIXTURES_V01.py",
+      "size": 6636
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_FCP01_READINESS_FIXTURES_V02.py",
+      "size": 6120
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_FCP01_ROLE_V01.py",
+      "size": 1488
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_FCP01_ROLE_V02.py",
+      "size": 4657
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_FCP01_ROLE_V03.py",
+      "size": 6000
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_FCP01_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md",
+      "size": 3713
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_FCP01_SCIENTIFIC_ONE_SHOT_AUTHOR_RESULT_V01_VI.md",
+      "size": 6463
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_FCP01_SCORER_V01.py",
+      "size": 6292
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_FCP01_TARGETED_INTEGRATION_CORRECTION_AND_HOST_DISPOSITION_V03_VI.md",
+      "size": 8251
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_FCP01_TARGETED_INTEGRATION_SOURCE_MANIFEST_V03.json",
+      "size": 3475
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_FCP01_TERMINAL_PATH_PURE_FIXTURE_RECEIPT_V01.json",
+      "size": 965
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_FCP01_TERMINAL_POLICY_V01.py",
+      "size": 666
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_FCP02_ASSAY_V01.py",
+      "size": 20631
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_FCP02_DISTINCT_PREREGISTRATION_V02_ACCEPTANCE_V01.json",
+      "size": 4239
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_FCP02_DISTINCT_SCIENTIFIC_RESULT_ACCEPTANCE_V01.json",
+      "size": 5976
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_FCP02_MINIMAL_PROSPECTIVE_PREREGISTRATION_V02_FOR_REVIEW_VI.md",
+      "size": 32626
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_FCP02_MINIMAL_SOURCE_MANIFEST_V01.json",
+      "size": 9413
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_FCP02_OWNER_SCIENTIFIC_EXECUTION_GRANT_V01.json",
+      "size": 1844
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_FCP02_PRACTICAL_RUNNER_V01.py",
+      "size": 15034
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_FCP02_PROSPECTIVE_AUTONOMOUS_FUNCTIONAL_PRESERVATION_QUESTION_AND_MINIMAL_DESIGN_V01_VI.md",
+      "size": 4378
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_FCP02_SCIENTIFIC_EXECUTION_ADMISSION_PROPOSAL_V01.json",
+      "size": 6988
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_FCP02_SCIENTIFIC_EXECUTION_ADMISSION_V01.json",
+      "size": 7400
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_FCP02_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md",
+      "size": 5683
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_FCP02_SELECTOR_V01.py",
+      "size": 7851
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_FCP03_ASSAY_V01.py",
+      "size": 12363
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_FCP03_DISTINCT_FOCUSED_SCIENTIFIC_DESIGN_REVIEW_V01.json",
+      "size": 5770
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_FCP03_MINIMAL_SOURCE_MANIFEST_V01.json",
+      "size": 3717
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_FCP03_MULTI_STEP_FUNCTIONAL_PRESERVATION_SCIENTIFIC_QUESTION_AND_MINIMAL_DESIGN_V01_VI.md",
+      "size": 12528
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_FCP03_MULTI_STEP_FUNCTIONAL_PRESERVATION_SCIENTIFIC_QUESTION_AND_MINIMAL_DESIGN_V02_VI.md",
+      "size": 13922
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_FCP03_OWNER_SCIENTIFIC_EXECUTION_GRANT_V01.json",
+      "size": 1593
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_FCP03_PRACTICAL_RUNNER_V01.py",
+      "size": 15279
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_FCP03_SCIENTIFIC_EXECUTION_ADMISSION_V01.json",
+      "size": 5427
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_ICC_CCC_A001_COMPACT_PREREG_V01_VI.md",
+      "size": 13601
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_ICC_CCC_A001_EARLY_FORGETTING_TRANSITION_LOCALIZATION_V01_VI.md",
+      "size": 6520
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_ICC_CCC_A001_FBS_A001_DISTINCT_SCIENTIFIC_ACCEPTANCE_V01_VI.md",
+      "size": 24127
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_ICC_CCC_A001_FBS_A001_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md",
+      "size": 7488
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_ICC_CCC_A001_FBS_A001_SCIENTIFIC_SETTLEMENT_AND_KNOWLEDGE_MATRIX_V05_VI.md",
+      "size": 7720
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_ICC_CCC_A001_SCIENTIFIC_SETTLEMENT_AND_KNOWLEDGE_MATRIX_V04_VI.md",
+      "size": 8078
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_ICC_CCC_FBS_A001_AUTHOR_CAUSAL_ADJUDICATION_V01_VI.md",
+      "size": 5152
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_ICC_CCC_FBS_A001_OWNER_APPROVED_DESIGN_AND_SOURCE_BINDING_V01_VI.md",
+      "size": 5180
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_JC01_A001_SCIENTIFIC_EVIDENCE_ACCEPTANCE_AUDIT_V01_VI.md",
+      "size": 6684
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_JC01_BOUNDED_FALSIFICATION_PREREG_V01_VI.md",
+      "size": 18004
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_JC01_EVIDENCE_V01.py",
+      "size": 3372
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_JC01_EXECUTION_ADMISSION_HOLD_SETTLEMENT_V01_VI.md",
+      "size": 4484
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_JC01_EXECUTION_ADMISSION_V01.json",
+      "size": 2742
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_JC01_IMPLEMENTATION_QUALIFICATION_SETTLEMENT_V01_VI.md",
+      "size": 7941
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_JC01_INDEPENDENT_SCORER_V01.py",
+      "size": 7348
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_JC01_POLICY_V01.py",
+      "size": 5809
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_JC01_QUALIFY_V01.py",
+      "size": 8291
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_JC01_RUNNER_V01.py",
+      "size": 4605
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_JC01_RUNNER_V02.py",
+      "size": 6593
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_JC01_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md",
+      "size": 7527
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_JC01_STREAM_CUSTODY_QA_V01.py",
+      "size": 2223
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_JCL_A001_ADMISSION_V01.json",
+      "size": 1493
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_JCL_A001_COMPACT_PREREG_V01_VI.md",
+      "size": 8634
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_JCL_A001_RUNNER_V01.py",
+      "size": 14383
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_JCL_A001_SCIENTIFIC_ADJUDICATION_CANDIDATE_V01_VI.md",
+      "size": 7362
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_JCL_A001_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md",
+      "size": 7209
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_JOINT_COMPETENCE_FORMATION_PRINCIPLES_V01_VI.md",
+      "size": 23600
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_K2_OPERATOR_LOCAL_ACQUISITION_V01.py",
+      "size": 9094
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_K3_ACTIVATION_AWARE_DIRECTION_FEASIBILITY_SCIENTIFIC_LINEAGE_V01_VI.md",
+      "size": 5045
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_K3_ACTIVATION_AWARE_DIRECTION_FEASIBILITY_V01.py",
+      "size": 13926
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_K3_ACTIVATION_AWARE_DIRECTION_SCIENTIFIC_DESIGN_V01_VI.md",
+      "size": 7670
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_K3_ACTIVATION_AWARE_MULTI_STEP_TRANSFER_SCIENTIFIC_LINEAGE_V01_VI.md",
+      "size": 6165
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_K3_ACTIVATION_AWARE_MULTI_STEP_TRANSFER_V01.py",
+      "size": 17112
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_K3_CURVATURE_AWARE_MULTI_STEP_TRANSFER_SCIENTIFIC_LINEAGE_V01_VI.md",
+      "size": 4846
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_K3_CURVATURE_AWARE_MULTI_STEP_TRANSFER_V01.py",
+      "size": 20859
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_K3_CURVATURE_AWARE_OBJECTIVE_FEASIBILITY_SCIENTIFIC_LINEAGE_V01_VI.md",
+      "size": 4861
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_K3_CURVATURE_AWARE_OBJECTIVE_FEASIBILITY_V01.py",
+      "size": 18440
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_K3_CURVATURE_AWARE_OBJECTIVE_SCIENTIFIC_DESIGN_V01_VI.md",
+      "size": 11003
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_K3_DIRECTION_NONLINEAR_RESIDUAL_LOCALIZATION_SCIENTIFIC_LINEAGE_V01_VI.md",
+      "size": 5019
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_K3_DIRECTION_NONLINEAR_RESIDUAL_LOCALIZATION_V01.py",
+      "size": 9118
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_K3_DOMAIN_AWARE_ACQUISITION_OBJECTIVE_LOCALIZATION_SCIENTIFIC_LINEAGE_V01_VI.md",
+      "size": 4994
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_K3_DOMAIN_AWARE_ACQUISITION_OBJECTIVE_LOCALIZATION_V01.py",
+      "size": 9509
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_K3_FUNCTIONAL_ACQUISITION_OBJECTIVE_FEASIBILITY_SCIENTIFIC_LINEAGE_V01_VI.md",
+      "size": 5108
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_K3_FUNCTIONAL_ACQUISITION_OBJECTIVE_FEASIBILITY_V01.py",
+      "size": 29979
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_K3_FUNCTIONAL_ACQUISITION_OBJECTIVE_SCIENTIFIC_DESIGN_V01_VI.md",
+      "size": 10505
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_K3_FUNCTIONAL_PRESERVING_DIRECTION_FEASIBILITY_SCIENTIFIC_LINEAGE_V01_VI.md",
+      "size": 5327
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_K3_FUNCTIONAL_PRESERVING_DIRECTION_FEASIBILITY_V01.py",
+      "size": 11910
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_K3_FUNCTIONAL_PRESERVING_TRANSFER_SCIENTIFIC_LINEAGE_V01_VI.md",
+      "size": 3332
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_K3_FUNCTIONAL_PRESERVING_TRANSFER_V01.py",
+      "size": 10708
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_K3_FUNCTIONAL_TRANSFER_GEOMETRY_LOCALIZATION_SCIENTIFIC_LINEAGE_V01_VI.md",
+      "size": 8407
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_K3_FUNCTIONAL_TRANSFER_GEOMETRY_LOCALIZATION_V01.py",
+      "size": 11441
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_K3_OBJECTIVE_NONLINEAR_RESIDUAL_LOCALIZATION_SCIENTIFIC_LINEAGE_V01_VI.md",
+      "size": 5538
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_K3_OBJECTIVE_NONLINEAR_RESIDUAL_LOCALIZATION_V01.py",
+      "size": 8652
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_K3_RETENTION_DOMAIN_AWARE_PRESERVATION_FEASIBILITY_SCIENTIFIC_LINEAGE_V01_VI.md",
+      "size": 4449
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_K3_RETENTION_DOMAIN_AWARE_PRESERVATION_FEASIBILITY_V01.py",
+      "size": 25140
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_K3_RETENTION_DOMAIN_AWARE_PRESERVATION_SCIENTIFIC_DESIGN_V01_VI.md",
+      "size": 10510
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_K3_RETENTION_DOMAIN_MARGIN_LOCALIZATION_SCIENTIFIC_LINEAGE_V01_VI.md",
+      "size": 6916
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_K3_RETENTION_DOMAIN_MARGIN_LOCALIZATION_V01.py",
+      "size": 12352
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_K3_SOURCE_DOMAIN_FUNCTIONAL_PRESERVATION_FEASIBILITY_V01.py",
+      "size": 50127
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_K3_SOURCE_DOMAIN_FUNCTIONAL_PRESERVATION_FEASIBILITY_V02.py",
+      "size": 53222
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_K3_SOURCE_DOMAIN_FUNCTIONAL_PRESERVATION_FEASIBILITY_V02_SCIENTIFIC_LINEAGE_VI.md",
+      "size": 6656
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_K3_SOURCE_DOMAIN_FUNCTIONAL_PRESERVATION_SCIENTIFIC_DESIGN_V01_VI.md",
+      "size": 13369
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_K3_SOURCE_DOMAIN_FUNCTIONAL_PRESERVATION_V02_STATIC_QUALIFICATION_RECEIPT_VI.md",
+      "size": 1999
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_KNOWLEDGE_TRANSFER_K3_SCIENTIFIC_LINEAGE_V01_VI.md",
+      "size": 5804
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_KNOWLEDGE_TRANSFER_K3_V01.py",
+      "size": 19814
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_P0_P1_SCIENTIFIC_DIRECTION_DECISION_V01_VI.md",
+      "size": 8994
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_PPB_A001_SCIENTIFIC_ADJUDICATION_CANDIDATE_V01_VI.md",
+      "size": 6288
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_PPB_A001_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md",
+      "size": 6188
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_PPB_A06_QUALIFY_V01.py",
+      "size": 6888
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_PPB_CODEC_V01.py",
+      "size": 6063
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_PPB_CP67_REVIEW_HANDOFF_V01.json",
+      "size": 9446
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_PPB_CP71_REVIEWER_B_ACCEPTANCE_V01.json",
+      "size": 5712
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_PPB_EXECUTION_ADMISSION_V04.json",
+      "size": 5644
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_PPB_EXTERNAL_SUPERVISOR_V01.py",
+      "size": 8990
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_PPB_IMPLEMENTATION_AND_QUALIFICATION_HOLD_V01_VI.md",
+      "size": 6074
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_PPB_OFFLINE_READER_V01.py",
+      "size": 10029
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_PPB_OFFLINE_READER_V02.py",
+      "size": 10029
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_PPB_POLICY_V01.py",
+      "size": 1681
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_PPB_QUALIFY_V01.py",
+      "size": 11533
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_PPB_READER_MATCHED_FIXTURE_V01.py",
+      "size": 4878
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_PPB_REASON_V01.py",
+      "size": 2746
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_PPB_RESOURCE_AMENDMENT_V01.json",
+      "size": 1225
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_PPB_ROUTE_V01.py",
+      "size": 15565
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_PPB_ROUTE_V02.py",
+      "size": 16625
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_PPB_SCORER_V01.py",
+      "size": 3924
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_PPB_WORKER_V01.py",
+      "size": 19651
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_PPB_WORKER_V02.py",
+      "size": 28472
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_PPB_WORKER_V03.py",
+      "size": 22964
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_PPB_WORKER_V04.py",
+      "size": 23322
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_PR03_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md",
+      "size": 5079
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_PR04_FEASIBILITY_AND_STATE_CUSTODY_SETTLEMENT_V01_VI.md",
+      "size": 3177
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_PROTECTION_PROGRESS_BOUNDARY_SCIENTIFIC_DESIGN_V01_VI.md",
+      "size": 17308
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_PROTECTION_PROGRESS_MATCHED_FORK_PREREG_V01_VI.md",
+      "size": 21910
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_S1_DATA_V01.py",
+      "size": 3088
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_S1_MODEL_V01.py",
+      "size": 5734
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_S1_OWNER_ADMISSION_RECEIPT_V01_VI.md",
+      "size": 1715
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_S1_SCORER_V01.py",
+      "size": 14938
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_S1_STATIC_AUDIT_V01.py",
+      "size": 12746
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_S3_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md",
+      "size": 4276
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_SDR_SCIENTIFIC_LINEAGE_REPORT_V01_VI.md",
+      "size": 1831
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_SDR_STATE_DOMAIN_RELIABILITY_MINIMAL_DESIGN_V01_VI.md",
+      "size": 9429
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_SDR_V01_FOCUSED_OFFLINE_SETTLEMENT.py",
+      "size": 16827
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_SDR_V01_FROZEN_COMPARISON.py",
+      "size": 15473
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_SDR_V01_OFFLINE_SCORER_FORMAT_RECOVERY.py",
+      "size": 13130
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_SDR_V01_ROSTER.json",
+      "size": 33281
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_SIX_SCIENTIFIC_FOUNDATIONS_DIRECTION_V01_VI.md",
+      "size": 1258
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_SSP_DORMANT_READOUT_ACQUISITION_V01.py",
+      "size": 11169
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_SSP_FROZEN_CAPABILITY_EVALUATION_GRANT_V01.json",
+      "size": 1562
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_SSP_FROZEN_CAPABILITY_EVALUATION_PLAN_V01.json",
+      "size": 7798
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_SSP_FROZEN_CAPABILITY_EVALUATOR_V01.py",
+      "size": 14285
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_SSP_RESIDUAL_DIAGNOSTIC_V01.py",
+      "size": 3464
+    },
+    {
+      "is_dir": false,
+      "name": "TRIA_V03_FINAL_FOCUSED_DISTINCT_ACCEPTANCE_RECEIPT_VI.md",
+      "size": 4668
+    }
+  ]
+}

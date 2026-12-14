@@ -1,0 +1,13 @@
+{
+  "status": "PROSPECTIVE_RESOURCE_SCOPE_AMENDMENT_V01",
+  "parent_checkpoint": 74,
+  "parent_prereg_sha256": "5da1033d9161825b7ea748d8bebc212f1259e2604b52fbe00e5ae3b17a5daee5",
+  "parent_reviewer_sha256": "0618b32bf50a8b3d24fc5754c49325d22f3eac03ada89163ca358aa41d4a1f11",
+  "owner_direction": "P0 learning, P1 retention, P2 generalization, P3 composition, P4 scientific mechanism, P5 resource optimization. Owner agreed to preserve current memory guards and remove arbitrary time-cost stops; not scientific execution authorization.",
+  "amendment_only": "Supersede section 7 CPU 600s and wall 900s stopping semantics in science mode; both are observations/reference flags only. Retain exact historical RSS 2GiB and job commit 1536MiB guards provisionally (not certified physical limits), 12GiB disk preflight, custody/output bounds, process safety and Native Core policies; no RAM readback prerequisite. Existing runtime disk guard remains before experiment. No scientific workload, source model, scoring, seeds or attempt change.",
+  "reference_cpu_s": 600,
+  "reference_wall_s": 900,
+  "retained_rss_guard_bytes": 2147483648,
+  "retained_job_commit_guard_bytes": 1610612736,
+  "scientific_execution_authorized": false
+}

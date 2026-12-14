@@ -1,0 +1,28 @@
+# A1-05 — Resource projection ledger candidate
+Task tsk_bf304825fea617d4e5ab1d53; no measured resource evidence. Required schema: resource_id, parent cost_id, stage/phase/architecture/seed/regime/branch/variant, batch/length/concurrency, N and bound provenance, max bytes/item, multiplicity, framing/index, retention interval, in-flight copies, failure/reserve, unique reuse key, durable/temp class, RAM peak evidence/guard, free-volume/headroom, source pin, observed/estimated/unknown, lower/upper forecast and reviewer disposition.
+| Category | Analytic reference | Missing evidence |
+|---|---|---|
+| A KV | 1,376,256 B/session | live temporaries, allocator, batch/RSS |
+| B hidden | 2,688 B/session | same |
+| C slots | 21,504 B/session | same |
+| Largest parameters | 1,082,792 *4=4,331,168 B weights | state/serialization overhead |
+| Weight+grad+two moments | 17,324,672 B | activations/logits/backend/optimizer state |
+| Final weight example | 210*4,331,168=909,545,280 B | exact artifacts/lifetime |
+| Adaptation weight example | 1800*4,331,168=7,796,102,400 B | exact reuse/retention/serialization |
+| T06 logical query example | (15,482,880+2,949,120)*512=9,437,184,000 B | actual record bytes, variant/call expansion |
+| T05 checkpoints and all adaptations | UNKNOWN | exact N/bytes, overlap and retention |
+| W01–W10 data, logs, I/O, audit, failure/cleanup | UNKNOWN | count, temp/durable, framing, free volume |
+Illustrative quantities are not an approved resource forecast, not necessarily additive, and cannot replace required artifact rosters. Compute unique cumulative produced bytes (including failures/temp as contracted) <=20 GiB without deletion credit; independently peak live bytes + headroom <=free volume. 8 GiB/run process-tree RSS, guard separately verified; synchronized peaks and sampling-gap bound, no payload-to-RSS equivalence. One job at a time until concurrency justified; no job under A1. No unsupported compression or reuse. Record all overlap/lifetime/multiplicity before projections. Missing count/bytes/concurrency or unverified guard => HOLD. Program cap 224 core-hour unchanged. EXECUTION_AUTHORIZED=FALSE.
+
+
+## RP04 static resource expansion for candidate keys
+M01/M02 16x256=4096 valid positions; M03 batch8 x64=512 or x256=2048 valid positions; M04 prefix+output<=256 by candidate pairs. For all three, FP32 logits logical payload for 4096 positions =4096*512*4=8388608 B; answer-target count <=16 per session (M01/M02 <=256 per step, M03 <=128), actual target count and autograd lifetime depend on rendered fixture. This is only tensor payload, not peak RSS. A reference functional KV concatenation may retain historical copies through autograd; C functional slot stacking may copy all slots, not only semantic write. Account actual allocations, graph/optimizer moments/gradients, trace and canonical event serialization; no claim of storage/RAM fit.
+Proposed subset of 138 keys from manifest has 21 calls per key if accepted, separate from production occurrences. Required remaining exact resource rows: per-category artifact/shape/seed/regime/branch/count, retention interval, overlap, raw payload, metadata/framing, temp/failure and cleanup, and exact reuse witness. Use 20GiB cumulative output without deletion credit, distinct live peak and free-volume headroom; 8GiB tree RSS/run and independently verified guard. All measured coefficients/peak/serialization sizes UNKNOWN. Existing example arithmetic and resource caps unchanged; no final resource feasibility claim.
+
+
+## V03 additional accounting obligations
+Checkpoint binding canonical finite FP32 digest covers weights plus named buffers; actual serialized artifact hash and canonical tensor digest distinct. Digest/version validation, source envelope construction, prefix chain, event SHA serialization, trace lists, image patch conversion, reference serial pad/mask overhead and optimizer rebind are not free. Distinguish preparation/checkpoint bind and per-query/path cost with exclusive IDs, count actual invocations and transient allocations; no repeated charge of the same bind. Source reference forward dense MAC and 2x conservative reference backward MAC bound do not measure actual backend cost. Ridge fit tensor sizes derive from admitted TRAIN fold (N x112, augmented N x113, 113x113 normal matrix, 113xclass target/weight); N/class counts and actual RSS/solver workspace remain unknown. W09 raw canonical JSON/pHash/Jaccard/components/finite widths and replay trace primitives require exact bound input bytes, component/edge/packet counts, lifetime and no silent truncation. K_total, actual CPU/RSS/IO/latency, exact serialized bytes and remaining budget remain UNKNOWN. Preserve 8GiB/run,20GiB cumulative output, 8/224 core-hour and shared900 CPU-s. E02/E03 HOLD, no execution.
+
+
+## MS02/MS03 cost exclusivity
+Disposable step intrinsic scope includes scheduler, LR application, zero-grad, forward, CE, backward, clip, AdamW, invalidation and currently included optimizer-state validation. Separate cold setup, scratch restore (weights/moments/RNG), bind checkpoint, serialization, cleanup and failure actuals; no double charge and no projection of calibration-only restoration per production step. Populated optimizer tensor payload upper reference: two FP32 moments per parameter = 8*parameter_count bytes (A8624512/B8613760/C8662336), plus per-parameter counters, group metadata and allocator; exact populated subsets and actual peak UNKNOWN. C conditional expert counters can differ. P07 scan bytes and guard projection, P09 raw decode, simulator/replay, trace comparison and export/serialization each accounted exactly once; if bundled declare components. No measured values, no budget change. 

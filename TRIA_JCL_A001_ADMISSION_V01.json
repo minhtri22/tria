@@ -1,0 +1,18 @@
+{
+  "execution_authorized": true,
+  "attempt_id": "JCL_A001",
+  "attempts_authorized": 1,
+  "prereg_sha256": "33d517a1b66d721667daecfc2153de6ec2023e41b1321266276ed541a4047d55",
+  "source_pins": {
+    "TRIA_P0_P1_SCIENTIFIC_DIRECTION_DECISION_V01_VI.md": "3547c7ea1b5b9959c1559032311a72dde8c70693fb129aa8bf28beefa7993f83",
+    "TRIA_PPB_CODEC_V01.py": "a2db7d1b86b90d3aeb414c87387c11a46c61723432877532e575a5e67fdcd89b",
+    "src/tria_stage0/graphs/common.py": "6367647320778f90e8a3811388cfc78b3145a344d9e5b2d13845cd71ad11cdf0",
+    "src/tria_stage0/graphs/modular.py": "91c110e352191ce894724115ea94e4feb7cec568e817bf5d492e0eb67aabded6",
+    "src/tria_stage0/measurement/path_primitives.py": "8724cc85bfcd3316c2e1efab56abb1e11f273f606aab559c439fa1109ad74e45",
+    "TRIA_JCL_A001_COMPACT_PREREG_V01_VI.md": "33d517a1b66d721667daecfc2153de6ec2023e41b1321266276ed541a4047d55",
+    "TRIA_PPB_EXTERNAL_SUPERVISOR_V01.py": "52fab465100281a1c61d5002633c80cd53b78e12f275f85a098335e53da26cc1",
+    "TRIA_JCL_A001_RUNNER_V01.py": "bc2eabbb854ab58c1eb8b43b1e3bc2d33139960d65c2c94ff712c59bb4b38229"
+  },
+  "owner_statement": "Tôi phê duyệt exact preregistration checkpoint 82, SHA-256 33d517a1b66d721667daecfc2153de6ec2023e41b1321266276ed541a4047d55. Cấp quyền implementation tối thiểu, kiểm tra khoa học có trọng tâm và thực thi đúng một lần JCL_A001. Không retry, không mở rộng kiến trúc, không nghiên cứu tài nguyên. Thực hiện ngay.",
+  "no_retry": true
+}

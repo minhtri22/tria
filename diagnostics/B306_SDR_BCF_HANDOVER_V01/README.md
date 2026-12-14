@@ -1,0 +1,2 @@
+# B306 + SDR BCF handover
+Use CP157/CP152/A_state.bin and B_state.bin with exact CP157/ICC_source/lc01 model and soft_forward. source/bcf.py implements frozen constants and feedback, not an experiment entrypoint. Exact constants are in CP159/predictions/scope.json. Keep historic labels and sealed prediction panels away from learning. No authorization to run or refit is conveyed. See knowledge/ and acceptance.json for scope; CP157 contains all inherited evidence. BCF is a near-binary interface, not a new learned architecture.

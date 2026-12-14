@@ -1,0 +1,72 @@
+{
+  "checkpoint": 194,
+  "scientific_parent": 193,
+  "remote_mcp_checkpoint": {
+    "lease_epoch": 200,
+    "metadata": {
+      "TRIA_CANONICAL_REPOSITORY_RECOVERY_AND_SCIENTIFIC_KNOWLEDGE_SETTLEMENT_V01": {
+        "LP": 0,
+        "branch": "recovery/canonical-tria-v01",
+        "checkpoint": 194,
+        "distinct_acceptance": false,
+        "full_domain_admission": false,
+        "inventory_bytes": 3112522975,
+        "inventory_event": 6896,
+        "inventory_files": 4790,
+        "inventory_terminal_sha256": "f9b2be101b6a6b7d0732e55c677bc4101c4f8ec36aa48daae10fdbe37a00e0c8",
+        "knowledge_ids": 80,
+        "mirrored_original_files": 721,
+        "model_calls": 0,
+        "new_knowledge_ids": 0,
+        "parent_checkpoint": 193,
+        "qualification": {
+          "checks": 8,
+          "comparisons": 1536,
+          "sha256": "94c45bab73c15b42e584b38d16317e667cc5b4a587871a85dff63aafbbfb978a",
+          "status": "STATIC_QUALIFICATION_PASS_SCOPED"
+        },
+        "qualification_custody_manifest_sha256": "e449feb1acbe6c716721534e1a52174e39f60c05e49659c6acad6258b1ce4a5a",
+        "raw_replica": false,
+        "remaining_original_bytes": 3106451974,
+        "remaining_original_files": 4069,
+        "reports": 25,
+        "restore_event": 6898,
+        "restore_verified_files": 739,
+        "source_files": 706,
+        "source_manifest_sha256": "f1fbaf1fe1179fdba6fee206e317384733927ec78d75488061de52064a7bb920",
+        "source_python": 148,
+        "status": "RECOVERY_PASS_SCOPED_FULL_CUSTODY_HOLD",
+        "updates": 0,
+        "verified_commit": "65e8ccc34e23efe9b19f7870ad64a993f1da1262",
+        "weight_paths": 12
+      },
+      "TRIA_K3_SOURCE_DOMAIN_CERTIFICATE_COVERAGE_LOCALIZATION": {
+        "LP": 0,
+        "architecture_change": false,
+        "argv_sha256": "041c232a72a219fe7922af90cf14905567cad7a0903e1fa4a86513608ae7a6e7",
+        "error": "RuntimeError: CP192 bound parity 349candidate",
+        "exit_code": 1,
+        "geometry_cells": 768,
+        "geometry_components": 1536,
+        "knowledge_ids": 80,
+        "model_calls": 0,
+        "new_knowledge_ids": 0,
+        "next": "STATIC_RECONCILIATION_OF_S349_CANDIDATE_BOUND_PARITY_BEFORE_ANY_READONLY_SUCCESSOR_ADMISSION",
+        "node_job_id": "job_4d24b1e749fbb9ea9563e562a948e6af",
+        "observer_opened": false,
+        "parent_checkpoint": 192,
+        "proxy_job_id": "rjob_16ae624873b999cc3b970b0497940eef",
+        "retry": 0,
+        "scientific_verdict": "NOT_ADJUDICATED",
+        "source_changed": false,
+        "status": "TECHNICAL_PARITY_HOLD",
+        "terminal_event": 6836,
+        "updates": 0
+      }
+    },
+    "summary": "CP194 operational settlement: CP193 scientific parent, 80 IDs, SQ01–SQ08 PASS_SCOPED; recovery branch 65e8ccc, 25 reports exact, 4790/4790 SHA256, 706 sources, 12 weight paths, 25 qualification pins, 739 clean Git restore. 4069 original files still lack verified GitHub replica. Distinct acceptance and full raw replica pending, K3 full-domain locked."
+  },
+  "verified_restore_commit": "65e8ccc34e23efe9b19f7870ad64a993f1da1262",
+  "raw_full_replica": false,
+  "scientific_admission": false
+}

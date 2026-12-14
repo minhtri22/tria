@@ -1,0 +1,27 @@
+{
+    "attempt_id":  "JC01_A001",
+    "status":  "HOLD",
+    "parent_checkpoint":  51,
+    "runner_sha256":  "24417326b37261f2a33b915bc6a77b645d8271db948fa343a3b6e79d5639cc76",
+    "admission_sha256":  "a7e7ed1ab7e7098b81de91388d3f97a660e42a0dcf8ddafe32cb98c4bb61c86f",
+    "exit_code":  null,
+    "scientific_verdict_candidate":  "UNRESOLVED",
+    "primary_evidence":  "D:\\WORK\\RESEARCH\\.remotemcp\\w\\prj_d2c68ce0aa26bdd659083cb0\\tsk_bf304825fea617d4e5ab1d53\\evidence\\PR05\\JC01\\JC01_A001",
+    "backup_evidence":  "D:\\WORK\\RESEARCH\\TRIA\\evidence\\PR05\\JC01\\JC01_A001",
+    "backup_verified":  true,
+    "copied_files":  42,
+    "resource_measurement":  "OBSERVED_NOT_HARD_CONTAINMENT",
+    "worker_cpu_s":  1.015625,
+    "aggregate_observed_cpu_s":  1.546875,
+    "observed_wall_s":  2.0897314,
+    "conservative_combined_peak_rss_bytes":  229552128,
+    "evidence_bytes_before_external_receipt":  3492283,
+    "external_receipt_reserved_bytes":  65536,
+    "observed_budget_pass":  true,
+    "errors":  [
+                   "HOLD: Scientific worker exit code: "
+               ],
+    "measurement_scope":  "Through backup verification; final receipt write excluded from CPU/wall measurement",
+    "retry_authorized":  false,
+    "finished_utc":  "2026-12-09T04:48:27.2679950Z"
+}

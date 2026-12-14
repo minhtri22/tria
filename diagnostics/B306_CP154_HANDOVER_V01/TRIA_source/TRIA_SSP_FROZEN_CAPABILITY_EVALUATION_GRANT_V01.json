@@ -1,0 +1,48 @@
+{
+  "schema": "TRIA_SSP_FROZEN_CAPABILITY_EVALUATION_GRANT_V01",
+  "parent_checkpoint": 153,
+  "authority": "Owner explicit current message: one TEST/composition evaluation on exact CP153 endpoints; no training, refit, retries or other experiment. Author binds source and plan; no cryptographic signature claim.",
+  "plan_sha256": "4f861c6187abd7e4acda8f5dd7dc810b4977aab2cb7d40b27aa03edacf6ab010",
+  "source_sha256": "1a651f780216aee76b9471698140e92aa9cd9ae0eb37217f3b629a46582828c1",
+  "models": {
+    "A": {
+      "seed": 227,
+      "path": "diagnostics/SSP_DORMANT_READOUT_ACQUISITION_V01/A_state.bin",
+      "bytes": 2448,
+      "sha256": "8285d44e09a6aec8a3f6b21fe4b2ef21fefcb26d91e7e4ec59a602034f6b7a0c"
+    },
+    "B": {
+      "seed": 349,
+      "path": "diagnostics/SSP_DORMANT_READOUT_ACQUISITION_V01/B_state.bin",
+      "bytes": 2448,
+      "sha256": "9b401efbdd3834175e7378b9a394946b5a9798ec0862cec8a256392453c918b8"
+    }
+  },
+  "historical_manifest_sha256": "d710fa734a5ab47930404ff4aaa120a11c381fa02fe4a87e9a43547bfff631dc",
+  "scope": {
+    "test": true,
+    "composition": true,
+    "train": false,
+    "updates": 0,
+    "LP": 0,
+    "rows": 43520,
+    "batches": 14,
+    "seconds": 120,
+    "attempts": 1,
+    "retry": 0
+  },
+  "route": "ORDINARY_NATIVE_CORE",
+  "allocation": "diagnostics/SSP_FROZEN_CAPABILITY_EVALUATION_V01",
+  "thresholds": {
+    "gammas": [
+      0.04999,
+      0.05,
+      0.05001
+    ],
+    "eps": 1e-9,
+    "composition": "strict sign"
+  },
+  "architecture_change": false,
+  "transfer": false,
+  "transformer": false
+}

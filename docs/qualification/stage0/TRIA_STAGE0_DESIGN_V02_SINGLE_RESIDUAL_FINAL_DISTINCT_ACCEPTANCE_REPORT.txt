@@ -1,0 +1,457 @@
+# **TRIA — Stage 0 Single Residual Focused Distinct Acceptance**
+
+**Operation:** `TRIA_STAGE0_CPU_QUALIFICATION_DESIGN_V02_SINGLE_RESIDUAL_FOCUSED_DISTINCT_ACCEPTANCE`
+
+**Vai trò:** Distinct Reviewer B — Independent Single Residual Acceptance.
+
+## **I. Independent Publication Custody**
+
+Đã truy cập trực tiếp GitHub, đọc Addendum V01 và báo cáo Reviewer B được công bố, đối chiếu với ba tài liệu V02 có liên quan.
+
+**Exact settlement successor:**
+
+`63e44dcc5055947b1ada16911b5753f09ce64985`
+
+**Exact V02 parent:**
+
+`ae6b7b53c2f73fc9682671974bb4eea5c128933e`
+
+| Kiểm tra độc lập                       | Kết quả   |
+| -------------------------------------- | --------- |
+| Exact merge base                       | MATCH     |
+| Ahead / Behind                         | 2 / 0     |
+| Tệp bổ sung                            | 2         |
+| Tệp cũ bị sửa hoặc xóa                 | 0         |
+| Publication content readback           | 2/2 PASS  |
+| Git blob của ba tài liệu được viện dẫn | 3/3 MATCH |
+| V02 preservation                       | PASS      |
+| Canonical main                         | PRESERVED |
+
+Canonical `main` vẫn giữ nguyên tại:
+
+`5d35d3fc76a1c9c16678ef94a51a6f60a4713b83`
+
+Nguồn kiểm chứng: [Exact Addendum V01](https://github.com/minhtri22/tria/blob/63e44dcc5055947b1ada16911b5753f09ce64985/docs/qualification/stage0/TRIA_STAGE0_DESIGN_V02_S0_R04A_RESIDUAL_SETTLEMENT_ADDENDUM_V01.md?utm_source=chatgpt.com) · [Git diff V02 → Settlement](https://github.com/minhtri22/tria/compare/ae6b7b53c2f73fc9682671974bb4eea5c128933e...63e44dcc5055947b1ada16911b5753f09ce64985?utm_source=chatgpt.com).
+
+### **Kiểm chứng SHA-256 độc lập**
+
+Lần này đã đọc dữ liệu byte từ GitHub và tính lại SHA-256, không chỉ đối chiếu giá trị do Author cung cấp.
+
+| Artifact                         | Kích thước  | SHA-256 |
+| -------------------------------- | ----------- | ------- |
+| Residual Settlement Addendum V01 | 12.724 byte | MATCH   |
+| Reviewer B Report                | 22.615 byte | MATCH   |
+
+**Addendum SHA-256:**
+
+`18a45270c492e20b3c8a810d7dc305f6ca8fcfedd242df71febd1dd78b86debc`
+
+**Reviewer B Report SHA-256:**
+
+`520421774994ebe5f6e8ecc8a0be34bb0f30d6e1414f26c3cb793d2e969b8006`
+
+## **II. Independent Acceptance Verdict**
+
+# **PASS — DESIGN ACCEPTED SCOPED**
+
+Residual S0-R04.a
+
+# **1/1 PASS**
+
+Finding toàn bộ
+
+# **5/5 PASS**
+
+SHA-256 độc lập
+
+# **2/2 MATCH**
+
+Blocking design findings
+
+# **0**
+
+Design obligation coverage
+
+**9/9**
+
+Execution authorized
+
+**FALSE**
+
+**Chấp thuận đóng finding S0-R04.a ở cấp thiết kế.** Addendum đã giải quyết đầy đủ sự không nhất quán giữa ba tài liệu V02. Không yêu cầu thêm remediation hoặc successor thiết kế.
+
+## **III. Phân xử sáu nghĩa vụ nghiệm thu**
+
+| ID   | Nghĩa vụ                                    | Verdict |
+| ---- | ------------------------------------------- | ------- |
+| RA01 | Authority, precedence và exact anchors      | PASS    |
+| RA02 | Repeat count, warm-up, event unit           | PASS    |
+| RA03 | Block cost và envelope preservation         | PASS    |
+| RA04 | Invalidity và variability threshold         | PASS    |
+| RA05 | Exclusive accounting và budget preservation | PASS    |
+| RA06 | Scientific và governance preservation       | PASS    |
+
+### **RA01 — Authority & Precedence**
+
+Chấp thuận phương án sử dụng Addendum thay vì viết lại năm tài liệu V02.
+
+**PRECODE v04**
+
+Scientific design và hard caps
+
+**Stage 0 Design V02**
+
+Năm tài liệu immutable
+
+**Residual Settlement Addendum V01**
+
+Chỉ thay thế cách diễn giải S0-R04.a
+
+**Future Admission Manifest**
+
+Exact pins + Reviewer acceptance + Owner approval
+
+Addendum không tự cấp quyền thực hiện và không vượt thẩm quyền PRECODE v04. Hiệu lực chính thức vẫn phụ thuộc Owner acceptance.
+
+### **RA02 — Fixed-overhead Measurement Schedule**
+
+### **Accepted measurement contract**
+
+Block 1
+
+W
+
+W
+
+M
+
+M
+
+M
+
+M
+
+M
+
+Block 2
+
+W
+
+W
+
+M
+
+M
+
+M
+
+M
+
+M
+
+Block 3
+
+W
+
+W
+
+M
+
+M
+
+M
+
+M
+
+M
+
+Warm-up
+
+Measured event
+
+Warm-up
+
+# **6**
+
+Measured
+
+# **15**
+
+Total invocations
+
+# **21**
+
+Đã khóa rõ ba block khởi tạo độc lập, mỗi block gồm hai warm-up và năm measured events. Mỗi fixed-overhead invocation thực hiện một event hoàn chỉnh với đơn vị \\(u=1\\).
+
+Đặc biệt, Addendum đã xử lý đúng trường hợp cold-start: warm-up không được làm biến đổi workload cold-start thành warm-start.
+
+Không còn hai cách hiểu về số measured events.
+
+### **RA03 — Mathematical Contract**
+
+Công thức block cost được nghiệm thu:
+
+\\[ c\_{j,b}=\frac{1}{5}\sum\_{r=1}^{5}C\_{j,b,r} \\]
+
+Vì mỗi invocation có một đơn vị hợp lệ:
+
+\\[ \sum\_{r=1}^{5}u_r=5 \\]
+
+Công thức hoàn toàn tương thích với weighted CPU/unit contract đã PASS trước đó.
+
+Reviewer B chấp thuận sử dụng ba block coefficients để xây dựng BUDGET_COST_ENVELOPE và MCEE, thay vì lấy extrema trực tiếp từ 15 individual events.
+
+**S0-R01 được bảo toàn.**
+
+### **RA04 — Invalidity & Variability**
+
+Đã kiểm toán các trường hợp biên sau:
+
+| Trường hợp                           | Independent verdict |
+| ------------------------------------ | ------------------- |
+| Ba block hợp lệ, mỗi block năm event | Eligible            |
+| Block cost [2; 2; 2]                 | PASS variability    |
+| Block cost [2; 2,2; 2,4]             | PASS variability    |
+| Block cost [2; 2,2; 2,5]             | HOLD                |
+| Một measured event bị thiếu          | HOLD                |
+| Warm-up sai precondition             | HOLD                |
+| Counter hoặc attribution sai         | HOLD                |
+| Runtime drift                        | HOLD                |
+| Hai block hợp lệ, một block invalid  | HOLD                |
+
+Không phát hiện khoảng trống cho việc loại bỏ event chậm, thay thế event lỗi hoặc tự giảm số mẫu.
+
+Ngưỡng max/min bằng 1,20 không tự gây HOLD; chỉ vượt 1,20 mới vi phạm điều kiện variability.
+
+### **RA05 — Resource & Budget Reconciliation**
+
+### **Independent arithmetic audit**
+
+Điều chỉnh các giả định để kiểm tra hợp đồng kế toán. Không phải số đo thực tế.
+
+Số fixed-overhead strata
+
+**1**
+
+CPU-s/event giả định
+
+**2.0 s**
+
+Ancillary CPU mỗi stratum
+
+**3 s**
+
+Measured events
+
+15
+
+Warm-up events
+
+6
+
+Total invocations
+
+**21**
+
+Measured CPU
+
+30.0 s
+
+Warm-up CPU
+
+12.0 s
+
+Ancillary CPU
+
+3 s
+
+Actual Stage 0 cost giả định
+
+# **45.0 CPU-s**
+
+Production occurrences mỗi stratum
+
+**10**
+
+Production budget projection riêng biệt, hệ số 1,25
+
+# **25.0 CPU-s**
+
+Ví dụ Author có 45 CPU-s calibration và 25 CPU-s production projection là chính xác.
+
+Cũng chấp thuận điều kiện kế toán chung của A2/A3:
+
+\\[ C\_{\mathrm{A2,actual}}+ C\_{\mathrm{A3,remaining}}+ C\_{\mathrm{cleanup,reserved}} \leq900 \\]
+
+Trong đó các thành phần phải thuộc đúng subcap startup/counter và không trùng lặp.
+
+**900 CPU-seconds là một subcap dùng chung, không phải ngân sách có thể cấp lại sau mỗi admission.**
+
+Việc khóa đủ 21K invocation trước execution admission đáp ứng nguyên tắc fail-closed: nếu lịch đo không vừa ngân sách, phải HOLD trước dispatch.
+
+### **RA06 — Preservation Audit**
+
+| Nghĩa vụ                          | Verdict     |
+| --------------------------------- | ----------- |
+| S0-R01 — Matched-compute          | PRESERVED   |
+| S0-R02 — Admission ordering       | PRESERVED   |
+| S0-R03 — Resource projection      | PRESERVED   |
+| S0-R04 — Timing contract          | PASS SCOPED |
+| S0-R05 — SLA censoring            | PRESERVED   |
+| PRECODE v04                       | PRESERVED   |
+| Ba kiến trúc A/B/C                | PRESERVED   |
+| 11 trụ cột                        | PRESERVED   |
+| Scientific workload và thresholds | PRESERVED   |
+| Stage 0 — 8 core-hour             | PRESERVED   |
+| Toàn chương trình — 224 core-hour | PRESERVED   |
+
+Không cần mở lại bất kỳ finding nào đã PASS SCOPED.
+
+## **IV. Final Design Obligation Settlement**
+
+### **Tiến trình nghiệm thu Stage 0 Design**
+
+V01 — Initial review
+
+**3/9**
+
+V02 — Targeted remediation
+
+**6/9**
+
+V02 + Settlement Addendum
+
+**9/9**
+
+# **9/9 PASS SCOPED**
+
+Chỉ nghiệm thu thiết kế qualification, không phải kết quả thực nghiệm.
+
+| ID  | Nghĩa vụ thiết kế                | Final verdict |
+| --- | -------------------------------- | ------------- |
+| Q00 | Hardware/runtime custody         | PASS SCOPED   |
+| Q01 | Data, oracle, scorer             | PASS SCOPED   |
+| Q02 | Graph/resource inventory         | PASS SCOPED   |
+| Q03 | Training-path timing             | PASS SCOPED   |
+| Q04 | Inference/evaluation timing      | PASS SCOPED   |
+| Q05 | Dataflow/overhead accounting     | PASS SCOPED   |
+| Q06 | Matched-compute design           | PASS SCOPED   |
+| Q07 | Full-program resource projection | PASS SCOPED   |
+| Q08 | Independent acceptance contract  | PASS SCOPED   |
+
+Ba nghĩa vụ Q03, Q04 và Q05 đã đủ điều kiện chuyển từ HOLD sang PASS SCOPED ở cấp thiết kế.
+
+## **V. Những nghĩa vụ còn lại của TRIA**
+
+Không còn blocker thiết kế trong phạm vi review hiện tại. Tuy nhiên, các nghĩa vụ khả thi tính toán chưa được chứng minh.
+
+**A0**
+
+**Independent Design Acceptance**
+
+9/9 design obligations
+
+PASS
+
+**OS**
+
+**Owner Design Settlement**
+
+Chấp thuận exact Addendum và Reviewer verdict
+
+READY
+
+**A1**
+
+**Static Implementation Admission**
+
+Hiện thực phần tối thiểu còn thiếu
+
+LOCKED
+
+**A2**
+
+**Non-model Fixture Qualification**
+
+Kiểm chứng bộ đo và giới hạn tài nguyên
+
+LOCKED
+
+**A3**
+
+**Model-path Measurements**
+
+Đo chi phí CPU/RAM/storage/SLA
+
+LOCKED
+
+**A4**
+
+**Qualification Settlement**
+
+Phân xử PC-R07 CPU feasibility
+
+LOCKED
+
+Giới hạn của review: chưa xác minh local checkout Machine-1, chưa có implementation, chưa khóa số timing strata thực tế và chưa chứng minh đủ ngân sách 8 core-hour. Không thực hiện benchmark hoặc thay đổi repository. Biên nhận nghiệm thu hiện được công bố trong cuộc hội thoại này, chưa được ghi lên GitHub.
+
+## **VI. Final Independent Verdict**
+
+REVIEWER B — FINAL DESIGN DECISION
+
+# **STAGE0_DESIGN_V02_RESIDUAL_ACCEPTED_SCOPED**
+
+S0-R04.a accepted
+
+All five design findings accepted
+
+Q00–Q08 design coverage complete
+
+Exact SHA-256 verified
+
+PRECODE v04 preserved
+
+EXECUTION_AUTHORIZED = FALSE
+
+| Phase / Gate                    | Trạng thái      |
+| ------------------------------- | --------------- |
+| A0 — Independent Design Review  | **PASS SCOPED** |
+| Owner Design Settlement         | READY           |
+| Stage 0 Qualification           | OPEN            |
+| Static Implementation Admission | LOCKED          |
+| PC-R07 CPU Feasibility          | HOLD            |
+| PRECODE Formal Closeout         | LOCKED          |
+| Stage 1                         | UNOPENED        |
+| Training / TEST                 | LOCKED          |
+
+## **Bước thực hiện tiếp theo — duy nhất**
+
+`TRIA_STAGE0_CPU_QUALIFICATION_DESIGN_FINAL_OWNER_SETTLEMENT`
+
+**Vai trò: Owner — Final Design Acceptance & Admission Boundary Settlement.**
+
+Kế thừa exact settlement successor:
+
+`63e44dcc5055947b1ada16911b5753f09ce64985`
+
+Và phán quyết Distinct Reviewer B:
+
+`STAGE0_DESIGN_V02_RESIDUAL_ACCEPTED_SCOPED`
+
+Chấp thuận Residual Settlement Addendum V01 với SHA-256:
+
+`18a45270c492e20b3c8a810d7dc305f6ca8fcfedd242df71febd1dd78b86debc`
+
+Công bố Final Design Acceptance Receipt, khóa bộ hợp đồng V02 + Addendum, xác nhận 5/5 finding và 9/9 design obligation PASS SCOPED.
+
+Chuẩn bị hồ sơ đề xuất phạm vi A1 — Static Implementation Admission để Owner xem xét riêng.
+
+Không lặp lại remediation, không mở lại PRECODE v04, không tạo PRECODE v05.
+
+**Chưa cấp quyền A1. Không viết runner hoặc harness. Không benchmark. Không training. Không mở DEV/TEST. Không fast-forward main.**
+
+`EXECUTION_AUTHORIZED = FALSE`
+
+**Reuse first — Adapt second — Build only what is missing.**
+
+Remember — Route — Compose — **Learn — Transfer** — Think.
