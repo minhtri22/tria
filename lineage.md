@@ -422,3 +422,20 @@ Nguồn: [TRIA_K3_SOURCE_DOMAIN_FUNCTIONAL_PRESERVATION_FEASIBILITY_V02_SCIENTIF
 
   > SDF-K03 — FAIL_SCOPED: certified coverage restricted to represented192 cells does not suffice for strict global observer transfer. Both fail strict criterion, seven total CW all outside prior protected transfer boxes; six from unrepresented cells. No evidence of bound failure inside certified scope. No conclusion of architecture incapacity or inevitability of tradeoff. 77+3=80 scientific IDs.
 
+
+## SCL-K01 – SCL-K03
+
+Nguon: [TRIA_K3_SOURCE_DOMAIN_CERTIFICATE_COVERAGE_LOCALIZATION_V02_SCIENTIFIC_LINEAGE_VI.md](TRIA_K3_SOURCE_DOMAIN_CERTIFICATE_COVERAGE_LOCALIZATION_V02_SCIENTIFIC_LINEAGE_VI.md) - SHA-256 bc9c41044431dc352d6b0c3af25320d6ac77462768044bf62c85b5e8ed680cd2 - tich luy 83/83.
+
+- **[SCL-K01](TRIA_K3_SOURCE_DOMAIN_CERTIFICATE_COVERAGE_LOCALIZATION_V02_SCIENTIFIC_LINEAGE_VI.md#L17)**
+
+  > SCL-K01 — PASS_SCOPED: Full source-domain static analysis exposes 435 (S227) and 429 (S349) previously unrepresented O components with positive anchor certificates; 873 and 843 positive F/O components outside the prior 192 represented cells. Existing positive whole-box protection can be enlarged in scope without requiring incorrect anchor boxes to be positive at zero displacement. This is baseline eligibility, not feasibility of a nonzero acquisition update.
+
+- **[SCL-K02](TRIA_K3_SOURCE_DOMAIN_CERTIFICATE_COVERAGE_LOCALIZATION_V02_SCIENTIFIC_LINEAGE_VI.md#L18)**
+
+  > SCL-K02 — FAIL_SCOPED: All seven sealed CP192 observer CW events have nonpositive anchor O lower bounds even under full 768-cell analysis: six exact stable-affine nonpositive minima and one unstable interval unresolved. All seven candidate O minima are exact stable-affine negative. Extending the set of positive whole-box certificates alone does not include these previously correct observer points in its protected obligations; it cannot be claimed sufficient for strict global preservation. No claim that wider constraints cannot indirectly prevent those losses.
+
+- **[SCL-K03](TRIA_K3_SOURCE_DOMAIN_CERTIFICATE_COVERAGE_LOCALIZATION_V02_SCIENTIFIC_LINEAGE_VI.md#L19)**
+
+  > SCL-K03 — FAIL_SCOPED: Across all 1536 F/O components per seed, CP192 candidates preserve represented positive certificates but lose 6 positive certificates per seed outside represented scope. Three S349 O components (q1) have exact negative candidate minima after positive anchor bounds, genuine robust-domain regression; the other nine losses have unresolved interval bounds, not proven functional regression. Combined positive component counts increase 1166->1168 and 1128->1131; union counts increase 570->575 and 541->548 with zero lost previously complete unions. Aggregate gain does not establish componentwise preservation.
+

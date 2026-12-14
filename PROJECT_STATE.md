@@ -1,5 +1,8 @@
 # TRIA — trạng thái CP194 (2026-12-14)
 
+> **CP196 research update:** SCL-K01..K03, 83 scientific IDs, full-domain localization completed SELF_QA_PASS_SCOPED. Research branch inherits exact CP195; recovery PR #2 unchanged. No new training or LP. See [scientific report](TRIA_K3_SOURCE_DOMAIN_CERTIFICATE_COVERAGE_LOCALIZATION_V02_SCIENTIFIC_LINEAGE_VI.md) and [scientific settlement](checkpoints/CP196.json).
+
+
 > **CP195 update (2026-12-14):** raw replica PASS_SCOPED — all 4,790 CP194 inventory paths covered by 721 verified Git paths and 4,069 verified release archive members. Distinct reviewer acceptance and merge remain pending; K3 locked. [Current custody disposition](governance/RAW_REPLICA_ACCEPTANCE_V01.md). CP194 statements below are historical.
 
 

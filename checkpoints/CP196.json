@@ -1,0 +1,83 @@
+{
+  "LP": 0,
+  "checkpoint": 196,
+  "comparisons": 6144,
+  "knowledge_ids": 83,
+  "lineage_sha256": "86a36382dc7f43ee379d81cf232f9d4a1bae6514bf8aaf367eddbfbbaca5da30",
+  "merge": false,
+  "model_calls": 0,
+  "new_ids": [
+    "SCL-K01",
+    "SCL-K02",
+    "SCL-K03"
+  ],
+  "observer_CW": 7,
+  "operation": "TRIA_K3_SOURCE_DOMAIN_CERTIFICATE_COVERAGE_LOCALIZATION",
+  "parent_checkpoint": 195,
+  "report_sha256": "bc9c41044431dc352d6b0c3af25320d6ac77462768044bf62c85b5e8ed680cd2",
+  "rows_sha256": "336b346f810d631cc580117818b279ba1cf78d9d0347695649e450916c46aaa5",
+  "runner_sha256": "176415822e0895a133fe74811b4aecf66a72aa69700f420d98fdb37ddb2c08be",
+  "scientific_parent": 192,
+  "source_commit": "1f62da36a920a7c7e0e06dd71f3cbab0be6fc22d",
+  "source_event": 6936,
+  "status": "SCIENTIFIC_LOCALIZATION_SELF_QA_PASS_SCOPED",
+  "terminal_sha256": "d00bc90c858e03ad2d7112cd9c5d908da90b36f8ace6b991e23cb0504e4c9553",
+  "true_domain_regressions": [
+    {
+      "actual_nonpositive": true,
+      "anchor_lower": 0.03223320856458223,
+      "candidate_lower": -0.22616096928704899,
+      "candidate_stable": true,
+      "candidate_upper": 3.7815762447915926,
+      "component": "O",
+      "key": [
+        1,
+        1,
+        0,
+        2,
+        0
+      ],
+      "represented": false,
+      "row": 248,
+      "seed": "349"
+    },
+    {
+      "actual_nonpositive": true,
+      "anchor_lower": 0.027557211841058304,
+      "candidate_lower": -0.23154765723954718,
+      "candidate_stable": true,
+      "candidate_upper": 3.6860659237199105,
+      "component": "O",
+      "key": [
+        1,
+        2,
+        3,
+        2,
+        0
+      ],
+      "represented": false,
+      "row": 328,
+      "seed": "349"
+    },
+    {
+      "actual_nonpositive": true,
+      "anchor_lower": 0.022427047925541288,
+      "candidate_lower": -0.23596829141509978,
+      "candidate_stable": true,
+      "candidate_upper": 3.6746474474739426,
+      "component": "O",
+      "key": [
+        1,
+        3,
+        2,
+        2,
+        0
+      ],
+      "represented": false,
+      "row": 376,
+      "seed": "349"
+    }
+  ],
+  "unresolved_certificate_losses": 9,
+  "updates": 0
+}
