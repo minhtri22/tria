@@ -1,5 +1,8 @@
 # TRIA — trạng thái CP194 (2026-12-14)
 
+> **CP205:** anisotropic necessary exclusions certified; fixed routing requires head radius >.0506/.0713, original routing cap requires >.0242/.0379. Joint actual feasibility unresolved. 96 IDs; zero LP, cap changes or updates. [Report](TRIA_K3_ACS_ANISOTROPIC_DISPLACEMENT_NECESSARY_CONDITION_ADJUDICATION_V01_SCIENTIFIC_LINEAGE_VI.md) · [CP205](checkpoints/CP205.json).
+
+
 > **CP204:** all 1214 K3 closures and 192 zero faces robustly separated at hypothetical radii .0199/.0300; 1536/1536 K1/K2 route coordinates robust per seed, full functional retention and joint acquisition remain UNRESOLVED. 95 IDs. No cap change, LP or updates. [Report](TRIA_K3_ACS_RADIUS_DEPENDENT_REPRESENTATION_AND_RETENTION_COMPATIBILITY_ADJUDICATION_V01_SCIENTIFIC_LINEAGE_VI.md) · [CP204](checkpoints/CP204.json).
 
 

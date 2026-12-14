@@ -1,0 +1,286 @@
+{
+  "checkpoint": 205,
+  "parent_checkpoint": 204,
+  "operation": "TRIA_K3_ACS_ANISOTROPIC_DISPLACEMENT_NECESSARY_CONDITION_ADJUDICATION",
+  "status": "ANISOTROPIC_EXCLUSIONS_CERTIFIED_JOINT_FEASIBILITY_UNRESOLVED",
+  "knowledge_ids": 96,
+  "new_ids": [
+    "ACS-K13"
+  ],
+  "source_commit": "d00f7bb8b48e5225fc4deb077233c679c4eb1b58",
+  "source_receipt_pins": {
+    "TRIA_K3_ACS_ANISOTROPIC_DISPLACEMENT_NECESSARY_CONDITION_ADJUDICATION_V01.py": "d11d0a95251ae54c4674b3b3219262fb4473c9129242fe485ba1395c9a0afdd3",
+    "diagnostics/TRIA_K3_ACS_ANISOTROPIC_DISPLACEMENT_NECESSARY_CONDITION_ADJUDICATION_V01/arithmetic_self_qa_v01.json": "2a27a5c60ab5b0d05444084b2a028ee6943c628dd5e2e6ca05c6885a78090206",
+    "diagnostics/TRIA_K3_ACS_ANISOTROPIC_DISPLACEMENT_NECESSARY_CONDITION_ADJUDICATION_V01/terminal.json": "1767a2bc8584a85186e4960b60eaf316a11dd0f393c12dc0e3ffdf5666ce14cc"
+  },
+  "raw_manifest": "diagnostics/TRIA_K3_ACS_ANISOTROPIC_DISPLACEMENT_NECESSARY_CONDITION_ADJUDICATION_V01/terminal_parts_manifest.json",
+  "raw_parts": [
+    {
+      "path": "diagnostics/TRIA_K3_ACS_ANISOTROPIC_DISPLACEMENT_NECESSARY_CONDITION_ADJUDICATION_V01/terminal.json.part000",
+      "git_blob": "15cb5e066a9d31e9cc25799a0c2bf5930510d28e",
+      "start": 0,
+      "end": 840000,
+      "bytes": 840000
+    },
+    {
+      "path": "diagnostics/TRIA_K3_ACS_ANISOTROPIC_DISPLACEMENT_NECESSARY_CONDITION_ADJUDICATION_V01/terminal.json.part001",
+      "git_blob": "aad2ff5bb25cf41f5e13164587b901159a7b2cb3",
+      "start": 840000,
+      "end": 1680000,
+      "bytes": 840000
+    },
+    {
+      "path": "diagnostics/TRIA_K3_ACS_ANISOTROPIC_DISPLACEMENT_NECESSARY_CONDITION_ADJUDICATION_V01/terminal.json.part002",
+      "git_blob": "41ee579d78bdab5de7d0b965792bda17b2cfb080",
+      "start": 1680000,
+      "end": 2520000,
+      "bytes": 840000
+    },
+    {
+      "path": "diagnostics/TRIA_K3_ACS_ANISOTROPIC_DISPLACEMENT_NECESSARY_CONDITION_ADJUDICATION_V01/terminal.json.part003",
+      "git_blob": "bf70f778f0d390744d0a3e0cf62bd92eac34c06a",
+      "start": 2520000,
+      "end": 2520626,
+      "bytes": 626
+    }
+  ],
+  "raw_terminal_bytes": 2520626,
+  "main_event": 7048,
+  "qa_event": 7057,
+  "arithmetic_checks": 83,
+  "segments_checked": 2656,
+  "results": {
+    "227": {
+      "baseline_exact_parity": true,
+      "cases": {
+        "CP204": {
+          "adjacent": {
+            "U_H": "201/10000",
+            "U_R": "199/10000",
+            "excluded": false,
+            "uncertain_A": 2,
+            "uncertain_B": 0,
+            "upper_float": 0.006726161992646738
+          },
+          "at_head_CP204": {
+            "U_H": "199/10000",
+            "U_R": "199/10000",
+            "excluded": true,
+            "uncertain_A": 2,
+            "uncertain_B": 0,
+            "upper_float": -0.002169680495136374
+          },
+          "at_head_zero": {
+            "U_H": "0",
+            "U_R": "199/10000",
+            "excluded": true,
+            "uncertain_A": 0,
+            "uncertain_B": 0,
+            "upper_float": -0.06690207650517743
+          },
+          "excluded": {
+            "U_H": "1/50",
+            "U_R": "199/10000",
+            "excluded": true,
+            "uncertain_A": 2,
+            "uncertain_B": 0,
+            "upper_float": -0.001838761803553138
+          },
+          "tests": 14
+        },
+        "fixed": {
+          "adjacent": {
+            "U_H": "507/10000",
+            "U_R": "0",
+            "excluded": false,
+            "uncertain_A": 5,
+            "uncertain_B": 5,
+            "upper_float": 0.0001517589857533976
+          },
+          "at_head_CP204": {
+            "U_H": "199/10000",
+            "U_R": "0",
+            "excluded": true,
+            "uncertain_A": 0,
+            "uncertain_B": 0,
+            "upper_float": -0.059846578769969856
+          },
+          "at_head_zero": {
+            "U_H": "0",
+            "U_R": "0",
+            "excluded": true,
+            "uncertain_A": 0,
+            "uncertain_B": 0,
+            "upper_float": -0.09763515157206869
+          },
+          "excluded": {
+            "U_H": "253/5000",
+            "U_R": "0",
+            "excluded": true,
+            "uncertain_A": 5,
+            "uncertain_B": 5,
+            "upper_float": -0.00008833935198404632
+          },
+          "tests": 14
+        },
+        "original": {
+          "adjacent": {
+            "U_H": "243/10000",
+            "U_R": "45035994025661/4503599627370496",
+            "excluded": false,
+            "uncertain_A": 2,
+            "uncertain_B": 0,
+            "upper_float": 0.004005015805236418
+          },
+          "at_head_CP204": {
+            "U_H": "199/10000",
+            "U_R": "45035994025661/4503599627370496",
+            "excluded": true,
+            "uncertain_A": 0,
+            "uncertain_B": 0,
+            "upper_float": -0.04087177418841342
+          },
+          "at_head_zero": {
+            "U_H": "0",
+            "U_R": "45035994025661/4503599627370496",
+            "excluded": true,
+            "uncertain_A": 0,
+            "uncertain_B": 0,
+            "upper_float": -0.08361880732035425
+          },
+          "excluded": {
+            "U_H": "121/5000",
+            "U_R": "45035994025661/4503599627370496",
+            "excluded": true,
+            "uncertain_A": 2,
+            "uncertain_B": 0,
+            "upper_float": -0.006065770579194198
+          },
+          "tests": 14
+        }
+      },
+      "interval_evaluations": 1274
+    },
+    "349": {
+      "baseline_exact_parity": true,
+      "cases": {
+        "CP204": {
+          "adjacent": {
+            "U_H": "3/100",
+            "U_R": "3/100",
+            "excluded": false,
+            "uncertain_A": 6,
+            "uncertain_B": 5,
+            "upper_float": 0.0009230082123146379
+          },
+          "at_head_CP204": {
+            "U_H": "3/100",
+            "U_R": "3/100",
+            "excluded": false,
+            "uncertain_A": 6,
+            "uncertain_B": 5,
+            "upper_float": 0.0009230082123146379
+          },
+          "at_head_zero": {
+            "U_H": "0",
+            "U_R": "3/100",
+            "excluded": true,
+            "uncertain_A": 0,
+            "uncertain_B": 0,
+            "upper_float": -0.21582398694431196
+          },
+          "excluded": {
+            "U_H": "299/10000",
+            "U_R": "3/100",
+            "excluded": true,
+            "uncertain_A": 6,
+            "uncertain_B": 5,
+            "upper_float": -0.004764529334445635
+          },
+          "tests": 13
+        },
+        "fixed": {
+          "adjacent": {
+            "U_H": "357/5000",
+            "U_R": "0",
+            "excluded": false,
+            "uncertain_A": 7,
+            "uncertain_B": 9,
+            "upper_float": 0.00036984831478798126
+          },
+          "at_head_CP204": {
+            "U_H": "3/100",
+            "U_R": "0",
+            "excluded": true,
+            "uncertain_A": 3,
+            "uncertain_B": 4,
+            "upper_float": -0.20840699340403818
+          },
+          "at_head_zero": {
+            "U_H": "0",
+            "U_R": "0",
+            "excluded": true,
+            "uncertain_A": 0,
+            "uncertain_B": 0,
+            "upper_float": -0.3108043170005279
+          },
+          "excluded": {
+            "U_H": "713/10000",
+            "U_R": "0",
+            "excluded": true,
+            "uncertain_A": 7,
+            "uncertain_B": 9,
+            "upper_float": -0.001636081964533727
+          },
+          "tests": 14
+        },
+        "original": {
+          "adjacent": {
+            "U_H": "19/500",
+            "U_R": "720575939834989/72057594037927936",
+            "excluded": false,
+            "uncertain_A": 6,
+            "uncertain_B": 5,
+            "upper_float": 0.001463811793732874
+          },
+          "at_head_CP204": {
+            "U_H": "3/100",
+            "U_R": "720575939834989/72057594037927936",
+            "excluded": true,
+            "uncertain_A": 4,
+            "uncertain_B": 4,
+            "upper_float": -0.12203859453047443
+          },
+          "at_head_zero": {
+            "U_H": "0",
+            "U_R": "720575939834989/72057594037927936",
+            "excluded": true,
+            "uncertain_A": 0,
+            "uncertain_B": 0,
+            "upper_float": -0.28310254884303815
+          },
+          "excluded": {
+            "U_H": "379/10000",
+            "U_R": "720575939834989/72057594037927936",
+            "excluded": true,
+            "uncertain_A": 6,
+            "uncertain_B": 5,
+            "upper_float": -0.0013371663144429616
+          },
+          "tests": 14
+        }
+      },
+      "interval_evaluations": 1236
+    }
+  },
+  "actual_joint_feasibility": "UNRESOLVED",
+  "actual_cap_changed": false,
+  "LP": 0,
+  "model_calls": 0,
+  "observer_reads": 0,
+  "candidates": 0,
+  "updates": 0,
+  "raw_CP198_external_replica": false,
+  "scientific_execution_admission": false,
+  "next": "TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION"
+}

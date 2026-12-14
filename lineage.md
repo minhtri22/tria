@@ -522,3 +522,12 @@ Nguồn: [TRIA_K3_ACS_RADIUS_DEPENDENT_REPRESENTATION_AND_RETENTION_COMPATIBILIT
 
   > ACS-K12 — UNRESOLVED: At those same hypothetical radii, exact direct interval bounds certify the stronger CP192 K1/K2 functional domain margin floor on 663/768 and 565/768 source boxes respectively; the remaining 105/203 are not certified by these bounds, not observed failures. No individual domain upper bound falls below the native K1/K2 margin floor. Direct actual shared-head necessary difference bounds for the fixed CP202 acquisition F corner against all 144 opposite-label q3 K1/K2 reference points per seed yield no contradiction. These tests neither prove joint acquisition/retention feasibility nor establish mandatory K1/K2 functional conflict. Larger-radius full-function compatibility remains unresolved.
 
+
+## ACS-K13
+
+Nguồn: [TRIA_K3_ACS_ANISOTROPIC_DISPLACEMENT_NECESSARY_CONDITION_ADJUDICATION_V01_SCIENTIFIC_LINEAGE_VI.md](TRIA_K3_ACS_ANISOTROPIC_DISPLACEMENT_NECESSARY_CONDITION_ADJUDICATION_V01_SCIENTIFIC_LINEAGE_VI.md) · tích lũy 96/96.
+
+- **[ACS-K13](TRIA_K3_ACS_ANISOTROPIC_DISPLACEMENT_NECESSARY_CONDITION_ADJUDICATION_V01_SCIENTIFIC_LINEAGE_VI.md)**
+
+  > ACS-K13 — FAIL_SCOPED: Exact anisotropic coupled-margin bounds on the fixed CP202 strict witnesses prove six rectangular exclusion regions even after relaxing L1. For S227, U_H must exceed .0506 with routing fixed, .0242 with routing bounded by original exact cap (~.01), and .0200 with U_R<=.0199. For S349, corresponding necessary lower bounds are .0713, .0379, .0299 with last U_R<=.0300. Routing-only updates under each tested routing radius also excluded. The adjacent grid radii not excluded by these upper bounds are not feasible witnesses. All CP204 routing/representation certificates inherit in R by subset; its functional certificates do not extend automatically to the larger head boxes. No proof that routing changes are necessary, that head-only acquisition is possible, or that larger radii preserve K1/K2/K3 jointly.
+

@@ -1,0 +1,236 @@
+{
+  "checks": 83,
+  "elapsed": 125.90600000007544,
+  "event": 7048,
+  "limits": "Recomputed stored segment arithmetic and bracket flags, not independent derivative regeneration. Original exact anchor and derivative parity checked by scientific runner. Raw terminal remains local unless separately replicated.",
+  "parent": 204,
+  "results": {
+    "227": {
+      "baseline_exact_parity": true,
+      "cases": {
+        "CP204": {
+          "adjacent": {
+            "U_H": "201/10000",
+            "U_R": "199/10000",
+            "excluded": false,
+            "uncertain_A": 2,
+            "uncertain_B": 0,
+            "upper_float": 0.006726161992646738
+          },
+          "at_head_CP204": {
+            "U_H": "199/10000",
+            "U_R": "199/10000",
+            "excluded": true,
+            "uncertain_A": 2,
+            "uncertain_B": 0,
+            "upper_float": -0.002169680495136374
+          },
+          "at_head_zero": {
+            "U_H": "0",
+            "U_R": "199/10000",
+            "excluded": true,
+            "uncertain_A": 0,
+            "uncertain_B": 0,
+            "upper_float": -0.06690207650517743
+          },
+          "excluded": {
+            "U_H": "1/50",
+            "U_R": "199/10000",
+            "excluded": true,
+            "uncertain_A": 2,
+            "uncertain_B": 0,
+            "upper_float": -0.001838761803553138
+          },
+          "tests": 14
+        },
+        "fixed": {
+          "adjacent": {
+            "U_H": "507/10000",
+            "U_R": "0",
+            "excluded": false,
+            "uncertain_A": 5,
+            "uncertain_B": 5,
+            "upper_float": 0.0001517589857533976
+          },
+          "at_head_CP204": {
+            "U_H": "199/10000",
+            "U_R": "0",
+            "excluded": true,
+            "uncertain_A": 0,
+            "uncertain_B": 0,
+            "upper_float": -0.059846578769969856
+          },
+          "at_head_zero": {
+            "U_H": "0",
+            "U_R": "0",
+            "excluded": true,
+            "uncertain_A": 0,
+            "uncertain_B": 0,
+            "upper_float": -0.09763515157206869
+          },
+          "excluded": {
+            "U_H": "253/5000",
+            "U_R": "0",
+            "excluded": true,
+            "uncertain_A": 5,
+            "uncertain_B": 5,
+            "upper_float": -8.833935198404632e-05
+          },
+          "tests": 14
+        },
+        "original": {
+          "adjacent": {
+            "U_H": "243/10000",
+            "U_R": "45035994025661/4503599627370496",
+            "excluded": false,
+            "uncertain_A": 2,
+            "uncertain_B": 0,
+            "upper_float": 0.004005015805236418
+          },
+          "at_head_CP204": {
+            "U_H": "199/10000",
+            "U_R": "45035994025661/4503599627370496",
+            "excluded": true,
+            "uncertain_A": 0,
+            "uncertain_B": 0,
+            "upper_float": -0.04087177418841342
+          },
+          "at_head_zero": {
+            "U_H": "0",
+            "U_R": "45035994025661/4503599627370496",
+            "excluded": true,
+            "uncertain_A": 0,
+            "uncertain_B": 0,
+            "upper_float": -0.08361880732035425
+          },
+          "excluded": {
+            "U_H": "121/5000",
+            "U_R": "45035994025661/4503599627370496",
+            "excluded": true,
+            "uncertain_A": 2,
+            "uncertain_B": 0,
+            "upper_float": -0.006065770579194198
+          },
+          "tests": 14
+        }
+      },
+      "interval_evaluations": 1274
+    },
+    "349": {
+      "baseline_exact_parity": true,
+      "cases": {
+        "CP204": {
+          "adjacent": {
+            "U_H": "3/100",
+            "U_R": "3/100",
+            "excluded": false,
+            "uncertain_A": 6,
+            "uncertain_B": 5,
+            "upper_float": 0.0009230082123146379
+          },
+          "at_head_CP204": {
+            "U_H": "3/100",
+            "U_R": "3/100",
+            "excluded": false,
+            "uncertain_A": 6,
+            "uncertain_B": 5,
+            "upper_float": 0.0009230082123146379
+          },
+          "at_head_zero": {
+            "U_H": "0",
+            "U_R": "3/100",
+            "excluded": true,
+            "uncertain_A": 0,
+            "uncertain_B": 0,
+            "upper_float": -0.21582398694431196
+          },
+          "excluded": {
+            "U_H": "299/10000",
+            "U_R": "3/100",
+            "excluded": true,
+            "uncertain_A": 6,
+            "uncertain_B": 5,
+            "upper_float": -0.004764529334445635
+          },
+          "tests": 13
+        },
+        "fixed": {
+          "adjacent": {
+            "U_H": "357/5000",
+            "U_R": "0",
+            "excluded": false,
+            "uncertain_A": 7,
+            "uncertain_B": 9,
+            "upper_float": 0.00036984831478798126
+          },
+          "at_head_CP204": {
+            "U_H": "3/100",
+            "U_R": "0",
+            "excluded": true,
+            "uncertain_A": 3,
+            "uncertain_B": 4,
+            "upper_float": -0.20840699340403818
+          },
+          "at_head_zero": {
+            "U_H": "0",
+            "U_R": "0",
+            "excluded": true,
+            "uncertain_A": 0,
+            "uncertain_B": 0,
+            "upper_float": -0.3108043170005279
+          },
+          "excluded": {
+            "U_H": "713/10000",
+            "U_R": "0",
+            "excluded": true,
+            "uncertain_A": 7,
+            "uncertain_B": 9,
+            "upper_float": -0.001636081964533727
+          },
+          "tests": 14
+        },
+        "original": {
+          "adjacent": {
+            "U_H": "19/500",
+            "U_R": "720575939834989/72057594037927936",
+            "excluded": false,
+            "uncertain_A": 6,
+            "uncertain_B": 5,
+            "upper_float": 0.001463811793732874
+          },
+          "at_head_CP204": {
+            "U_H": "3/100",
+            "U_R": "720575939834989/72057594037927936",
+            "excluded": true,
+            "uncertain_A": 4,
+            "uncertain_B": 4,
+            "upper_float": -0.12203859453047443
+          },
+          "at_head_zero": {
+            "U_H": "0",
+            "U_R": "720575939834989/72057594037927936",
+            "excluded": true,
+            "uncertain_A": 0,
+            "uncertain_B": 0,
+            "upper_float": -0.28310254884303815
+          },
+          "excluded": {
+            "U_H": "379/10000",
+            "U_R": "720575939834989/72057594037927936",
+            "excluded": true,
+            "uncertain_A": 6,
+            "uncertain_B": 5,
+            "upper_float": -0.0013371663144429616
+          },
+          "tests": 14
+        }
+      },
+      "interval_evaluations": 1236
+    }
+  },
+  "segments": 2656,
+  "source_sha256": "d11d0a95251ae54c4674b3b3219262fb4473c9129242fe485ba1395c9a0afdd3",
+  "status": "ARITHMETIC_SELF_QA_PASS_SCOPED",
+  "terminal_bytes": 2520626,
+  "terminal_sha256": "1767a2bc8584a85186e4960b60eaf316a11dd0f393c12dc0e3ffdf5666ce14cc"
+}

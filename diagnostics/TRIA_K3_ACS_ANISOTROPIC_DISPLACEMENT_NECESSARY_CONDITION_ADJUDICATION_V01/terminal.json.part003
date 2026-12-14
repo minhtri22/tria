@@ -1,0 +1,26 @@
+0649073410371391558688761904639731597517374625062092317918205402278789120000000000000"
+                ]
+              ],
+              "uncertain_A": 11,
+              "uncertain_B": 11,
+              "upper_float": 0.6318004686156717
+            }
+          ]
+        }
+      },
+      "elapsed": 73.29700000002049,
+      "interval_evaluations": 1236,
+      "original_radius": "720575939834989/72057594037927936",
+      "protected_row": 45111,
+      "target": [
+        3,
+        3,
+        0,
+        2,
+        3
+      ]
+    }
+  },
+  "status": "ANISOTROPIC_NECESSARY_REGION_ADJUDICATION_COMPLETE_SCOPED",
+  "updates": 0
+}

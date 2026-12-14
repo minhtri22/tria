@@ -1,0 +1,37 @@
+{
+  "original_path": "diagnostics/TRIA_K3_ACS_ANISOTROPIC_DISPLACEMENT_NECESSARY_CONDITION_ADJUDICATION_V01/terminal.json",
+  "bytes": 2520626,
+  "sha256": "1767a2bc8584a85186e4960b60eaf316a11dd0f393c12dc0e3ffdf5666ce14cc",
+  "encoding": "UTF-8 ASCII JSON",
+  "reconstruction": "Concatenate ordered parts without separators; verify SHA-256.",
+  "parts": [
+    {
+      "path": "diagnostics/TRIA_K3_ACS_ANISOTROPIC_DISPLACEMENT_NECESSARY_CONDITION_ADJUDICATION_V01/terminal.json.part000",
+      "git_blob": "15cb5e066a9d31e9cc25799a0c2bf5930510d28e",
+      "start": 0,
+      "end": 840000,
+      "bytes": 840000
+    },
+    {
+      "path": "diagnostics/TRIA_K3_ACS_ANISOTROPIC_DISPLACEMENT_NECESSARY_CONDITION_ADJUDICATION_V01/terminal.json.part001",
+      "git_blob": "aad2ff5bb25cf41f5e13164587b901159a7b2cb3",
+      "start": 840000,
+      "end": 1680000,
+      "bytes": 840000
+    },
+    {
+      "path": "diagnostics/TRIA_K3_ACS_ANISOTROPIC_DISPLACEMENT_NECESSARY_CONDITION_ADJUDICATION_V01/terminal.json.part002",
+      "git_blob": "41ee579d78bdab5de7d0b965792bda17b2cfb080",
+      "start": 1680000,
+      "end": 2520000,
+      "bytes": 840000
+    },
+    {
+      "path": "diagnostics/TRIA_K3_ACS_ANISOTROPIC_DISPLACEMENT_NECESSARY_CONDITION_ADJUDICATION_V01/terminal.json.part003",
+      "git_blob": "bf70f778f0d390744d0a3e0cf62bd92eac34c06a",
+      "start": 2520000,
+      "end": 2520626,
+      "bytes": 626
+    }
+  ]
+}
