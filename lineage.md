@@ -487,3 +487,16 @@ Nguồn: [TRIA_K3_ACS_TARGET_BOUNDARY_REPRESENTATION_CONFLICT_ADJUDICATION_V01_S
 
   > ACS-K07 — FAIL_SCOPED: The hypothesis that the fixed q3 acquisition union must collide in B306's shared ordered two-coordinate representation with an anchor-correct opposite-label q3 region is rejected for both CP182 anchors, throughout the inherited routing L-infinity displacement cap. Exact source-polygon support separation plus a certified softmax perturbation bound establishes strict separation for all 590/624 target-component versus protected-region-closure pairs, including all 96/96 zero-boundary comparisons per seed and all 36 CP199 conflict regions. Worst conservative remaining separation along L1-normalized separating normals is 0.014558730540914956 / 0.004271473407942629. This rules out unavoidable representation equality as the cause within the tested support and cap; no inference of feasibility for the actual shared 32-ReLU head, other parameter caps, or the full nonlinear acquisition/preservation problem.
 
+
+## ACS-K08 – ACS-K09
+
+Nguồn: [TRIA_K3_ACS_SHARED_HEAD_COUPLED_MARGIN_NECESSARY_CONDITION_ADJUDICATION_V01_SCIENTIFIC_LINEAGE_VI.md](TRIA_K3_ACS_SHARED_HEAD_COUPLED_MARGIN_NECESSARY_CONDITION_ADJUDICATION_V01_SCIENTIFIC_LINEAGE_VI.md) · tích lũy 92/92.
+
+- **[ACS-K08](TRIA_K3_ACS_SHARED_HEAD_COUPLED_MARGIN_NECESSARY_CONDITION_ADJUDICATION_V01_SCIENTIFIC_LINEAGE_VI.md#L51)**
+
+  > ACS-K08 — FAIL_SCOPED: For the fixed CP182 anchors and CP192 full F/O acquisition target per seed, actual real-arithmetic B306 admits no simultaneous target clearance and complete anchor-correct sign preservation under the inherited L-infinity parameter displacement cap. A same-role opposite-label strictly correct source witness per seed has certified anchor margin >=0.0006725132174964883 / 0.001366785070867393, while exact coupled logit-difference upper bounds are -0.0589159478694413 / -0.24194345558188282, respectively, for every update in the cap. Required target/protected difference is positive (at least 1e-6 for weak boundary protection). This necessary-condition contradiction holds for the actual softmax/ReLU function, not a sufficient preservation envelope. It rejects bounded simultaneous functional compatibility for these fixed obligations, not unrestricted architecture capability or a multi-step path outside the anchor-relative cap.
+
+- **[ACS-K09](TRIA_K3_ACS_SHARED_HEAD_COUPLED_MARGIN_NECESSARY_CONDITION_ADJUDICATION_V01_SCIENTIFIC_LINEAGE_VI.md#L52)**
+
+  > ACS-K09 — FAIL_SCOPED: The exact two strict-witness contradictions survive relaxing the total L1 displacement limit entirely while retaining the existing coordinate cap U. Only 60/92 of the 306 coordinate gradient absolute upper bounds are nonzero in the two certified pair path neighborhoods; U times their full sum equals the existing L1+L-infinity support bound exactly. Thus enlarging only L1 cannot resolve the selected necessary conflicts under the unchanged U. No claim of feasibility at larger U or a quantitative threshold beyond the certified neighborhood.
+
