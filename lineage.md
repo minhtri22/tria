@@ -439,3 +439,16 @@ Nguon: [TRIA_K3_SOURCE_DOMAIN_CERTIFICATE_COVERAGE_LOCALIZATION_V02_SCIENTIFIC_L
 
   > SCL-K03 — FAIL_SCOPED: Across all 1536 F/O components per seed, CP192 candidates preserve represented positive certificates but lose 6 positive certificates per seed outside represented scope. Three S349 O components (q1) have exact negative candidate minima after positive anchor bounds, genuine robust-domain regression; the other nine losses have unresolved interval bounds, not proven functional regression. Combined positive component counts increase 1166->1168 and 1128->1131; union counts increase 570->575 and 541->548 with zero lost previously complete unions. Aggregate gain does not establish componentwise preservation.
 
+
+## ACS-K01 – ACS-K02
+
+Nguồn: [TRIA_K3_ANCHOR_CORRECT_SUBDOMAIN_PRESERVATION_FEASIBILITY_V01_SCIENTIFIC_LINEAGE_VI.md](TRIA_K3_ANCHOR_CORRECT_SUBDOMAIN_PRESERVATION_FEASIBILITY_V01_SCIENTIFIC_LINEAGE_VI.md) · tích lũy 85/85.
+
+- **[ACS-K01](TRIA_K3_ANCHOR_CORRECT_SUBDOMAIN_PRESERVATION_FEASIBILITY_V01_SCIENTIFIC_LINEAGE_VI.md#L29)**
+
+  > ACS-K01 — PASS_SCOPED: Exact binary-rational projection, activation partition and lifted support for the frozen effective routing P and sealed CP182 anchors identify 288 and 332 additional source boxes with a positive anchor subregion beyond the 1166 and 1128 whole-positive boxes. 489/629 positive partial activation regions include 253/294 touching zero-margin boundaries. ACS preservation rows are zero-feasible and inherit the exact CP192 base matrix. No observer selection; scope is frozen effective routing geometry, not a formal certificate of real softmax or every FP64 rounded forward.
+
+- **[ACS-K02](TRIA_K3_ANCHOR_CORRECT_SUBDOMAIN_PRESERVATION_FEASIBILITY_V01_SCIENTIFIC_LINEAGE_VI.md#L30)**
+
+  > ACS-K02 — UNRESOLVED: With fixed CP192 anchors, acquisition targets, caps and original K1/K2/fit/CE matrix, adding the ACS V01 uniform sufficient-envelope obligations yields HiGHS numeric infeasible status on both one-shot LPs within the 10s per-seed budgets. No nonzero candidate obtained, no weight update or observer execution. This does not prove actual sign-preservation infeasibility or architecture incapacity; no exact infeasibility witness was obtained. Uniform nonnegative increment on the entire boundary-touching region may be stronger than necessary.
+

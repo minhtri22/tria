@@ -1,5 +1,8 @@
 # TRIA — trạng thái CP194 (2026-12-14)
 
+> **CP198:** ACS preflight PASS_SCOPED, both LPs report numeric infeasibility, nonzero acquisition UNRESOLVED. 85 IDs. Source/receipts published; raw matrices and rosters locally pinned, external replica pending. [Report](TRIA_K3_ANCHOR_CORRECT_SUBDOMAIN_PRESERVATION_FEASIBILITY_V01_SCIENTIFIC_LINEAGE_VI.md) · [CP198](checkpoints/CP198.json).
+
+
 > **CP197 design update:** anchor-correct subdomain preservation V01 designed, source-only geometry sizing complete, 83 IDs unchanged. Exact lifted coverage/coefficient feasibility and scientific execution NOT_RUN. [Design](TRIA_K3_ANCHOR_CORRECT_SUBDOMAIN_PRESERVATION_DESIGN_V01_VI.md) · [CP197](checkpoints/CP197.json).
 
 

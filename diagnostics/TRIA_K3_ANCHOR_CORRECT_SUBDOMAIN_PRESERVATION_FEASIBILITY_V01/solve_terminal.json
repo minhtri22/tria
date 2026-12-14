@@ -1,0 +1,83 @@
+{
+  "LP": 2,
+  "candidates": 0,
+  "elapsed": 12.26500000001397,
+  "knowledge_ids": 83,
+  "limits": "HiGHS numeric status, no exact infeasibility witness. No implication of architecture incapacity. No rerun, no alternative target, no observer. Solver options forwarded, not OS thread attestation.",
+  "members": {
+    "227_ACS_solver.json": {
+      "bytes": 697,
+      "sha256": "5eba9dde4bd0a785d05be299cf13f0850fb5530ff7b2e5d9dee8dec6b4860cbb"
+    },
+    "349_ACS_solver.json": {
+      "bytes": 697,
+      "sha256": "a9d49c8b6e3e6647808d10ecf2f62607e1288b2c94b3fc919e6b32504027385a"
+    },
+    "one_shot_consumed.json": {
+      "bytes": 465,
+      "sha256": "90645ceee8d81a646aabbbc3c83a3f3140fca76562beca9beaad8f1025cb8e44"
+    }
+  },
+  "model_calls": 0,
+  "observer_reads": 0,
+  "one_shot_consumed": true,
+  "operation": "TRIA_K3_ANCHOR_CORRECT_SUBDOMAIN_PRESERVATION_FEASIBILITY_EXECUTION",
+  "parent": 197,
+  "preflight_sha256": "2e92953e21a5238e57ad3a5af7bb338bfad45ba6fb690df78fd948f3ff63083d",
+  "results": {
+    "227": {
+      "disposition": "SUFFICIENT_ENVELOPE_LP_REPORTED_INFEASIBLE",
+      "elapsed": 6.342999999993481,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is Infeasible)",
+      "nit": 5575,
+      "nnz": 1407852,
+      "options": {
+        "dual_feasibility_tolerance": 1e-09,
+        "maxiter": 10000,
+        "presolve": false,
+        "primal_feasibility_tolerance": 1e-09,
+        "random_seed": 0,
+        "threads": 1,
+        "time_limit": 10.0
+      },
+      "shape": [
+        42490,
+        34098
+      ],
+      "solver_method": "highs-ds",
+      "status": 2,
+      "success": false,
+      "warnings": [
+        "Unrecognized options detected: {'threads': 1, 'random_seed': 0}. These will be passed to HiGHS verbatim."
+      ]
+    },
+    "349": {
+      "disposition": "SUFFICIENT_ENVELOPE_LP_REPORTED_INFEASIBLE",
+      "elapsed": 5.765999999945052,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is Infeasible)",
+      "nit": 2573,
+      "nnz": 1501298,
+      "options": {
+        "dual_feasibility_tolerance": 1e-09,
+        "maxiter": 10000,
+        "presolve": false,
+        "primal_feasibility_tolerance": 1e-09,
+        "random_seed": 0,
+        "threads": 1,
+        "time_limit": 10.0
+      },
+      "shape": [
+        46548,
+        35416
+      ],
+      "solver_method": "highs-ds",
+      "status": 2,
+      "success": false,
+      "warnings": [
+        "Unrecognized options detected: {'threads': 1, 'random_seed': 0}. These will be passed to HiGHS verbatim."
+      ]
+    }
+  },
+  "status": "ACS_NONZERO_ACQUISITION_UNRESOLVED",
+  "updates": 0
+}

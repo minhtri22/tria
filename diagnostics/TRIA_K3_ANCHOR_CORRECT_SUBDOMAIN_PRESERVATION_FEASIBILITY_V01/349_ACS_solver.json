@@ -1,0 +1,26 @@
+{
+  "disposition": "SUFFICIENT_ENVELOPE_LP_REPORTED_INFEASIBLE",
+  "elapsed": 5.765999999945052,
+  "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is Infeasible)",
+  "nit": 2573,
+  "nnz": 1501298,
+  "options": {
+    "dual_feasibility_tolerance": 1e-09,
+    "maxiter": 10000,
+    "presolve": false,
+    "primal_feasibility_tolerance": 1e-09,
+    "random_seed": 0,
+    "threads": 1,
+    "time_limit": 10.0
+  },
+  "shape": [
+    46548,
+    35416
+  ],
+  "solver_method": "highs-ds",
+  "status": 2,
+  "success": false,
+  "warnings": [
+    "Unrecognized options detected: {'threads': 1, 'random_seed': 0}. These will be passed to HiGHS verbatim."
+  ]
+}

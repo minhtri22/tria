@@ -1,0 +1,135 @@
+{
+  "checkpoint": 198,
+  "parent_checkpoint": 197,
+  "operation": "TRIA_K3_ANCHOR_CORRECT_SUBDOMAIN_PRESERVATION_FEASIBILITY_EXECUTION",
+  "status": "ACS_FEASIBILITY_EXECUTION_COMPLETE_NONZERO_ACQUISITION_UNRESOLVED",
+  "knowledge_ids": 85,
+  "new_ids": [
+    "ACS-K01",
+    "ACS-K02"
+  ],
+  "source_commit": "7da52618faa737f17e3c31003d5eb524bbd57d52",
+  "preflight_event": 6946,
+  "solve_event": 6948,
+  "preflight_sha256": "2e92953e21a5238e57ad3a5af7bb338bfad45ba6fb690df78fd948f3ff63083d",
+  "solve_sha256": "41c102909ce2a2d96793ea3d022ee95def7806c9c70e9a46258c59a7b8822edc",
+  "source_receipt_pins": {
+    "TRIA_K3_ACS_FEASIBILITY_V01_preflight.py": "b1a7085dfa11d9aefdc7a2d1429219605919b993b3aef435d863c3ea55f74809",
+    "TRIA_K3_ACS_FEASIBILITY_V01_solve.py": "90b8e3bd8931b042f1bf62c78057be258b8922ac4076ce54ad2cc8ce120b69be",
+    "diagnostics/TRIA_K3_ANCHOR_CORRECT_SUBDOMAIN_PRESERVATION_FEASIBILITY_V01/preflight_terminal.json": "2e92953e21a5238e57ad3a5af7bb338bfad45ba6fb690df78fd948f3ff63083d",
+    "diagnostics/TRIA_K3_ANCHOR_CORRECT_SUBDOMAIN_PRESERVATION_FEASIBILITY_V01/solve_terminal.json": "41c102909ce2a2d96793ea3d022ee95def7806c9c70e9a46258c59a7b8822edc",
+    "diagnostics/TRIA_K3_ANCHOR_CORRECT_SUBDOMAIN_PRESERVATION_FEASIBILITY_V01/227_ACS_solver.json": "5eba9dde4bd0a785d05be299cf13f0850fb5530ff7b2e5d9dee8dec6b4860cbb",
+    "diagnostics/TRIA_K3_ANCHOR_CORRECT_SUBDOMAIN_PRESERVATION_FEASIBILITY_V01/349_ACS_solver.json": "a9d49c8b6e3e6647808d10ecf2f62607e1288b2c94b3fc919e6b32504027385a",
+    "diagnostics/TRIA_K3_ANCHOR_CORRECT_SUBDOMAIN_PRESERVATION_FEASIBILITY_V01/one_shot_consumed.json": "90645ceee8d81a646aabbbc3c83a3f3140fca76562beca9beaad8f1025cb8e44"
+  },
+  "raw_evidence": {
+    "diagnostics/TRIA_K3_ANCHOR_CORRECT_SUBDOMAIN_PRESERVATION_FEASIBILITY_V01/227_ACS_LP_input.npz": {
+      "bytes": 5356779,
+      "sha256": "f4218baaf4899c57ad9aa5989049720a1d8b7f0c0a7252daa8cf0abdcf470b5d"
+    },
+    "diagnostics/TRIA_K3_ANCHOR_CORRECT_SUBDOMAIN_PRESERVATION_FEASIBILITY_V01/227_region_roster.json.gz": {
+      "bytes": 4020093,
+      "sha256": "f764280ba976c414811a4f578b9a9ccaf9ff65fe4ddba967476984aa92273199"
+    },
+    "diagnostics/TRIA_K3_ANCHOR_CORRECT_SUBDOMAIN_PRESERVATION_FEASIBILITY_V01/349_ACS_LP_input.npz": {
+      "bytes": 5727860,
+      "sha256": "c181c2864fbb82b1ee77d6a0415cb1e8bbc435b2eb5e4d2dba4dbe68b401622a"
+    },
+    "diagnostics/TRIA_K3_ANCHOR_CORRECT_SUBDOMAIN_PRESERVATION_FEASIBILITY_V01/349_region_roster.json.gz": {
+      "bytes": 4506302,
+      "sha256": "a9fbc89c0e682061d9ca79883f38dac9c576b1fed1cad15d325e8da5e2b3cc51"
+    }
+  },
+  "raw_external_replica": false,
+  "source_receipts_published": true,
+  "preflight_checks": 8,
+  "preflight_results": {
+    "227": {
+      "activation_regions": 704,
+      "added_aux": 27289,
+      "added_nnz": 995818,
+      "base_nnz": 412034,
+      "boundary_regions": 253,
+      "coefficient_probe_error": 4.163336342344337e-17,
+      "empty_upper": 74,
+      "exact_coverage": true,
+      "exact_empty_ambiguous": 8,
+      "interior_regions": 1402,
+      "lift_vertices": 8063,
+      "max_hinge_nnz": 24,
+      "max_main_nnz": 254,
+      "max_regions": 5,
+      "near_degenerate_retained": 0,
+      "nnz": 1407852,
+      "obligations": 1655,
+      "partial_positive_boxes": 288,
+      "positive_regions": 489,
+      "shape": [
+        42490,
+        34098
+      ],
+      "stable_partial": 140,
+      "unstable_partial": 148,
+      "whole": 1166,
+      "zero_acquisition_residuals": [
+        0.09830866488055587
+      ],
+      "zero_acquisition_rows": [
+        13008
+      ],
+      "zero_increment_max": 0,
+      "zero_new_max": 0
+    },
+    "349": {
+      "activation_regions": 1197,
+      "added_aux": 28894,
+      "added_nnz": 1079933,
+      "base_nnz": 421365,
+      "boundary_regions": 294,
+      "coefficient_probe_error": 5.551115123125783e-16,
+      "empty_upper": 32,
+      "exact_coverage": true,
+      "exact_empty_ambiguous": 44,
+      "interior_regions": 1463,
+      "lift_vertices": 10067,
+      "max_hinge_nnz": 24,
+      "max_main_nnz": 281,
+      "max_regions": 16,
+      "near_degenerate_retained": 0,
+      "nnz": 1501298,
+      "obligations": 1757,
+      "partial_positive_boxes": 332,
+      "positive_regions": 629,
+      "shape": [
+        46548,
+        35416
+      ],
+      "stable_partial": 157,
+      "unstable_partial": 175,
+      "whole": 1128,
+      "zero_acquisition_residuals": [
+        0.31217210222632424
+      ],
+      "zero_acquisition_rows": [
+        15712
+      ],
+      "zero_increment_max": 0,
+      "zero_new_max": 0
+    }
+  },
+  "solver_statuses": {
+    "227": 2,
+    "349": 2
+  },
+  "LP": 2,
+  "one_shot_consumed": true,
+  "retry": 0,
+  "candidates": 0,
+  "model_calls": 0,
+  "observer_reads": 0,
+  "updates": 0,
+  "exact_infeasibility_witness": false,
+  "nonzero_acquisition_feasibility": "UNRESOLVED",
+  "publication_limitation": "Bulk publication blocked before dispatch; four raw files remain pinned on Machine-1. No independent matrix readback.",
+  "next": "TRIA_K3_ACS_V01_ENVELOPE_INFEASIBILITY_LOCALIZATION"
+}

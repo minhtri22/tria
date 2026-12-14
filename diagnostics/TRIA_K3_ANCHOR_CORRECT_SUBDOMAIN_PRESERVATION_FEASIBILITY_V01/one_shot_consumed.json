@@ -1,0 +1,19 @@
+{
+  "max_LP": 2,
+  "no_retry": true,
+  "operation": "TRIA_K3_ANCHOR_CORRECT_SUBDOMAIN_PRESERVATION_FEASIBILITY_EXECUTION",
+  "options": {
+    "dual_feasibility_tolerance": 1e-09,
+    "maxiter": 10000,
+    "presolve": false,
+    "primal_feasibility_tolerance": 1e-09,
+    "random_seed": 0,
+    "threads": 1,
+    "time_limit": 10.0
+  },
+  "preflight_sha256": "2e92953e21a5238e57ad3a5af7bb338bfad45ba6fb690df78fd948f3ff63083d",
+  "seeds": [
+    "227",
+    "349"
+  ]
+}
