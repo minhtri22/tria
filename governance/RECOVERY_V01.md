@@ -1,5 +1,8 @@
 # TRIA_CANONICAL_REPOSITORY_RECOVERY_AND_SCIENTIFIC_KNOWLEDGE_SETTLEMENT_V01
 
+> **CP195 update (2026-12-14):** raw replica PASS_SCOPED — all 4,790 CP194 inventory paths covered by 721 verified Git paths and 4,069 verified release archive members. Distinct reviewer acceptance and merge remain pending; K3 locked. [Current custody disposition](../governance/RAW_REPLICA_ACCEPTANCE_V01.md). CP194 statements below are historical.
+
+
 Owner approved 2026-12-14. Recovery branch kế thừa Stage0 A1 commit c17538e691d608d9c0f32582fc5d0a7b179deed8. Main gốc 5d35d3fc76a1c9c16678ef94a51a6f60a4713b83 không thay đổi.
 
 ## Acceptance gates

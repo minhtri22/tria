@@ -1,5 +1,8 @@
 # Technical changelog
 
+> **CP195 update (2026-12-14):** raw replica PASS_SCOPED — all 4,790 CP194 inventory paths covered by 721 verified Git paths and 4,069 verified release archive members. Distinct reviewer acceptance and merge remain pending; K3 locked. [Current custody disposition](governance/RAW_REPLICA_ACCEPTANCE_V01.md). CP194 statements below are historical.
+
+
 ## 2026-12-14 — Recovery V01 / CP194
 
 - Preserve PRECODE, Stage0 and all historical branches; recovery branch created.

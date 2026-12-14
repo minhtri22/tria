@@ -1,0 +1,173 @@
+{
+  "LP": 0,
+  "already_verified_git_files": 721,
+  "archive_bytes": 2133242700,
+  "archives": [
+    {
+      "archive_bytes": 12475229,
+      "archive_sha256": "461b9d3f1f8fad9931857a1bc4e7ba6cbebe3ae065634ad4b377e2a00fa6b675",
+      "asset": "TRIA_CP194_raw_part_000.zip",
+      "member_count": 292,
+      "origin": "reused",
+      "partition": "part_000.json",
+      "partition_sha256": "a1732c8e677880dec74bcd5204c4a408f9c91e7d5224630ce0cc199a7ee4b57c",
+      "payload_bytes": 128451262
+    },
+    {
+      "archive_bytes": 12338412,
+      "archive_sha256": "433fa1146bd72492feef3bf490a5c2e71db86e8f54baedbfdac06988f1f307b6",
+      "asset": "TRIA_CP194_raw_part_001.zip",
+      "member_count": 286,
+      "origin": "reused",
+      "partition": "part_001.json",
+      "partition_sha256": "5fbe52cf32f8a58dc72266996b11e5e3149d40813c3f355b6737bd847c5b34c0",
+      "payload_bytes": 262028469
+    },
+    {
+      "archive_bytes": 15227083,
+      "archive_sha256": "9f77999cc5bd5da4c6c1d82891a4d72ff1b56d343d01eb1df84b4331e2a38301",
+      "asset": "TRIA_CP194_raw_part_002.zip",
+      "member_count": 196,
+      "origin": "reused",
+      "partition": "part_002.json",
+      "partition_sha256": "32ee36cccf5746b955685a13dc0480a2afb6cc714045e3a5de4f60c0a084d5af",
+      "payload_bytes": 261792545
+    },
+    {
+      "archive_bytes": 19932532,
+      "archive_sha256": "c2f30c99497bf27f623a66b021b5dc0719b75629943ea3c8ba2f7ec995623ccc",
+      "asset": "TRIA_CP194_raw_part_003.zip",
+      "member_count": 442,
+      "origin": "reused",
+      "partition": "part_003.json",
+      "partition_sha256": "a2db85dc4250c80714db1462c6cd7d4ac70efc0d4e58bdc038b00bae059439c1",
+      "payload_bytes": 133905866
+    },
+    {
+      "archive_bytes": 208974986,
+      "archive_sha256": "c37789b253750dec079d88575450c7f2f64a444fbcdb3fc4bc5f2993516d43b0",
+      "asset": "TRIA_CP194_raw_part_004.zip",
+      "member_count": 501,
+      "origin": "reused",
+      "partition": "part_004.json",
+      "partition_sha256": "c2cf459ef242a8b6b1bd45f4cb4020874262aee2bae6056d0252dd9ffba01b70",
+      "payload_bytes": 267071623
+    },
+    {
+      "archive_bytes": 244222099,
+      "archive_sha256": "4828b19f19e679e3cd10609709d3a60c88000b6b688f259bac94ef44cecd2cc0",
+      "asset": "TRIA_CP194_raw_part_005.zip",
+      "member_count": 64,
+      "origin": "reused",
+      "partition": "part_005.json",
+      "partition_sha256": "3ca0476a8d9192d67bedfd2d066aeeca92c89767c936c259530ab09bb0da789c",
+      "payload_bytes": 266874198
+    },
+    {
+      "archive_bytes": 244176789,
+      "archive_sha256": "b1a701b15f957560f97174fe9397e5ace507a07fd75a9f22174cbc7f3e5ca879",
+      "asset": "TRIA_CP194_raw_part_006.zip",
+      "member_count": 64,
+      "origin": "reused",
+      "partition": "part_006.json",
+      "partition_sha256": "060b6ae03267084805fcefb247592f1ce89342a264095768c3a040858b5c61f3",
+      "payload_bytes": 266881419
+    },
+    {
+      "archive_bytes": 243913537,
+      "archive_sha256": "6654610b4e65e99b7c85cab715a185ac5b70a850e9c70abda0fb9974cb7b8902",
+      "asset": "TRIA_CP194_raw_part_007.zip",
+      "member_count": 64,
+      "origin": "reused",
+      "partition": "part_007.json",
+      "partition_sha256": "7b89d82f77ca6b8bdf04637b35258e89b2f6fb9f8af3be060225ff84890021a5",
+      "payload_bytes": 266669531
+    },
+    {
+      "archive_bytes": 231403426,
+      "archive_sha256": "39339a7ab68ad8a5a5d77483f39f4128b7603f47b43a597f766548a5e7c5f739",
+      "asset": "TRIA_CP194_raw_part_008.zip",
+      "member_count": 134,
+      "origin": "reused",
+      "partition": "part_008.json",
+      "partition_sha256": "589d1d447172bec36065c028b3dda0ff08adaeb86c4864993d635cdea99a7253",
+      "payload_bytes": 266468569
+    },
+    {
+      "archive_bytes": 222268032,
+      "archive_sha256": "c46b76b8ee41b639b62265f4b5660bf76919c53c9e7dff631de6d9f6e03e2de5",
+      "asset": "TRIA_CP194_raw_part_009.zip",
+      "member_count": 123,
+      "origin": "reused",
+      "partition": "part_009.json",
+      "partition_sha256": "f5145497f14113855dbb4d37c68c24392a6407e0b8fbc6919ff1162b32ea5650",
+      "payload_bytes": 264367299
+    },
+    {
+      "archive_bytes": 222410438,
+      "archive_sha256": "375b7096d2632411a8710f1da1da43154ec3551939bf2d610e96e53e9efd6c38",
+      "asset": "TRIA_CP194_raw_part_010.zip",
+      "member_count": 128,
+      "origin": "reused",
+      "partition": "part_010.json",
+      "partition_sha256": "5678bfc6cd9e5807ab21bcb096a9938d8aedd993b62ccf297ee146c1e2845a3e",
+      "payload_bytes": 266539860
+    },
+    {
+      "archive_bytes": 265470096,
+      "archive_sha256": "e599646083c7173bd59126bf912b01fcaff62a41113c81e2bb0e0ac4faf67936",
+      "asset": "TRIA_CP194_raw_part_011.zip",
+      "member_count": 127,
+      "origin": "ZIP_STORED",
+      "partition": "part_011.json",
+      "partition_sha256": "4595d5d446659533a96a4db56434063fe837cfacf446aafc05cb0205ea2d193a",
+      "payload_bytes": 265437308
+    },
+    {
+      "archive_bytes": 188319800,
+      "archive_sha256": "c8e1a6b2a48b7355ce491c67d642b46daebc6c3a706da8c6d4731aaa7c635358",
+      "asset": "TRIA_CP194_raw_part_012.zip",
+      "member_count": 564,
+      "origin": "ZIP_STORED",
+      "partition": "part_012.json",
+      "partition_sha256": "0cc8742eb0609208008bb18dc9caa8709c85bf5bbf2315ebe225d4c0b82d064f",
+      "payload_bytes": 188169446
+    },
+    {
+      "archive_bytes": 1140798,
+      "archive_sha256": "854299dbb5cdcedde807eedcacdca8fbab6b266a7284ad6b1aecfd681f8ba22d",
+      "asset": "TRIA_CP194_raw_part_013.zip",
+      "member_count": 595,
+      "origin": "ZIP_STORED",
+      "partition": "part_013.json",
+      "partition_sha256": "653e7579958045e671cc35a55fda747b877286dfb1262f8e8536f3155c27d934",
+      "payload_bytes": 968622
+    },
+    {
+      "archive_bytes": 969443,
+      "archive_sha256": "2082bc97534cc16cab134bffbabe323f9452dc489c1b666f77c7de03dca86097",
+      "asset": "TRIA_CP194_raw_part_014.zip",
+      "member_count": 489,
+      "origin": "ZIP_STORED",
+      "partition": "part_014.json",
+      "partition_sha256": "828c272fe712130e35dbd299de0cbfc42e06b4887b1ccbc46710548aa512fbdc",
+      "payload_bytes": 825957
+    }
+  ],
+  "external_replica": false,
+  "inventory_files": 4790,
+  "inventory_sha256": "f9b2be101b6a6b7d0732e55c677bc4101c4f8ec36aa48daae10fdbe37a00e0c8",
+  "model_calls": 0,
+  "new_archives": 4,
+  "parent_checkpoint": 194,
+  "partial_preserved": {
+    "bytes": 21508574,
+    "sha256": "7c595daa88313f7a3efae5786973edb9f543dd672c11c3bf0a37b668fe31cc41"
+  },
+  "raw_bytes": 3106451974,
+  "raw_files": 4069,
+  "reused_archives": 11,
+  "source_commit": "bc074197670655171dc45adf9ac24ad9576ee0b6",
+  "status": "RAW_REPLICA_PACKAGE_PASS_SCOPED",
+  "updates": 0
+}

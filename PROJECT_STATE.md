@@ -1,5 +1,8 @@
 # TRIA — trạng thái CP194 (2026-12-14)
 
+> **CP195 update (2026-12-14):** raw replica PASS_SCOPED — all 4,790 CP194 inventory paths covered by 721 verified Git paths and 4,069 verified release archive members. Distinct reviewer acceptance and merge remain pending; K3 locked. [Current custody disposition](governance/RAW_REPLICA_ACCEPTANCE_V01.md). CP194 statements below are historical.
+
+
 Scientific parent CP193; 80 ID lịch sử, 0 mới. CP194 là kết toán qualification + quản trị, không phải kết luận khoa học mới.
 
 | Vấn đề khoa học | Verdict |

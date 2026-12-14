@@ -1,5 +1,8 @@
 # TRIA — phục hồi có giới hạn
 
+> **CP195 update (2026-12-14):** raw replica PASS_SCOPED — all 4,790 CP194 inventory paths covered by 721 verified Git paths and 4,069 verified release archive members. Distinct reviewer acceptance and merge remain pending; K3 locked. [Current custody disposition](../governance/RAW_REPLICA_ACCEPTANCE_V01.md). CP194 statements below are historical.
+
+
 ## Exact recovery baseline
 
 Commit `65e8ccc34e23efe9b19f7870ad64a993f1da1262`, private repository minhtri22/tria, branch recovery/canonical-tria-v01. Clone sạch --no-checkout, depth=1, then git cat-file --batch checked SHA-256 against original pins. Receipt: [clean Git restore](../evidence/recovery/clean_git_restore_receipt_v01.json).
