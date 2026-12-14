@@ -1,5 +1,8 @@
 # TRIA — trạng thái CP194 (2026-12-14)
 
+> **CP200:** pointwise envelope design with shared inherited hinges adjudicated FAIL_SCOPED; all 36 CP199 conflict regions retain exact pair contradictions, all 318 zero-margin vertices conflict independently of alpha. Actual nonlinear feasibility UNRESOLVED. 89 scientific IDs. Zero new LP/model updates. [Report](TRIA_K3_ACS_POINTWISE_SIGN_PRESERVATION_ENVELOPE_DESIGN_V01_SCIENTIFIC_LINEAGE_VI.md) · [CP200](checkpoints/CP200.json).
+
+
 > **CP199:** exact two-main-row certificates prove both sealed ACS V01 LPs infeasible; true nonlinear sign-preserving acquisition remains UNRESOLVED. 87 scientific IDs. Zero new LP or updates. [Report](TRIA_K3_ACS_V01_ENVELOPE_INFEASIBILITY_LOCALIZATION_SCIENTIFIC_LINEAGE_VI.md) · [CP199](checkpoints/CP199.json).
 
 

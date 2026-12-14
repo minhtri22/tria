@@ -1,0 +1,58 @@
+{
+  "checkpoint": 200,
+  "parent_checkpoint": 199,
+  "operation": "TRIA_K3_ACS_POINTWISE_SIGN_PRESERVATION_ENVELOPE_DESIGN",
+  "status": "POINTWISE_ENVELOPE_DESIGN_ADJUDICATED_FAIL_SCOPED",
+  "knowledge_ids": 89,
+  "new_ids": [
+    "ACS-K05",
+    "ACS-K06"
+  ],
+  "source_commit": "1c93f2a568d490d4f8527de885d8d79a0350a076",
+  "alpha": "1/2",
+  "audit_event": 6988,
+  "source_receipt_pins": {
+    "TRIA_K3_ACS_POINTWISE_SIGN_PRESERVATION_ENVELOPE_DESIGN_V01.py": "5f3265f441b2f0e2085d02fa41c912ad2b28f1eebf483818fb5f70f28253ba25",
+    "diagnostics/TRIA_K3_ACS_POINTWISE_SIGN_PRESERVATION_ENVELOPE_DESIGN_V01/terminal.json": "48ec52d3d46490d89c0f5f1790c2ae15bd456ee27f373a2f7f4e338655d248ac"
+  },
+  "terminal_bytes": 687918,
+  "terminal_git_blob": "2abd1a9c1f3bbea99c185b4019b17742c529ad9a",
+  "results": {
+    "227": {
+      "conflict_regions": 12,
+      "vertices": 242,
+      "contradictory_vertices": 164,
+      "zero_margin_vertices": 102,
+      "zero_margin_conflicts": 102,
+      "regions_cleared": 0,
+      "zero_gap_min": 0.08165592426262383,
+      "zero_gap_max": 0.09488326690061874,
+      "boundary_regions": 253,
+      "all_boundary_vertices": 4219,
+      "nnz_upper_estimate": 2547472
+    },
+    "349": {
+      "conflict_regions": 24,
+      "vertices": 388,
+      "contradictory_vertices": 307,
+      "zero_margin_vertices": 216,
+      "zero_margin_conflicts": 216,
+      "regions_cleared": 0,
+      "zero_gap_min": 0.29211005337247775,
+      "zero_gap_max": 0.3107010175941889,
+      "boundary_regions": 294,
+      "all_boundary_vertices": 4802,
+      "nnz_upper_estimate": 2794970
+    }
+  },
+  "alpha_only_resolution": false,
+  "nonlinear_sign_preservation_feasibility": "UNRESOLVED",
+  "LP": 0,
+  "model_calls": 0,
+  "observer_reads": 0,
+  "candidates": 0,
+  "updates": 0,
+  "raw_CP198_external_replica": false,
+  "scientific_execution_admission": false,
+  "next": "TRIA_K3_ACS_TARGET_BOUNDARY_REPRESENTATION_CONFLICT_ADJUDICATION"
+}

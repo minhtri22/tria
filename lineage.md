@@ -465,3 +465,16 @@ Nguồn: [TRIA_K3_ACS_V01_ENVELOPE_INFEASIBILITY_LOCALIZATION_SCIENTIFIC_LINEAGE
 
   > ACS-K04 — PASS_SCOPED: Exact inherited CP192 sparse block, RHS, variable bounds and objective are unchanged in both CP198 matrices. Read-only extension of the sealed CP192 LP solution with minimal new hinge auxiliaries violates 202/253 and 161/294 boundary-region main rows at tolerance 1e-8; whole-positive violations 4/1166 and 9/1128, partial interior violations 2/236 and 0/335. The historical local acquisition solution fails predominantly the new uniform boundary increment requirements. This is a scoped historical-direction diagnostic, not a count of actual sign losses or proof that removing these rows suffices.
 
+
+## ACS-K05 – ACS-K06
+
+Nguồn: [TRIA_K3_ACS_POINTWISE_SIGN_PRESERVATION_ENVELOPE_DESIGN_V01_SCIENTIFIC_LINEAGE_VI.md](TRIA_K3_ACS_POINTWISE_SIGN_PRESERVATION_ENVELOPE_DESIGN_V01_SCIENTIFIC_LINEAGE_VI.md) · tích lũy 89/89.
+
+- **[ACS-K05](TRIA_K3_ACS_POINTWISE_SIGN_PRESERVATION_ENVELOPE_DESIGN_V01_SCIENTIFIC_LINEAGE_VI.md#L42)**
+
+  > ACS-K05 — FAIL_SCOPED: Replacing each conflicting ACS V01 uniform boundary increment by an affine position-dependent sufficient increment with shared inherited hinges, exact anchor hidden readout and retention fraction alpha=1/2 still produces direct contradictions with the unchanged CP192 acquisition row in all 12/24 CP199 conflict regions. Exact binary-rational geometry and algebra check 242/388 lifted vertices, of which 164/307 have positive contradiction gaps under inherited displacement epigraphs and caps. This rejects this particular envelope pairing, not pointwise sign preservation generally.
+
+- **[ACS-K06](TRIA_K3_ACS_POINTWISE_SIGN_PRESERVATION_ENVELOPE_DESIGN_V01_SCIENTIFIC_LINEAGE_VI.md#L43)**
+
+  > ACS-K06 — FAIL_SCOPED: Every one of the 102/216 exact zero-anchor-margin vertices of the 36 CP199 conflict regions still yields a strictly positive direct contradiction gap (ranges 0.08165592426262383–0.09488326690061874 and 0.29211005337247775–0.3107010175941889) with the fixed CP192 target row. At these vertices the pointwise margin slack (1-alpha)m0 is exactly zero for any retention fraction, so changing alpha alone cannot remove the contradictions of this envelope. The actual nonlinear target/boundary sign compatibility remains UNRESOLVED.
+
