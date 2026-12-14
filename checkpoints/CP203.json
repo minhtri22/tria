@@ -1,0 +1,63 @@
+{
+  "checkpoint": 203,
+  "parent_checkpoint": 202,
+  "operation": "TRIA_K3_ACS_NECESSARY_DISPLACEMENT_RADIUS_ADJUDICATION",
+  "status": "NECESSARY_RADIUS_LOWER_BOUND_CERTIFIED_BOTH_SEEDS",
+  "knowledge_ids": 93,
+  "new_ids": [
+    "ACS-K10"
+  ],
+  "source_commit": "a32d65eabd33e4f001c0a8f15ef12ebfcea3209c",
+  "source_receipt_pins": {
+    "TRIA_K3_ACS_NECESSARY_DISPLACEMENT_RADIUS_ADJUDICATION_V01.py": "7d47d0328d66a4ed33c977de4b0516ba3aec74c6c788aefde491e76d8a8f45c4",
+    "diagnostics/TRIA_K3_ACS_NECESSARY_DISPLACEMENT_RADIUS_ADJUDICATION_V01/terminal.json": "5c383c0e75694c2490c7dfb4084a868ebf8af07861222594eabc53fc68589ff9"
+  },
+  "terminal_bytes": 158360,
+  "terminal_git_blob": "1b85eb96db95c9cc18e5ea21516ea00e739fd2ef",
+  "event": 7024,
+  "baseline_exact_gradient_parity": "2/2",
+  "independent_exact_grid_row_checks": 69,
+  "results": {
+    "227": {
+      "old_cap": "45035994025661/4503599627370496",
+      "certified_excluded_radius": "99/5000",
+      "first_test_nonexcluded_radius": "199/10000",
+      "excluded_upper": -0.0017235401030334407,
+      "nonexcluded_upper": 0.000052456902093160114,
+      "simple_excluded_radius": "17/1000",
+      "ratio": 1.9800000988348794,
+      "uncertain_masks_target_protected": [
+        2,
+        0
+      ],
+      "nonzero_gradient_bounds": 72,
+      "eval_count": 30
+    },
+    "349": {
+      "old_cap": "720575939834989/72057594037927936",
+      "certified_excluded_radius": "299/10000",
+      "first_test_nonexcluded_radius": "3/100",
+      "excluded_upper": -0.0011731963450398212,
+      "nonexcluded_upper": 0.0010162572396608905,
+      "simple_excluded_radius": "3/125",
+      "ratio": 2.9900000022585105,
+      "uncertain_masks_target_protected": [
+        6,
+        5
+      ],
+      "nonzero_gradient_bounds": 116,
+      "eval_count": 40
+    }
+  },
+  "actual_minimum_radius": "UNRESOLVED",
+  "first_nonexcluded_is_feasibility": false,
+  "actual_cap_changed": false,
+  "LP": 0,
+  "model_calls": 0,
+  "observer_reads": 0,
+  "candidates": 0,
+  "updates": 0,
+  "raw_CP198_external_replica": false,
+  "scientific_execution_admission": false,
+  "next": "TRIA_K3_ACS_RADIUS_DEPENDENT_REPRESENTATION_AND_RETENTION_COMPATIBILITY_ADJUDICATION"
+}

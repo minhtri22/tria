@@ -1,5 +1,8 @@
 # TRIA — trạng thái CP194 (2026-12-14)
 
+> **CP203:** necessary radius exclusion proven through .0198 (S227) and .0299 (S349), even without L1, via radius-dependent exact coupled interval integration. 93 IDs. No feasible radius established; no actual cap change or LP. [Report](TRIA_K3_ACS_NECESSARY_DISPLACEMENT_RADIUS_ADJUDICATION_V01_SCIENTIFIC_LINEAGE_VI.md) · [CP203](checkpoints/CP203.json).
+
+
 > **CP202:** actual real-arithmetic bounded joint acquisition/retention incompatibility proven for both anchors by exact strictly-correct witness certificates, even without L1 cap. 92 IDs. Larger radius and unrestricted capacity UNRESOLVED. Zero LP/forward/updates. [Report](TRIA_K3_ACS_SHARED_HEAD_COUPLED_MARGIN_NECESSARY_CONDITION_ADJUDICATION_V01_SCIENTIFIC_LINEAGE_VI.md) · [CP202](checkpoints/CP202.json).
 
 

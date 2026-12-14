@@ -500,3 +500,12 @@ Nguồn: [TRIA_K3_ACS_SHARED_HEAD_COUPLED_MARGIN_NECESSARY_CONDITION_ADJUDICATIO
 
   > ACS-K09 — FAIL_SCOPED: The exact two strict-witness contradictions survive relaxing the total L1 displacement limit entirely while retaining the existing coordinate cap U. Only 60/92 of the 306 coordinate gradient absolute upper bounds are nonzero in the two certified pair path neighborhoods; U times their full sum equals the existing L1+L-infinity support bound exactly. Thus enlarging only L1 cannot resolve the selected necessary conflicts under the unchanged U. No claim of feasibility at larger U or a quantitative threshold beyond the certified neighborhood.
 
+
+## ACS-K10
+
+Nguồn: [TRIA_K3_ACS_NECESSARY_DISPLACEMENT_RADIUS_ADJUDICATION_V01_SCIENTIFIC_LINEAGE_VI.md](TRIA_K3_ACS_NECESSARY_DISPLACEMENT_RADIUS_ADJUDICATION_V01_SCIENTIFIC_LINEAGE_VI.md) · tích lũy 93/93.
+
+- **[ACS-K10](TRIA_K3_ACS_NECESSARY_DISPLACEMENT_RADIUS_ADJUDICATION_V01_SCIENTIFIC_LINEAGE_VI.md#L43)**
+
+  > ACS-K10 — FAIL_SCOPED: On the same two strictly-correct CP202 source witness pairs, exact cap-dependent coupled-gradient interval bounds, integrated along the radial parameter segment, prove that no update can simultaneously satisfy the fixed acquisition and complete anchor-correct preservation contract for S227 at any anchor-relative L-infinity displacement radius <=0.0198, or S349 at any radius <=0.0299, even with the L1 constraint removed. The combined final coupled logit-difference upper bounds at these radii are -0.0017235401030334407 and -0.0011731963450398212 respectively, below the necessary strict difference >1e-6. Relative to the old exact caps these certified exclusion radii are 1.9800000988348794 and 2.9900000022585105 times larger. The first evaluated radii not excluded by this combined upper-bound test are 0.0199 and 0.0300, which do not establish feasible updates, exact minimum radii, or upper bounds on actual required displacement. The proof allows radius-dependent ReLU mask transitions and mathematical softmax motion; no new parameters, execution-budget change, solver, or model update.
+
