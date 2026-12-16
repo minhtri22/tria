@@ -1,0 +1,98 @@
+{
+  "checkpoint": 217,
+  "parent_checkpoint": 216,
+  "operation": "TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION",
+  "status": "SIGNED_CURVATURE_AND_REFERENCE_ACTIVATION_COUPLING_CERTIFIED_FUNCTIONAL_COMPATIBILITY_UNRESOLVED",
+  "scientific_base": "959df0e9ef56d2567b92f90fc76263a24d519819",
+  "knowledge_ids": 120,
+  "new_ids": [
+    "ACS-K36",
+    "ACS-K37"
+  ],
+  "inherited_ids": 118,
+  "inherited_lineage_blob": "93dc68b9da46718b7b9b4c85448e0164af47cc8d",
+  "execution": {
+    "route": "CONNECTOR_ANALYSIS_EXACT_SOURCE_ALGEBRA",
+    "remote_scientific_job": false,
+    "user_powershell": false,
+    "source_pins_verified": true
+  },
+  "source_receipt_pins": [
+    {
+      "path": "TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_REORGANIZATION_COMPATIBILITY_V01.js",
+      "git_blob": "4e58bd65bf9e8f2d50efc60303aab65315405143",
+      "sha256": "9ad48fa885585f2d37e08643e20a9fe73764fbf8cc7e33a96d6a4be04e1faa45",
+      "bytes": 7829
+    },
+    {
+      "path": "diagnostics/TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_REORGANIZATION_COMPATIBILITY_V01/terminal.json",
+      "git_blob": "3d34e0a09114019def5bbf269bca1e13676070c5",
+      "sha256": "c713d78fdfe40648db725f4c5c5c5b72c0e2b9b3735daed25b1906da3cb881cc",
+      "bytes": 571093
+    },
+    {
+      "path": "diagnostics/TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_REORGANIZATION_COMPATIBILITY_V01/arithmetic_self_qa_v01.json",
+      "git_blob": "940e1b559c2e621e5d73081e9c7aff5c7ee931c8",
+      "sha256": "d15115c0b3950e8d8e6f9fcb705d0ea3db047205ca2b43665986d260e635185d",
+      "bytes": 4101
+    }
+  ],
+  "excluded_certificates_preserved": 6,
+  "CP216_envelope_preserved": true,
+  "S349": {
+    "radius": "1639134224309664982526/1000000000000000000000000",
+    "triangle": [
+      "B43246",
+      "B41055",
+      "B39987"
+    ],
+    "target": "T0_00",
+    "reference_points": 192,
+    "negative_references": 144,
+    "positive_references": 48,
+    "reference_sign_rows": 6144,
+    "anchor_floor_checks": 192,
+    "unit_vertex_rows": 96,
+    "robust_all_reference_slots": 79,
+    "robust_negative_only_slots": 48,
+    "robust_positive_only_slots": 0,
+    "robust_triangle_certificates": 127,
+    "orientation_checks": 381,
+    "fully_covered_units": 23,
+    "uncovered_units": [
+      3,
+      6,
+      9,
+      19,
+      25,
+      28,
+      29,
+      30,
+      31
+    ],
+    "uncovered_slots": 17,
+    "CP209_favorable_union_intersection": [
+      3,
+      19,
+      25,
+      29,
+      31
+    ],
+    "signed_curvature_necessity": "PROVEN_SCOPED",
+    "reference_activation_coupling": "PROVEN_SCOPED",
+    "functional_compatibility": "UNRESOLVED"
+  },
+  "S227": "INHERITED_NOT_REOPENED",
+  "larger_routing_geometry": "UNRESOLVED",
+  "full_K12_retention": "NOT_ADJUDICATED",
+  "architecture_capacity": "UNRESOLVED",
+  "LP": 0,
+  "model_calls": 0,
+  "updates": 0,
+  "candidates": 0,
+  "prior_scientific_replays": 0,
+  "actual_cap_changed": false,
+  "architecture_changed": false,
+  "lineage_append_only": true,
+  "next": "TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION"
+}

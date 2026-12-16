@@ -1,0 +1,208 @@
+{
+  "status": "AUTHOR_SELF_QA_PASS_SCOPED",
+  "parent": 216,
+  "source_sha256": "9ad48fa885585f2d37e08643e20a9fe73764fbf8cc7e33a96d6a4be04e1faa45",
+  "terminal_sha256": "c713d78fdfe40648db725f4c5c5c5b72c0e2b9b3735daed25b1906da3cb881cc",
+  "reference_points": 192,
+  "reference_sign_rows": 6144,
+  "retention_anchor_floors": 192,
+  "unit_vertex_rows": 96,
+  "counts": {
+    "all": 79,
+    "negative": 48,
+    "positive": 0,
+    "robust_all": 79,
+    "robust_negative": 48,
+    "robust_positive": 0,
+    "edges": 381
+  },
+  "byVertex": {
+    "B43246": {
+      "all": 27,
+      "negative": 24,
+      "positive": 0
+    },
+    "B41055": {
+      "all": 26,
+      "negative": 24,
+      "positive": 0
+    },
+    "B39987": {
+      "all": 26,
+      "negative": 0,
+      "positive": 0
+    }
+  },
+  "covered_units": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    7,
+    8,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    20,
+    21,
+    22,
+    23,
+    24,
+    26,
+    27
+  ],
+  "uncovered_units": [
+    3,
+    6,
+    9,
+    19,
+    25,
+    28,
+    29,
+    30,
+    31
+  ],
+  "negative_anchor_readout_units": [
+    1,
+    2,
+    3,
+    6,
+    7,
+    9,
+    10,
+    13,
+    17,
+    19,
+    20,
+    24,
+    25,
+    27,
+    28,
+    29,
+    30,
+    31
+  ],
+  "covered_negative_anchor_readout_units": [
+    1,
+    2,
+    7,
+    10,
+    13,
+    17,
+    20,
+    24,
+    27
+  ],
+  "uncovered_slots": [
+    {
+      "unit": 3,
+      "vertex": "B43246",
+      "anchor_readout_sign": "negative",
+      "anchor_distance": 0.3495233655066361
+    },
+    {
+      "unit": 3,
+      "vertex": "B41055",
+      "anchor_readout_sign": "negative",
+      "anchor_distance": 0.02978616919207664
+    },
+    {
+      "unit": 3,
+      "vertex": "B39987",
+      "anchor_readout_sign": "negative",
+      "anchor_distance": 0.12051924644529108
+    },
+    {
+      "unit": 6,
+      "vertex": "B43246",
+      "anchor_readout_sign": "negative",
+      "anchor_distance": 0.14165766747836409
+    },
+    {
+      "unit": 6,
+      "vertex": "B39987",
+      "anchor_readout_sign": "negative",
+      "anchor_distance": 0.23661937603867075
+    },
+    {
+      "unit": 9,
+      "vertex": "B39987",
+      "anchor_readout_sign": "negative",
+      "anchor_distance": 0.5239943354224771
+    },
+    {
+      "unit": 19,
+      "vertex": "B41055",
+      "anchor_readout_sign": "negative",
+      "anchor_distance": 0.01797475917589553
+    },
+    {
+      "unit": 25,
+      "vertex": "B41055",
+      "anchor_readout_sign": "negative",
+      "anchor_distance": 0.032800614224776946
+    },
+    {
+      "unit": 28,
+      "vertex": "B41055",
+      "anchor_readout_sign": "negative",
+      "anchor_distance": 0.6087050301555809
+    },
+    {
+      "unit": 29,
+      "vertex": "B43246",
+      "anchor_readout_sign": "negative",
+      "anchor_distance": 0.34901135493246094
+    },
+    {
+      "unit": 29,
+      "vertex": "B41055",
+      "anchor_readout_sign": "negative",
+      "anchor_distance": 0.11120040717289553
+    },
+    {
+      "unit": 29,
+      "vertex": "B39987",
+      "anchor_readout_sign": "negative",
+      "anchor_distance": 0.2798611942018908
+    },
+    {
+      "unit": 30,
+      "vertex": "B43246",
+      "anchor_readout_sign": "negative",
+      "anchor_distance": 0.1455147803619827
+    },
+    {
+      "unit": 30,
+      "vertex": "B39987",
+      "anchor_readout_sign": "negative",
+      "anchor_distance": 0.24451293458868473
+    },
+    {
+      "unit": 31,
+      "vertex": "B43246",
+      "anchor_readout_sign": "negative",
+      "anchor_distance": 0.06362775984706896
+    },
+    {
+      "unit": 31,
+      "vertex": "B41055",
+      "anchor_readout_sign": "negative",
+      "anchor_distance": 0.02037458291046932
+    },
+    {
+      "unit": 31,
+      "vertex": "B39987",
+      "anchor_readout_sign": "negative",
+      "anchor_distance": 0.08929045145213706
+    }
+  ],
+  "limits": "Reconstructed reference and inherited triangle sign/feature enclosures, source membership, every selected triangle determinant and robustness bound. Does not certify nonexistence of other triangles where no certificate was found. No prior rectangle replay."
+}

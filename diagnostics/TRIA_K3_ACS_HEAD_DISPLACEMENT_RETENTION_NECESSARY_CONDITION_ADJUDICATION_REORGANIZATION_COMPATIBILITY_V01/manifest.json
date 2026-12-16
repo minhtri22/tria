@@ -1,0 +1,26 @@
+{
+  "parent": 216,
+  "operation": "TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION",
+  "members": [
+    {
+      "path": "TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_REORGANIZATION_COMPATIBILITY_V01.js",
+      "git_blob": "4e58bd65bf9e8f2d50efc60303aab65315405143",
+      "sha256": "9ad48fa885585f2d37e08643e20a9fe73764fbf8cc7e33a96d6a4be04e1faa45",
+      "bytes": 7829
+    },
+    {
+      "path": "diagnostics/TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_REORGANIZATION_COMPATIBILITY_V01/terminal.json",
+      "git_blob": "3d34e0a09114019def5bbf269bca1e13676070c5",
+      "sha256": "c713d78fdfe40648db725f4c5c5c5b72c0e2b9b3735daed25b1906da3cb881cc",
+      "bytes": 571093
+    },
+    {
+      "path": "diagnostics/TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_REORGANIZATION_COMPATIBILITY_V01/arithmetic_self_qa_v01.json",
+      "git_blob": "940e1b559c2e621e5d73081e9c7aff5c7ee931c8",
+      "sha256": "d15115c0b3950e8d8e6f9fcb705d0ea3db047205ca2b43665986d260e635185d",
+      "bytes": 4101
+    }
+  ],
+  "execution": "CONNECTOR_ANALYSIS_EXACT_SOURCE_ALGEBRA",
+  "readback_sha_verified": true
+}

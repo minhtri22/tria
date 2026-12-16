@@ -1,5 +1,8 @@
 # TRIA — trạng thái CP194 (2026-12-14)
 
+> **CP217:** S349 inherited robust triangle requires actual negative-readout mixed strict protected-vertex activation, favorable Jensen sum > delta + adverse Jensen sum. 192 q3 references, 6144 sign rows, 79/96 robust same-sign reference containment slots, 23/32 fully covered units, 17 uncertified slots in 9 units. Functional retention distinct from mask retention; compatibility unresolved. CP216 envelope preserved; 120 IDs; no radius expansion, solver/model calls/updates/replays/cap/B306 changes. [Report](TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_REORGANIZATION_COMPATIBILITY_V01_SCIENTIFIC_LINEAGE_VI.md) · [CP217](checkpoints/CP217.json).
+
+
 > **CP216:** six excluded rectangles preserved; continuous affine+escape necessary support; S349 same-mask triangle proves strict activation escape necessary for r≤.0016391342243096648 independent of h; S227 same-mask finite subset separable. 609 point records, 19488 sign rows, 118 IDs. Global acquisition/architecture unresolved; no model calls/updates/replays/cap/B306 changes. [Report](TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_NECESSARY_ENVELOPE_V01_SCIENTIFIC_LINEAGE_VI.md) · [CP216](checkpoints/CP216.json).
 
 
