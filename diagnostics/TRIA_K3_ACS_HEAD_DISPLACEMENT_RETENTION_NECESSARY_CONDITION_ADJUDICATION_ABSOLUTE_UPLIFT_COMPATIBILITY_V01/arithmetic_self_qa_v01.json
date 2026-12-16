@@ -1,0 +1,48 @@
+{
+  "status": "AUTHOR_SELF_QA_PASS_SCOPED",
+  "parent": 221,
+  "source_sha256": "1be8605b020b6f63855969f60bf294e0bad2054eb2968e30284d637db75ef8b5",
+  "rows_sha256": "fd005b22bbced24870f0d82862a754ae617eac3d4f5af056b4e528f54e64483e",
+  "terminal_sha256": "36eeeca3fd33a278efa30de4c4b539848c0625e4ebdc7add2b45d745e07911af",
+  "checks": {
+    "source_pins": 5,
+    "offset_domain_bindings": 13,
+    "negative_witness_rows": 1368,
+    "component_relief_bounds": 5928,
+    "group_summaries": 3
+  },
+  "target_deficit_lower": "312172101983932678849836",
+  "results": {
+    "alternatives_7_24": {
+      "limiting_witness": "B44525",
+      "bias_upper": "987186553779844677845",
+      "gap_lower": "311184915430152834171991",
+      "strict": true,
+      "positive_gap_counts": {
+        "reference": 5,
+        "protected": 37
+      }
+    },
+    "all_nondecreasing_7_24_31": {
+      "limiting_witness": "B44525",
+      "bias_upper": "987186553779844677845",
+      "gap_lower": "311184915430152834171991",
+      "strict": true,
+      "positive_gap_counts": {
+        "reference": 5,
+        "protected": 37
+      }
+    },
+    "all_eight_target_inactive": {
+      "limiting_witness": "R734",
+      "bias_upper": "36883384743424693706140",
+      "gap_lower": "275288717240507985143696",
+      "strict": false,
+      "positive_gap_counts": {
+        "reference": 5,
+        "protected": 18
+      }
+    }
+  },
+  "limits": "Independent piecewise ReLU increment reconstruction and exact outward integer arithmetic. CP216/217 anchor states and CP221 readout coefficients inherited. Upper bounds permit offsets outside prior caps and ignore positive reference constraints, so exclusion holds also on narrower admissible subsets. No actual bias or parameter candidate evaluated."
+}

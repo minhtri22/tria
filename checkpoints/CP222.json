@@ -1,0 +1,134 @@
+{
+  "checkpoint": 222,
+  "parent_checkpoint": 221,
+  "operation": "TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION",
+  "status": "ANALYTIC_EXTENSION_SETTLED_SCOPED_ABSOLUTE_UPLIFT_GAP_NATIVE_REALIZATION_UNRESOLVED",
+  "scientific_base": "26fa2ee3b5488280ee94a619684aae8a83f95860",
+  "knowledge_ids": 130,
+  "new_ids": [
+    "ACS-K46",
+    "ACS-K47"
+  ],
+  "inherited_ids": 128,
+  "inherited_lineage_blob": "f4cbee3d4090e5a2805937a707f849cd41c3019f",
+  "execution": {
+    "route": "CONNECTOR_ANALYSIS_EXACT_SOURCE_ALGEBRA",
+    "remote_scientific_job": false,
+    "user_powershell": false,
+    "source_pins_verified": true
+  },
+  "source_receipt_pins": [
+    {
+      "path": "TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_ABSOLUTE_UPLIFT_COMPATIBILITY_V01.js",
+      "git_blob": "d6738db9a93073a7a87b75419fe925baffbfa794",
+      "sha256": "1be8605b020b6f63855969f60bf294e0bad2054eb2968e30284d637db75ef8b5",
+      "bytes": 6376
+    },
+    {
+      "path": "diagnostics/TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_ABSOLUTE_UPLIFT_COMPATIBILITY_V01/witness_inequalities.json",
+      "git_blob": "859ef86340fbb87532e6688886e7ae21d4c6be77",
+      "sha256": "fd005b22bbced24870f0d82862a754ae617eac3d4f5af056b4e528f54e64483e",
+      "bytes": 1407614
+    },
+    {
+      "path": "diagnostics/TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_ABSOLUTE_UPLIFT_COMPATIBILITY_V01/terminal.json",
+      "git_blob": "ce0b865337bfcaa750f94d5b3a2ca5030a9d7c72",
+      "sha256": "36eeeca3fd33a278efa30de4c4b539848c0625e4ebdc7add2b45d745e07911af",
+      "bytes": 14784
+    },
+    {
+      "path": "diagnostics/TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_ABSOLUTE_UPLIFT_COMPATIBILITY_V01/arithmetic_self_qa_v01.json",
+      "git_blob": "4b02557fd9b94561c1cb22f54b7f55ea47ac2448",
+      "sha256": "58f5dae99712da4dfe7bf05c112c77e57eff0cacb9cd2d8a630e9e1a855ea257",
+      "bytes": 1764
+    }
+  ],
+  "excluded_certificates_preserved": 6,
+  "CP216_envelope_preserved": true,
+  "CP217_reference_coupling_preserved": 79,
+  "CP218_compensation_preserved": true,
+  "CP219_geometric_alignment_preserved": true,
+  "CP220_anchor_budgets_preserved": true,
+  "CP221_curvature_certificates_preserved": true,
+  "S349": {
+    "scope": "FIXED_ANCHOR_ROUTING_TARGET_INACTIVE_OFFSET_OUTER_RELAXATION",
+    "radius_preserved": "1639134224309664982526/1000000000000000000000000",
+    "target": "T0_00",
+    "target_deficit_lower": "312172101983932678849836/1000000000000000000000000",
+    "negative_witnesses": 456,
+    "negative_reference_count": 144,
+    "protected_count": 312,
+    "witness_rows": 1368,
+    "component_relief_bounds": 5928,
+    "groups": {
+      "alternatives_7_24": {
+        "units": [
+          7,
+          24
+        ],
+        "limiting": "B44525",
+        "bias_upper": "987186553779844677845/1000000000000000000000000",
+        "residual_relative_uplift_lower": "311184915430152834171991/1000000000000000000000000",
+        "strict": true,
+        "positive_gap_counts": {
+          "reference": 5,
+          "protected": 37
+        }
+      },
+      "all_nondecreasing_7_24_31": {
+        "units": [
+          7,
+          24,
+          31
+        ],
+        "limiting": "B44525",
+        "bias_upper": "987186553779844677845/1000000000000000000000000",
+        "residual_relative_uplift_lower": "311184915430152834171991/1000000000000000000000000",
+        "strict": true,
+        "positive_gap_counts": {
+          "reference": 5,
+          "protected": 37
+        }
+      },
+      "all_eight_target_inactive": {
+        "units": [
+          6,
+          7,
+          10,
+          20,
+          24,
+          27,
+          30,
+          31
+        ],
+        "limiting": "R734",
+        "bias_upper": "36883384743424693706140/1000000000000000000000000",
+        "residual_relative_uplift_lower": "275288717240507985143696/1000000000000000000000000",
+        "strict": false,
+        "positive_gap_counts": {
+          "reference": 5,
+          "protected": 18
+        }
+      }
+    },
+    "bias_only_completion": "FAIL_SCOPED",
+    "residual_relative_uplift": "NECESSARY_CERTIFIED_SCOPED",
+    "actual_cap_admissibility": "NOT_ADJUDICATED",
+    "absolute_acquisition": "UNRESOLVED",
+    "native_realizability": "UNRESOLVED"
+  },
+  "S227": "INHERITED_NOT_REOPENED",
+  "full_K12_retention": "NOT_ADJUDICATED",
+  "architecture_capacity": "UNRESOLVED",
+  "K3": "OPEN",
+  "analytic_extension": "SETTLED_SCOPED_NO_AUTOMATIC_SUCCESSOR",
+  "LP": 0,
+  "model_calls": 0,
+  "updates": 0,
+  "candidates": 0,
+  "prior_scientific_replays": 0,
+  "actual_cap_changed": false,
+  "architecture_changed": false,
+  "lineage_append_only": true,
+  "next": null
+}

@@ -1,5 +1,8 @@
 # TRIA — trạng thái CP194 (2026-12-14)
 
+> **CP222:** analytic extension settled scoped. CP221 curvature preserved; even granting all eight target-inactive offsets simultaneously, common bias cannot close T0_00 deficit. B44525 limits alternatives 7/24 and 7/24/31 to bias <.000987186554; R734 limits all-eight to ≤.0368833847435. Remaining residual differential uplift >.31118491543 / ≥.27528871724 respectively. 130 IDs; general native realization unresolved; K3 OPEN; no automatic successor, solver/model calls/updates/candidates/radius/cap/B306 change. [Report](TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_ABSOLUTE_UPLIFT_COMPATIBILITY_V01_SCIENTIFIC_LINEAGE_VI.md) · [CP222](checkpoints/CP222.json).
+
+
 > **CP221:** fixed-routing symbolic single-unit offset analysis, all ten active negative units excluded by protected constraints; eight inactive units admit C1>delta with finite retention and target unchanged. Units 7/24/31 preserve all signed reference contributions; 7/24 leave compatible group unchanged. C2 nondecreasing. Absolute acquisition and actual cap admissibility unresolved. 128 IDs; no candidate/solver/model call/update/radius search/cap/B306 change. [Report](TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_CONTRIBUTION_PRESERVATION_V01_SCIENTIFIC_LINEAGE_VI.md) · [CP221](checkpoints/CP221.json).
 
 
