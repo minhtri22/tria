@@ -1,0 +1,129 @@
+{
+  "status": "AUTHOR_SELF_QA_PASS_SCOPED",
+  "operation": "TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION",
+  "parent": 209,
+  "source_blob": "77c6f4ad9c27123d7195cf8721ec00216a381c83",
+  "terminal_blob": "c2c3e28b31410c9fb6be38ced2bcd8d9b941efbd",
+  "source_bytes": 16913,
+  "terminal_bytes": 847737,
+  "exact_checks": {
+    "shared_row_supports": 300,
+    "vertex_checks": 4800,
+    "reference_mixed_checks": 36,
+    "group_checks": 3,
+    "hidden_rows_inherited": 448,
+    "distinct_circuits": 9,
+    "nominal_projection_checks_reported": 2110
+  },
+  "cases": [
+    {
+      "seed": "227",
+      "name": "CP204",
+      "summary": {
+        "old_route_upper": 2.682397773055272,
+        "same_method_unit_separate_upper": 0.6559065700782761,
+        "shared_routing_raw_upper": 0.33445722243501574,
+        "best_route_upper": 0.33445722243501574,
+        "route_reduction_vs_CP209": 2.3479405506202564,
+        "route_reduction_vs_same_method": 0.32144934764326033,
+        "nonlinear_upper": 1.1037257597502486,
+        "old_group_upper": 2.06052472974048,
+        "new_group_upper": 1.4381829821852643,
+        "required": 0.000005,
+        "excluded": false,
+        "reference_pairs": 12,
+        "pair_exclusions": 0,
+        "mixed_route_tightened": 12,
+        "mixed_upper_tightened": 12,
+        "mixed_exclusions": 0,
+        "mixed_joint_only": 0
+      },
+      "best_mixed": {
+        "a": "R646",
+        "b": "R653",
+        "roles": [
+          1,
+          2
+        ],
+        "gap": 8.143745529250786,
+        "upper": 8.243730529450787,
+        "threshold": 0.09998500020000001
+      },
+      "reduction_percent_vs_CP209": 87.53140843633842,
+      "reduction_percent_vs_same_method": 49.00840490207293
+    },
+    {
+      "seed": "227",
+      "name": "original",
+      "summary": {
+        "old_route_upper": 1.3221118999589694,
+        "same_method_unit_separate_upper": 0.3200949498965119,
+        "shared_routing_raw_upper": 0.1642726127811189,
+        "best_route_upper": 0.1642726127811189,
+        "route_reduction_vs_CP209": 1.1578392871778505,
+        "route_reduction_vs_same_method": 0.155822337115393,
+        "nonlinear_upper": 1.1764701336402015,
+        "old_group_upper": 1.648585710358871,
+        "new_group_upper": 1.3407427464213204,
+        "required": 0.000005,
+        "excluded": false,
+        "reference_pairs": 12,
+        "pair_exclusions": 0,
+        "mixed_route_tightened": 12,
+        "mixed_upper_tightened": 12,
+        "mixed_exclusions": 0,
+        "mixed_joint_only": 0
+      },
+      "best_mixed": {
+        "a": "R646",
+        "b": "R653",
+        "roles": [
+          1,
+          2
+        ],
+        "gap": 8.121861814356008,
+        "upper": 8.22184681455601,
+        "threshold": 0.09998500020000001
+      },
+      "reduction_percent_vs_CP209": 87.5749841759826,
+      "reduction_percent_vs_same_method": 48.68003608484641
+    },
+    {
+      "seed": "349",
+      "name": "CP204",
+      "summary": {
+        "old_route_upper": 17.20257297533162,
+        "same_method_unit_separate_upper": 1.7602346664094286,
+        "shared_routing_raw_upper": 1.1112434654280527,
+        "best_route_upper": 1.1112434654280527,
+        "route_reduction_vs_CP209": 16.09132950990357,
+        "route_reduction_vs_same_method": 0.6489912009813761,
+        "nonlinear_upper": 0.2925596754912386,
+        "old_group_upper": 3.173349118199722,
+        "new_group_upper": 1.4038031409192913,
+        "required": 0.000004,
+        "excluded": false,
+        "reference_pairs": 12,
+        "pair_exclusions": 0,
+        "mixed_route_tightened": 12,
+        "mixed_upper_tightened": 12,
+        "mixed_exclusions": 0,
+        "mixed_joint_only": 0
+      },
+      "best_mixed": {
+        "a": "R694",
+        "b": "R701",
+        "roles": [
+          2,
+          1
+        ],
+        "gap": 11.604313139696698,
+        "upper": 11.704297139896697,
+        "threshold": 0.09998400019999999
+      },
+      "reduction_percent_vs_CP209": 93.5402485022353,
+      "reduction_percent_vs_same_method": 36.86958411659991
+    }
+  ],
+  "limits": "Stored fixed-grid rational arithmetic, source reference identities, inherited CP209 bounds and exact support maximization checked. Does not independently reconstruct all coefficient intervals, softmax Taylor enclosures, or selection distances. Per-unit independent support sum checked from stored scalars."
+}

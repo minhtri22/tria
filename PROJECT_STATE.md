@@ -1,5 +1,8 @@
 # TRIA — trạng thái CP194 (2026-12-14)
 
+> **CP210:** exact source algebra, 2110 nominal projection identities, 9 circuits and 448 hidden rows inherited. Common routing support reduces prior route bounds 87.53%, 87.57%, 93.54%; same-method aggregation reduces 49.01%, 48.68%, 36.87%. All 3 group and 36 mixed K1/K2/K3 upper bounds tighten, zero exclusions; three rectangles unresolved, 106 IDs. No LP/model calls/updates/replays/cap/B306 changes. [Report](TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_SHARED_ROUTING_V01_SCIENTIFIC_LINEAGE_VI.md) · [CP210](checkpoints/CP210.json).
+
+
 > **CP209:** external V02 exit 0, 9 inherited circuits, 448 circuit-unit rows, 387 stable Jensen-zero rows, useful nonlinear upper concentrated in 4/32 S227 and 7/32 S349 units; 3180/3401 masks pruned, 50/96 joint-tightened units. All 3 group bounds tightened, zero contradictions, three rectangles unresolved, 104 scientific IDs. No LP/model calls/updates/replays/cap/B306 changes. [Report](TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_HIDDEN_V02_SCIENTIFIC_LINEAGE_VI.md) · [CP209](checkpoints/CP209.json).
 
 

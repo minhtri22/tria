@@ -1,0 +1,121 @@
+{
+  "checkpoint": 210,
+  "parent_checkpoint": 209,
+  "operation": "TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION",
+  "status": "SHARED_ROUTING_SUPPORT_TIGHTENED_JOINT_COMPATIBILITY_UNRESOLVED",
+  "scientific_base": "9949ab85532826c65d468f14d7e1ba084cfea602",
+  "knowledge_ids": 106,
+  "new_ids": [
+    "ACS-K22",
+    "ACS-K23"
+  ],
+  "inherited_ids": 104,
+  "inherited_lineage_blob": "a3aa7f27814c38bd53d30d8f7f205aa3f76d6ab5",
+  "execution": {
+    "route": "CONNECTOR_ANALYSIS_EXACT_SOURCE_ALGEBRA",
+    "remote_scientific_job": false,
+    "user_powershell": false,
+    "source_pins_verified": true
+  },
+  "source_receipt_pins": [
+    {
+      "path": "TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_SHARED_ROUTING_V01.js",
+      "git_blob": "77c6f4ad9c27123d7195cf8721ec00216a381c83",
+      "sha256": "1a126646767eb28e93ab985234b14b1ce651a46b22e2f44fd49e715c0d4d0019",
+      "bytes": 16913
+    },
+    {
+      "path": "diagnostics/TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_SHARED_ROUTING_V01/terminal.json",
+      "git_blob": "c2c3e28b31410c9fb6be38ced2bcd8d9b941efbd",
+      "sha256": "648b10e98cc1281b02b1ad48985b8e930f96718ef706198903ce1aa71fbcb2c3",
+      "bytes": 847737
+    },
+    {
+      "path": "diagnostics/TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_SHARED_ROUTING_V01/arithmetic_self_qa_v01.json",
+      "git_blob": "1a409299eb8fb9b8c8e5dfa0d140692859aac2d9",
+      "bytes": 4410
+    }
+  ],
+  "results": {
+    "S227_CP204": {
+      "U_R": "199/10000",
+      "U_H": "201/10000",
+      "old_route_upper": 2.682397773055272,
+      "same_method_unit_separate_upper": 0.6559065700782761,
+      "shared_route_upper": 0.33445722243501574,
+      "route_reduction_percent_vs_CP209": 87.53140843633842,
+      "route_reduction_percent_vs_same_method": 49.00840490207293,
+      "nonlinear_upper": 1.1037257597502486,
+      "old_group_upper": 2.06052472974048,
+      "new_group_upper": 1.4381829821852643,
+      "required": 0.000005,
+      "mixed_tests": 12,
+      "mixed_tightened": 12,
+      "mixed_contradictions": 0,
+      "verdict": "UNRESOLVED"
+    },
+    "S227_original": {
+      "U_R": "45035994025661/4503599627370496",
+      "U_H": "243/10000",
+      "old_route_upper": 1.3221118999589694,
+      "same_method_unit_separate_upper": 0.3200949498965119,
+      "shared_route_upper": 0.1642726127811189,
+      "route_reduction_percent_vs_CP209": 87.5749841759826,
+      "route_reduction_percent_vs_same_method": 48.68003608484641,
+      "nonlinear_upper": 1.1764701336402015,
+      "old_group_upper": 1.648585710358871,
+      "new_group_upper": 1.3407427464213204,
+      "required": 0.000005,
+      "mixed_tests": 12,
+      "mixed_tightened": 12,
+      "mixed_contradictions": 0,
+      "verdict": "UNRESOLVED"
+    },
+    "S349_CP204": {
+      "U_R": "3/100",
+      "U_H": "3/100",
+      "old_route_upper": 17.20257297533162,
+      "same_method_unit_separate_upper": 1.7602346664094286,
+      "shared_route_upper": 1.1112434654280527,
+      "route_reduction_percent_vs_CP209": 93.5402485022353,
+      "route_reduction_percent_vs_same_method": 36.86958411659991,
+      "nonlinear_upper": 0.2925596754912386,
+      "old_group_upper": 3.173349118199722,
+      "new_group_upper": 1.4038031409192913,
+      "required": 0.000004,
+      "mixed_tests": 12,
+      "mixed_tightened": 12,
+      "mixed_contradictions": 0,
+      "verdict": "UNRESOLVED"
+    }
+  },
+  "nominal_projection_checks": 2110,
+  "distinct_circuits": 9,
+  "hidden_rows_inherited": 448,
+  "shared_row_supports_QA": 300,
+  "covariance_vertices_QA": 4800,
+  "group_checks": 3,
+  "group_contradictions": 0,
+  "K12_reference_pair_tests": 36,
+  "K12_pair_contradictions": 0,
+  "mixed_tests": 36,
+  "mixed_tightened": 36,
+  "mixed_contradictions": 0,
+  "mixed_joint_only_contradictions": 0,
+  "remaining_rectangles_unresolved": 3,
+  "actual_joint_feasibility": "UNRESOLVED",
+  "architecture_capacity": "UNRESOLVED",
+  "full_K12_retention": "NOT_ADJUDICATED",
+  "LP": 0,
+  "model_calls": 0,
+  "updates": 0,
+  "observer_reads": 0,
+  "candidates": 0,
+  "prior_pair_replays": 0,
+  "prior_circuit_replays": 0,
+  "prior_hidden_replays": 0,
+  "actual_cap_changed": false,
+  "architecture_changed": false,
+  "lineage_append_only": true,
+  "next": "TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION"
+}
