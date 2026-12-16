@@ -1,0 +1,76 @@
+{
+  "status": "AUTHOR_SELF_QA_PASS_SCOPED",
+  "parent": 217,
+  "source_sha256": "b02fd44770590b9c14c14bccac0507453c23046de74b9293a51721f6365307ad",
+  "terminal_sha256": "b592c6984a651aa1f9db58ce493c9e2be215c7f0b1a97f16cc56d92d42d78c38",
+  "checks": {
+    "reference_slacks": 192,
+    "mask_groups": 13,
+    "inherited_triangle_weight_sets": 127,
+    "weight_intervals": 384,
+    "orientation_interval_checks": 384,
+    "new_mixed_negative_triangle": 1,
+    "mixed_all_label_slots": 77,
+    "anchor_negative_readout_mixed_slots": 35
+  },
+  "slack_by_label": [
+    {
+      "label": 0,
+      "count": 144,
+      "min_slack_enclosure": [
+        "318435809768405903902",
+        "318436452716745366253"
+      ],
+      "min_ids": [
+        "R734"
+      ],
+      "max_slack_upper": "20677857580704173594147735",
+      "approx_min": 0.0003184358097684059,
+      "approx_max": 20.677857580704174
+    },
+    {
+      "label": 1,
+      "count": 48,
+      "min_slack_enclosure": [
+        "7926304067779245696372541",
+        "7926304068422194024008479"
+      ],
+      "min_ids": [
+        "R617"
+      ],
+      "max_slack_upper": "9186818194607559388600836",
+      "approx_min": 7.926304067779245,
+      "approx_max": 9.186818194607559
+    }
+  ],
+  "reference_only_anchor_bias_shift": {
+    "lower_endpoint_enclosure": [
+      "-7926304068422194024008479",
+      "-7926304067779245696372541"
+    ],
+    "upper_endpoint_enclosure": [
+      "318435809768405903902",
+      "318436452716745366253"
+    ],
+    "meaning": "Only reference-only output bias shift interval at unchanged nonbias anchor; not actual new cap or acquired state."
+  },
+  "new_triangle": {
+    "keys": [
+      "R734",
+      "B42284",
+      "R622"
+    ],
+    "old_weight": [
+      0.22761089660273762,
+      0.2875124594863672
+    ],
+    "quota": 0.011379268743931945,
+    "exact_quota": "11379268743931943663124",
+    "edge_lowers": [
+      0.009998010400266728,
+      0.015203666437806327,
+      0.07887762793089684
+    ]
+  },
+  "limits": "Independent interval reconstruction of inherited weights/slacks, label-signed budget endpoints and new triangle determinants. No re-analysis of old mask census; no exhaustive selection optimality or actual feasibility claim."
+}

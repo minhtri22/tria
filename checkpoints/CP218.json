@@ -1,0 +1,84 @@
+{
+  "checkpoint": 218,
+  "parent_checkpoint": 217,
+  "operation": "TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION",
+  "status": "SIGNED_FUNCTIONAL_COMPENSATION_CONTRACT_AND_OLD_NEW_CURVATURE_QUOTA_CERTIFIED_COMPATIBILITY_UNRESOLVED",
+  "scientific_base": "a7e9f79eef10e862fd41d831b5bc39eeae4b269a",
+  "knowledge_ids": 122,
+  "new_ids": [
+    "ACS-K38",
+    "ACS-K39"
+  ],
+  "inherited_ids": 120,
+  "inherited_lineage_blob": "778c04725dccf007f36c7202a7a5899526cef58e",
+  "execution": {
+    "route": "CONNECTOR_ANALYSIS_EXACT_SOURCE_ALGEBRA",
+    "remote_scientific_job": false,
+    "user_powershell": false,
+    "source_pins_verified": true
+  },
+  "source_receipt_pins": [
+    {
+      "path": "TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_FUNCTIONAL_COMPENSATION_V01.js",
+      "git_blob": "def016e5f4b18d21f8c83414db95633aee5cd5c4",
+      "sha256": "b02fd44770590b9c14c14bccac0507453c23046de74b9293a51721f6365307ad",
+      "bytes": 8894
+    },
+    {
+      "path": "diagnostics/TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_FUNCTIONAL_COMPENSATION_V01/terminal.json",
+      "git_blob": "d8c3f6da2a14919703f777f928aa62c59b6bc46e",
+      "sha256": "b592c6984a651aa1f9db58ce493c9e2be215c7f0b1a97f16cc56d92d42d78c38",
+      "bytes": 251576
+    },
+    {
+      "path": "diagnostics/TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_FUNCTIONAL_COMPENSATION_V01/arithmetic_self_qa_v01.json",
+      "git_blob": "8e6d2993d88588358fa7819253bd34b22847e012",
+      "sha256": "11e4c464bb17787844d55caeb4d30e3fae81252e4622d11c8a8cbb4f6e4b5719",
+      "bytes": 2225
+    }
+  ],
+  "excluded_certificates_preserved": 6,
+  "CP216_envelope_preserved": true,
+  "CP217_signed_curvature_preserved": true,
+  "CP217_reference_coupling_preserved": 79,
+  "S349": {
+    "radius": "1639134224309664982526/1000000000000000000000000",
+    "reference_slacks": 192,
+    "mask_groups": 13,
+    "reference_only_bias_interval": "EXACT_CONDITIONAL_COMMON_BIAS_TEST",
+    "anchor_min_negative_slack_lower": 0.0003184358097684059,
+    "anchor_min_negative_slack_reference": "R734",
+    "anchor_min_positive_slack_lower": 7.926304067779245,
+    "anchor_min_positive_slack_reference": "R617",
+    "inherited_triangle_weight_sets": 127,
+    "mixed_all_reference_slots": 77,
+    "anchor_negative_readout_mixed_slots": 35,
+    "weight_intervals": 384,
+    "orientation_interval_checks": 384,
+    "new_triangle": [
+      "R734",
+      "B42284",
+      "R622"
+    ],
+    "target": "T0_00",
+    "old_reference_mass_approx": [
+      0.22761089660273762,
+      0.2875124594863672
+    ],
+    "strict_net_curvature_quota_lower": "11379268743931943663124/1000000000000000000000000",
+    "compensation_compatibility": "UNRESOLVED"
+  },
+  "S227": "INHERITED_NOT_REOPENED",
+  "larger_routing_geometry": "UNRESOLVED",
+  "full_K12_retention": "NOT_ADJUDICATED",
+  "architecture_capacity": "UNRESOLVED",
+  "LP": 0,
+  "model_calls": 0,
+  "updates": 0,
+  "candidates": 0,
+  "prior_scientific_replays": 0,
+  "actual_cap_changed": false,
+  "architecture_changed": false,
+  "lineage_append_only": true,
+  "next": "TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION"
+}

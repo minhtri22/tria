@@ -1,5 +1,8 @@
 # TRIA — trạng thái CP194 (2026-12-14)
 
+> **CP218:** exact conditional common-bias functional retention interval and signed escape-credit/compensation inequality; 192 reference slacks, 127 inherited triangle weight sets. New S349 R734/B42284/R622 triangle forces net curvature >.011379268743931945 at unchanged CP216 radius; old reference mass ≥.22761089660273762. 122 IDs; actual compensation compatibility unresolved; no mask lock, radius expansion, solver/model calls/updates/replays/cap/B306 changes. [Report](TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_FUNCTIONAL_COMPENSATION_V01_SCIENTIFIC_LINEAGE_VI.md) · [CP218](checkpoints/CP218.json).
+
+
 > **CP217:** S349 inherited robust triangle requires actual negative-readout mixed strict protected-vertex activation, favorable Jensen sum > delta + adverse Jensen sum. 192 q3 references, 6144 sign rows, 79/96 robust same-sign reference containment slots, 23/32 fully covered units, 17 uncertified slots in 9 units. Functional retention distinct from mask retention; compatibility unresolved. CP216 envelope preserved; 120 IDs; no radius expansion, solver/model calls/updates/replays/cap/B306 changes. [Report](TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_REORGANIZATION_COMPATIBILITY_V01_SCIENTIFIC_LINEAGE_VI.md) · [CP217](checkpoints/CP217.json).
 
 
