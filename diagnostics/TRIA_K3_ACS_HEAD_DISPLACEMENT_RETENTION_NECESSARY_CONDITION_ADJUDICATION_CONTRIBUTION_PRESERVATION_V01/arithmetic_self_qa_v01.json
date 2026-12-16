@@ -1,0 +1,154 @@
+{
+  "status": "AUTHOR_SELF_QA_PASS_SCOPED",
+  "parent": 220,
+  "source_sha256": "7b2823cb670ed80dd7502c3afff012a3d62ad5897d5d24edeb939090327d826b",
+  "rows_sha256": "29fc2358f26e6b55ba28bc26737b21ae22e10b6d6afb0c3581ab3b2759bc157d",
+  "terminal_sha256": "ca865d26f128ff75b3eae15b54a11030d9d76a7fe073b8fd45721902aaf46106",
+  "checks": {
+    "source_pins": 6,
+    "anchor_barycentric_weights": 3,
+    "negative_unit_rows": 18,
+    "reference_unit_inequalities": 3456,
+    "active_unit_protected_inequalities": 3120,
+    "inactive_curvature_thresholds": 24,
+    "certified_retention_intervals": 8,
+    "certified_contribution_intervals": 3
+  },
+  "verified": {
+    "active": [
+      1,
+      2,
+      3,
+      9,
+      13,
+      17,
+      19,
+      25,
+      28,
+      29
+    ],
+    "inactive": [
+      6,
+      7,
+      10,
+      20,
+      24,
+      27,
+      30,
+      31
+    ],
+    "refExcluded": [
+      1,
+      2,
+      9,
+      13,
+      17
+    ],
+    "protectedExcluded": [
+      1,
+      2,
+      3,
+      9,
+      13,
+      17,
+      19,
+      25,
+      28,
+      29
+    ],
+    "retention": [
+      6,
+      7,
+      10,
+      20,
+      24,
+      27,
+      30,
+      31
+    ],
+    "contribution": [
+      7,
+      24,
+      31
+    ],
+    "alternative": [
+      7,
+      24
+    ]
+  },
+  "certs": [
+    {
+      "unit": 6,
+      "retention_open_lower": "141728133691466659278362",
+      "retention_closed_upper": "282161962665387322772503",
+      "contribution_open_lower": "141728133691466659278362",
+      "contribution_closed_upper": "0",
+      "contribution_preserved": false,
+      "group_unchanged": true
+    },
+    {
+      "unit": 7,
+      "retention_open_lower": "777022814634648845511232",
+      "retention_closed_upper": "869966349342191145585310",
+      "contribution_open_lower": "777022814634648845511232",
+      "contribution_closed_upper": "869966349342191145585310",
+      "contribution_preserved": true,
+      "group_unchanged": true
+    },
+    {
+      "unit": 10,
+      "retention_open_lower": "135575148893387776828836",
+      "retention_closed_upper": "154098898824527827401274",
+      "contribution_open_lower": "135575148893387776828836",
+      "contribution_closed_upper": "128886412237322787166378",
+      "contribution_preserved": false,
+      "group_unchanged": true
+    },
+    {
+      "unit": 20,
+      "retention_open_lower": "94033292500830644793970",
+      "retention_closed_upper": "101933414750970970530061",
+      "contribution_open_lower": "94033292500830644793970",
+      "contribution_closed_upper": "21442027993224966234465",
+      "contribution_preserved": false,
+      "group_unchanged": true
+    },
+    {
+      "unit": 24,
+      "retention_open_lower": "11481463840970585931939",
+      "retention_closed_upper": "43092059700292545513066",
+      "contribution_open_lower": "11481463840970585931939",
+      "contribution_closed_upper": "43092059700292545513066",
+      "contribution_preserved": true,
+      "group_unchanged": true
+    },
+    {
+      "unit": 27,
+      "retention_open_lower": "442700011696884903319967",
+      "retention_closed_upper": "479678928862978018684717",
+      "contribution_open_lower": "442700011696884903319967",
+      "contribution_closed_upper": "0",
+      "contribution_preserved": false,
+      "group_unchanged": true
+    },
+    {
+      "unit": 30,
+      "retention_open_lower": "145586470343325870697593",
+      "retention_closed_upper": "289995894256424022973259",
+      "contribution_open_lower": "145586470343325870697593",
+      "contribution_closed_upper": "0",
+      "contribution_preserved": false,
+      "group_unchanged": true
+    },
+    {
+      "unit": 31,
+      "retention_open_lower": "20385208090978607882330",
+      "retention_closed_upper": "75351569597383399669581",
+      "contribution_open_lower": "20385208090978607882330",
+      "contribution_closed_upper": "75351569597383399669581",
+      "contribution_preserved": true,
+      "group_unchanged": false
+    }
+  ],
+  "limits": "Independently reconstructs interval endpoints and source membership, not a model execution. Open interval lower strict for C1>delta. Positive-offset family nonincreases each logit, target contribution fixed by upper endpoint; reference signed contributions preserved in the stronger intervals, all protected signs preserved, C2 nondecreasing. No cap feasibility or full acquisition claim."
+}

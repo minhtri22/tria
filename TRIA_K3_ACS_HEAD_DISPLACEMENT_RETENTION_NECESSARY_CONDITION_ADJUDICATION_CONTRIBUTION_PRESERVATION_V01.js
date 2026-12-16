@@ -1,0 +1,42 @@
+// CP221 contribution-preserving analytic curvature intervals.
+function decode64(s){const chars="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/",o=[];let n=0,b=0;for(const ch of s){if(ch==="=")break;const x=chars.indexOf(ch);if(x<0)continue;n=(n<<6)|x;b+=6;if(b>=8){b-=8;o.push((n>>>b)&255)}}return Uint8Array.from(o)}
+function sha256(input){const bytes=typeof input==="string"?Uint8Array.from(input,c=>c.charCodeAt(0)):input;const K=[0x428a2f98,0x71374491,0xb5c0fbcf,0xe9b5dba5,0x3956c25b,0x59f111f1,0x923f82a4,0xab1c5ed5,0xd807aa98,0x12835b01,0x243185be,0x550c7dc3,0x72be5d74,0x80deb1fe,0x9bdc06a7,0xc19bf174,0xe49b69c1,0xefbe4786,0x0fc19dc6,0x240ca1cc,0x2de92c6f,0x4a7484aa,0x5cb0a9dc,0x76f988da,0x983e5152,0xa831c66d,0xb00327c8,0xbf597fc7,0xc6e00bf3,0xd5a79147,0x06ca6351,0x14292967,0x27b70a85,0x2e1b2138,0x4d2c6dfc,0x53380d13,0x650a7354,0x766a0abb,0x81c2c92e,0x92722c85,0xa2bfe8a1,0xa81a664b,0xc24b8b70,0xc76c51a3,0xd192e819,0xd6990624,0xf40e3585,0x106aa070,0x19a4c116,0x1e376c08,0x2748774c,0x34b0bcb5,0x391c0cb3,0x4ed8aa4a,0x5b9cca4f,0x682e6ff3,0x748f82ee,0x78a5636f,0x84c87814,0x8cc70208,0x90befffa,0xa4506ceb,0xbef9a3f7,0xc67178f2],h=[0x6a09e667,0xbb67ae85,0x3c6ef372,0xa54ff53a,0x510e527f,0x9b05688c,0x1f83d9ab,0x5be0cd19];const n=Math.ceil((bytes.length+9)/64)*64,p=new Uint8Array(n);p.set(bytes);p[bytes.length]=128;const dv=new DataView(p.buffer);dv.setUint32(n-8,Math.floor(bytes.length/0x20000000));dv.setUint32(n-4,bytes.length*8);const rr=(x,s)=>(x>>>s)|(x<<(32-s));const w=new Uint32Array(64);for(let i=0;i<n;i+=64){for(let j=0;j<16;j++)w[j]=dv.getUint32(i+4*j);for(let j=16;j<64;j++){let x=w[j-15],y=w[j-2];w[j]=(w[j-16]+(rr(x,7)^rr(x,18)^(x>>>3))+w[j-7]+(rr(y,17)^rr(y,19)^(y>>>10)))>>>0}let [a,b,c,d,e,f,g,z]=h;for(let j=0;j<64;j++){const t1=(z+(rr(e,6)^rr(e,11)^rr(e,25))+((e&f)^(~e&g))+K[j]+w[j])>>>0,t2=((rr(a,2)^rr(a,13)^rr(a,22))+((a&b)^(a&c)^(b&c)))>>>0;z=g;g=f;f=e;e=(d+t1)>>>0;d=c;c=b;b=a;a=(t1+t2)>>>0}for(const [j,v] of [a,b,c,d,e,f,g,z].entries())h[j]=(h[j]+v)>>>0}return h.map(x=>x.toString(16).padStart(8,"0")).join("")}
+
+
+
+
+
+
+
+
+
+
+
+function analyze(raw,pins){
+const Q=10n**24n,D=Q/1000000n,B=BigInt,req=(x,m)=>{if(!x)throw Error(m)},min=(a,b)=>a<b?a:b,max=(a,b)=>a>b?a:b,lo=a=>a.reduce(min),hi=a=>a.reduce(max),fl=(a,b)=>{req(b>0n,"den");return a>=0n?a/b:-((-a+b-1n)/b)},ce=(a,b)=>-fl(-a,b),enc=x=>x.map(B),neg=a=>[-a[1],-a[0]],add=(a,b)=>[a[0]+b[0],a[1]+b[1]],sub=(a,b)=>add(a,neg(b)),sum=a=>a.reduce(add,[0n,0n]),relu=a=>a.map(x=>max(0n,x)),mul=(a,b)=>{const v=a.flatMap(x=>b.map(y=>x*y));return[fl(lo(v),Q),ce(hi(v),Q)]},eq=(a,b)=>a[0]===b[0]&&a[1]===b[1];
+for(const [k,v] of Object.entries(raw))req(sha256(v)===pins[k],"source "+k);
+const A=JSON.parse(raw.cp216),C=JSON.parse(raw.cp217),E=JSON.parse(raw.cp218),U=JSON.parse(raw.cp220units),S=JSON.parse(raw.cp220),QA=JSON.parse(raw.cp220qa);
+req(S.parent_checkpoint===219&&S.inherited_ids===124&&S.excluded_certificates_preserved===6&&S.reference_coupling_preserved===79&&S.radius===C.radius&&S.radius===E.radius&&S.radius===A.geometry.certified_routing_radius&&QA.units_sha256===pins.cp220units,"inheritance");
+const T=A.point_records.T0_00,tri=A.geometry.triangle,refs=Object.values(C.reference_records),group=S.summary.negative_robust_centered;req(group.join(",")==="2,9,31"&&refs.length===192&&U.length===32,"roster");
+const orient=A.geometry.edges.map(e=>enc(e.orientation)),weights=tri.map((k,i)=>{const j=(i+1)%3,v=orient[j],o=sum(orient.filter((_,i)=>i!==j));req(v[0]>0n,"anchor orientation");return[fl(v[0]*Q,v[0]+o[1]),ce(v[1]*Q,v[1]+o[0])]});
+const slack=refs.map(p=>sub(p.label?enc(p.margin):neg(enc(p.margin)),enc(p.floor))),rows=[];
+for(const u of U.filter(u=>u.readout_sign==="negative")){
+ const j=u.unit,c=neg(enc(u.readout)),z=tri.map(k=>enc(A.point_records[k].z[j])),t=enc(T.z[j]),active=t[0]>0n;req(c[0]>0n&&z.every(v=>active?v[0]>0n:v[1]<0n)&& (active||t[1]<0n),"common strict anchor mask");
+ const perRef=refs.map((p,i)=>{const a=enc(p.z[j]),m=slack[i];req(m[0]>=0n,"slack");const signed=mul(c,relu(a)),lossPossible=p.label===0&&signed[1]>m[0],lossCertain=p.label===0&&signed[0]>m[1];return{key:p.key,label:p.label,z:a,slack:m,lossPossible,lossCertain,positive_retention_upper_sufficient:p.label?max(0n,-a[1])+fl(m[0]*Q,c[1]):null,positive_contribution_upper_sufficient:p.label?max(0n,-a[1]):null,negative_decrease_upper_necessary:lossCertain?ce(m[1]*Q,c[0]):null}});
+ if(active){
+   const firstEscape=lo(z.map(v=>v[0]));const limiting=perRef.filter(p=>p.lossCertain).sort((a,b)=>a.negative_decrease_upper_necessary<b.negative_decrease_upper_necessary?-1:a.negative_decrease_upper_necessary>b.negative_decrease_upper_necessary?1:0)[0];
+   const refsLosing=perRef.filter(p=>p.label===0&&p.z[0]>0n).length;
+   const protectedLimits=Object.entries(A.point_records).filter(([k,p])=>p.kind==="protected").map(([k,p])=>{const a=enc(p.z[j]),m=neg(enc(p.margin));return {key:k,z:a,slack:m,loss_certain:mul(c,relu(a))[0]>m[1],upper:ce(m[1]*Q,c[0])}}).filter(x=>x.loss_certain).sort((a,b)=>a.upper<b.upper?-1:a.upper>b.upper?1:0);
+   const p=protectedLimits[0],targetGainUpper=mul(c,relu(t))[1],targetDeficit=D-B(T.margin[1]);
+   rows.push({unit:j,class:"ACTIVE",c,z,t,first_escape_lower:firstEscape,negative_reference_contribution_loss_count_if_decrease:refsLosing,reference_limiting:limiting||null,reference_only_mixing_excluded:!!limiting&&limiting.negative_decrease_upper_necessary<=firstEscape,protected_limiting:p||null,protected_only_mixing_excluded:!!p&&p.upper<=firstEscape,maximum_target_gain_upper:targetGainUpper,target_deficit_lower:targetDeficit,target_gain_alone_insufficient:targetGainUpper<targetDeficit,perRef});
+ }else{
+   const lowerCandidates=z.map((v,i)=>({key:tri[i],lower:-v[0]+ce(D*Q*Q,c[0]*weights[i][0]),weight:weights[i]})).sort((a,b)=>a.lower<b.lower?-1:a.lower>b.lower?1:0),best=lowerCandidates[0];
+   const positive=perRef.filter(x=>x.label===1),retcap=lo(positive.map(p=>p.positive_retention_upper_sufficient)),concap=lo(positive.map(p=>p.positive_contribution_upper_sufficient)),targetcap=-t[1],upper=min(retcap,targetcap),conupper=min(concap,targetcap);
+   rows.push({unit:j,class:"INACTIVE",c,z,t,lowerCandidates,selected_vertex:best.key,curvature_offset_lower:best.lower,target_inactive_upper:targetcap,positive_retention_upper:retcap,positive_contribution_upper:concap,retention_interval:[best.lower,upper],retention_interval_nonempty:best.lower<upper,contribution_interval:[best.lower,conupper],contribution_interval_nonempty:best.lower<conupper,group_unchanged:j!==31,perRef});
+ }
+}
+const active=rows.filter(x=>x.class==="ACTIVE"),inactive=rows.filter(x=>x.class==="INACTIVE");
+req(active.length+inactive.length===18,"units");
+return {operation:"TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION",parent_checkpoint:220,inherited_ids:126,pins,grid:String(Q),domain:"FIXED_S349_ANCHOR_ROUTING_SUBCASE",radius_preserved:S.radius,excluded_certificates_preserved:6,reference_coupling_preserved:79,tri,weights,target:T.margin,rows,summary:{active_units:active.map(x=>x.unit),inactive_units:inactive.map(x=>x.unit),active_reference_excluded:active.filter(x=>x.reference_only_mixing_excluded).map(x=>x.unit),active_protected_excluded:active.filter(x=>x.protected_only_mixing_excluded).map(x=>x.unit),inactive_retention_intervals:inactive.filter(x=>x.retention_interval_nonempty).map(x=>x.unit),inactive_contribution_intervals:inactive.filter(x=>x.contribution_interval_nonempty).map(x=>x.unit),alternative_contribution_intervals:inactive.filter(x=>x.contribution_interval_nonempty&&x.unit!==31).map(x=>x.unit),target_unchanged_in_certified_intervals:true,acquisition:"UNRESOLVED"},LP:0,model_calls:0,updates:0,candidates:0,prior_scientific_replays:0,actual_cap_changed:false,architecture_changed:false,limits:"Analytic restricted family at exact fixed routing: a symbolic common additive q3 preactivation offset of one unit with all other contributions, output bias, gradients and readouts fixed. No selected offset, parameter candidate, model forward or proposed update. For active units necessary bounds, for inactive units sufficient open intervals for C1>delta, all finite q3 reference floors and all inherited strict protected margins, target unchanged, C2 nondecreasing. Intervals not asserted within actual caps, not full acquisition or full domain. No exclusion outside restricted family. Missing interval is not impossibility. Other q values and S227 unresolved."}
+}
+if(typeof module!=='undefined')module.exports={analyze,sha256};

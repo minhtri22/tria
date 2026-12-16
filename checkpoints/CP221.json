@@ -1,0 +1,126 @@
+{
+  "checkpoint": 221,
+  "parent_checkpoint": 220,
+  "operation": "TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION",
+  "status": "CONTRIBUTION_PRESERVING_CURVATURE_CERTIFIED_ABSOLUTE_ACQUISITION_UNRESOLVED",
+  "scientific_base": "a9022c28310a9c7dc8cb3e973a4a8bf270ed99bd",
+  "knowledge_ids": 128,
+  "new_ids": [
+    "ACS-K44",
+    "ACS-K45"
+  ],
+  "inherited_ids": 126,
+  "inherited_lineage_blob": "84f3996acb0047f2f00c4f9cf74f7ea67319ae4d",
+  "execution": {
+    "route": "CONNECTOR_ANALYSIS_EXACT_SOURCE_ALGEBRA",
+    "remote_scientific_job": false,
+    "user_powershell": false,
+    "source_pins_verified": true
+  },
+  "source_receipt_pins": [
+    {
+      "path": "TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_CONTRIBUTION_PRESERVATION_V01.js",
+      "git_blob": "88f20d2b9299d981f4d34bc13dccb91aecd0a4bc",
+      "sha256": "7b2823cb670ed80dd7502c3afff012a3d62ad5897d5d24edeb939090327d826b",
+      "bytes": 8511
+    },
+    {
+      "path": "diagnostics/TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_CONTRIBUTION_PRESERVATION_V01/unit_inequalities.json",
+      "git_blob": "42ba407b24f7d8f0e32df99dc69090d3ed244698",
+      "sha256": "29fc2358f26e6b55ba28bc26737b21ae22e10b6d6afb0c3581ab3b2759bc157d",
+      "bytes": 1170904
+    },
+    {
+      "path": "diagnostics/TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_CONTRIBUTION_PRESERVATION_V01/terminal.json",
+      "git_blob": "305ce5e6d6298e75955814c99e0936353cbc0e23",
+      "sha256": "ca865d26f128ff75b3eae15b54a11030d9d76a7fe073b8fd45721902aaf46106",
+      "bytes": 2290
+    },
+    {
+      "path": "diagnostics/TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_CONTRIBUTION_PRESERVATION_V01/arithmetic_self_qa_v01.json",
+      "git_blob": "1f7525260997db6afaa371af16ab2dba476e0214",
+      "sha256": "968d2a8f9e62712cb5940a2d145f60df8aabcf47546a25752754fbf579571cc6",
+      "bytes": 4365
+    }
+  ],
+  "excluded_certificates_preserved": 6,
+  "CP216_envelope_preserved": true,
+  "CP217_reference_coupling_preserved": 79,
+  "CP218_compensation_preserved": true,
+  "CP219_geometric_alignment_preserved": true,
+  "CP220_anchor_budgets_preserved": true,
+  "S349": {
+    "scope": "FIXED_ANCHOR_ROUTING_SYMBOLIC_SINGLE_UNIT_OFFSET_SUBCASE",
+    "radius_preserved": "1639134224309664982526/1000000000000000000000000",
+    "compatible_group": [
+      2,
+      9,
+      31
+    ],
+    "active_units_excluded_by_protected": [
+      1,
+      2,
+      3,
+      9,
+      13,
+      17,
+      19,
+      25,
+      28,
+      29
+    ],
+    "active_units_excluded_by_reference": [
+      1,
+      2,
+      9,
+      13,
+      17
+    ],
+    "inactive_units_with_retention_intervals": [
+      6,
+      7,
+      10,
+      20,
+      24,
+      27,
+      30,
+      31
+    ],
+    "all_signed_reference_contributions_nondecreasing_intervals": [
+      7,
+      24,
+      31
+    ],
+    "alternative_units_group_unchanged": [
+      7,
+      24
+    ],
+    "reference_inequalities": 3456,
+    "protected_inequalities": 3120,
+    "curvature_thresholds": 24,
+    "reference_floor_scope": 192,
+    "protected_scope": 312,
+    "C1_strict_quota": "CERTIFIED_CONDITIONAL",
+    "C2": "NONDECREASING_CONDITIONAL",
+    "target_margin_unchanged": true,
+    "target_anchor_interval_approx": [
+      -0.31217110246871593,
+      -0.3121711019839327
+    ],
+    "actual_cap_admissibility": "NOT_ADJUDICATED",
+    "absolute_acquisition": "UNRESOLVED",
+    "native_realizability": "UNRESOLVED"
+  },
+  "S227": "INHERITED_NOT_REOPENED",
+  "full_K12_retention": "NOT_ADJUDICATED",
+  "architecture_capacity": "UNRESOLVED",
+  "LP": 0,
+  "model_calls": 0,
+  "updates": 0,
+  "candidates": 0,
+  "prior_scientific_replays": 0,
+  "actual_cap_changed": false,
+  "architecture_changed": false,
+  "lineage_append_only": true,
+  "next": "TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION"
+}

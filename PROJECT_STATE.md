@@ -1,5 +1,8 @@
 # TRIA — trạng thái CP194 (2026-12-14)
 
+> **CP221:** fixed-routing symbolic single-unit offset analysis, all ten active negative units excluded by protected constraints; eight inactive units admit C1>delta with finite retention and target unchanged. Units 7/24/31 preserve all signed reference contributions; 7/24 leave compatible group unchanged. C2 nondecreasing. Absolute acquisition and actual cap admissibility unresolved. 128 IDs; no candidate/solver/model call/update/radius search/cap/B306 change. [Report](TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_CONTRIBUTION_PRESERVATION_V01_SCIENTIFIC_LINEAGE_VI.md) · [CP221](checkpoints/CP221.json).
+
+
 > **CP220:** actual S349 B_-≈85.17315, B_+≈144.30648; C1 anchor exactly zero despite abundant mass; no anchor-negative direction in (+,−) orthant; abstract centered compatibility of units 2/9/31. Conditional algebraic group removal deficit at 48 references, largest R734; native compensation not proven. 126 IDs; no new directions/triangles/radii/LP/model calls/updates/candidates/replays/cap/B306 changes. [Report](TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_NATIVE_DIRECTIONAL_REALIZABILITY_V01_SCIENTIFIC_LINEAGE_VI.md) · [CP220](checkpoints/CP220.json).
 
 
