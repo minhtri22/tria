@@ -1,5 +1,8 @@
 # TRIA — trạng thái CP194 (2026-12-14)
 
+> **CP207:** 180 joint necessary combinations, 128 tightened vs summed independent bounds, 143 affine tightenings vs shared-readout; one new actual K3 rectangle excluded (S349 fixed R, H≤.0714), two independently sufficient strict witnesses. Seven excluded K3-only combinations, zero joint-only or mixed K3/K1/K2 contradictions. Three adjacent rectangles unresolved; 100 scientific IDs. B306 unchanged, no LP/model calls/updates/observer/cap changes. [Report](TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_JOINT_V01_SCIENTIFIC_LINEAGE_VI.md) · [CP207](checkpoints/CP207.json).
+
+
 > **CP206:** two additional anisotropic exclusion rectangles: S227 fixed routing U_H<=.0507; S349 original routing cap U_H<=.0380. Actual K3 strict witness contradiction. 384 same-role K1/K2 necessary point pair checks plus 6 tightened checks, zero K1/K2 contradiction; joint feasibility remains UNRESOLVED. 98 scientific IDs, no model calls, LP, updates, observer, architecture or cap changes. [Report](TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_V01_SCIENTIFIC_LINEAGE_VI.md) · [CP206](checkpoints/CP206.json).
 
 

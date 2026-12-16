@@ -1,0 +1,255 @@
+{
+  "parent": 206,
+  "operation": "TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION",
+  "status": "AUTHOR_SELF_QA_PASS_SCOPED",
+  "source_pin": "3721351673b217305b3f94a7ea27b602655037a7270590e7c3ebec6c7e1d6c52",
+  "terminal_pin": "29abc659073e84797db44dee909b4fa3034750551968cd974a291942d4305cdc",
+  "terminal_bytes": 303973,
+  "readback_parts": 3,
+  "exact_bigint_checks": {
+    "pair_verdicts": 48,
+    "joint_coefficients_thresholds_minima_and_verdicts": 180,
+    "rectangles": 4
+  },
+  "rows": [
+    {
+      "seed": "227",
+      "name": "CP204",
+      "U_R": "199/10000",
+      "U_H": "201/10000",
+      "summary": {
+        "combinations": 45,
+        "excluded": 0,
+        "joint_only": 0,
+        "joint_strict_improvement": 23,
+        "pair_excluded": [],
+        "shared_affine_improvement": 29
+      },
+      "bykind": {
+        "K3_joint": {
+          "tests": 9,
+          "excluded": 0,
+          "improved": 0
+        },
+        "K3_all": {
+          "tests": 1,
+          "excluded": 0,
+          "improved": 0
+        },
+        "K3_K12_three": {
+          "tests": 16,
+          "excluded": 0,
+          "improved": 9
+        },
+        "K3_all_K12": {
+          "tests": 16,
+          "excluded": 0,
+          "improved": 12
+        },
+        "K3_K12_all_q": {
+          "tests": 3,
+          "excluded": 0,
+          "improved": 2
+        }
+      },
+      "excluded_pairs": [],
+      "best": {
+        "K0": "1",
+        "K1": "1/4"
+      }
+    },
+    {
+      "seed": "227",
+      "name": "original",
+      "U_R": "45035994025661/4503599627370496",
+      "U_H": "243/10000",
+      "summary": {
+        "combinations": 45,
+        "excluded": 0,
+        "joint_only": 0,
+        "joint_strict_improvement": 34,
+        "pair_excluded": [],
+        "shared_affine_improvement": 31
+      },
+      "bykind": {
+        "K3_joint": {
+          "tests": 9,
+          "excluded": 0,
+          "improved": 0
+        },
+        "K3_all": {
+          "tests": 1,
+          "excluded": 0,
+          "improved": 0
+        },
+        "K3_K12_three": {
+          "tests": 16,
+          "excluded": 0,
+          "improved": 15
+        },
+        "K3_all_K12": {
+          "tests": 16,
+          "excluded": 0,
+          "improved": 16
+        },
+        "K3_K12_all_q": {
+          "tests": 3,
+          "excluded": 0,
+          "improved": 3
+        }
+      },
+      "excluded_pairs": [],
+      "best": {
+        "K0": "1",
+        "K8": "1/4"
+      }
+    },
+    {
+      "seed": "349",
+      "name": "CP204",
+      "U_R": "3/100",
+      "U_H": "3/100",
+      "summary": {
+        "combinations": 45,
+        "excluded": 0,
+        "joint_only": 0,
+        "joint_strict_improvement": 26,
+        "pair_excluded": [],
+        "shared_affine_improvement": 38
+      },
+      "bykind": {
+        "K3_joint": {
+          "tests": 9,
+          "excluded": 0,
+          "improved": 0
+        },
+        "K3_all": {
+          "tests": 1,
+          "excluded": 0,
+          "improved": 0
+        },
+        "K3_K12_three": {
+          "tests": 16,
+          "excluded": 0,
+          "improved": 10
+        },
+        "K3_all_K12": {
+          "tests": 16,
+          "excluded": 0,
+          "improved": 13
+        },
+        "K3_K12_all_q": {
+          "tests": 3,
+          "excluded": 0,
+          "improved": 3
+        }
+      },
+      "excluded_pairs": [],
+      "best": {
+        "K0": "1",
+        "K1": "1/4"
+      }
+    },
+    {
+      "seed": "349",
+      "name": "fixed",
+      "U_R": "0",
+      "U_H": "357/5000",
+      "summary": {
+        "combinations": 45,
+        "excluded": 7,
+        "joint_only": 0,
+        "joint_strict_improvement": 45,
+        "pair_excluded": [
+          "K4",
+          "K8"
+        ],
+        "shared_affine_improvement": 45
+      },
+      "bykind": {
+        "K3_joint": {
+          "tests": 9,
+          "excluded": 6,
+          "improved": 9
+        },
+        "K3_all": {
+          "tests": 1,
+          "excluded": 1,
+          "improved": 1
+        },
+        "K3_K12_three": {
+          "tests": 16,
+          "excluded": 0,
+          "improved": 16
+        },
+        "K3_all_K12": {
+          "tests": 16,
+          "excluded": 0,
+          "improved": 16
+        },
+        "K3_K12_all_q": {
+          "tests": 3,
+          "excluded": 0,
+          "improved": 3
+        }
+      },
+      "excluded_pairs": [
+        {
+          "key": "K4",
+          "source": {
+            "anchor_upper": "-46820483991917982520305038515302073959821664908591663062933471391416252732691368580440998891105501876971349770487771853588721/22955361566034092512828638672658928469437022069164733696055480993513914680292586170767139080757040396828251878378700800000000000",
+            "key": [
+              3,
+              3,
+              0,
+              1,
+              3
+            ],
+            "kind": "strict_CP202_top",
+            "row": 45096,
+            "top_index": 4,
+            "x": [
+              "1697857059518677/2251799813685248",
+              "33175316295062022553/36893488147419103232",
+              "223788357717067729838053440710002636924411307294807837523435376025309/1256535660566582098270899362929528122807522347694502513062148166385664",
+              "624874448297656363/1152921504606846976"
+            ]
+          },
+          "upper": "-528773190946588975767472412771/22517998136852480000000000000000",
+          "upper_float": -0.0234822468557367,
+          "required": "1/1000000"
+        },
+        {
+          "key": "K8",
+          "source": {
+            "anchor_upper": "-268659872212948206450764591512639446775557014785817896132270431017382348170584769348300332388147845211794130909971312438789773/253460081430654335806741374320568503753633937898134391098737397990925762697939589006690813965626029727157723817469542400000000000",
+            "key": [
+              3,
+              1,
+              0,
+              1,
+              3
+            ],
+            "kind": "strict_CP202_top",
+            "row": 41698,
+            "top_index": 8,
+            "x": [
+              "1751900255047123/2251799813685248",
+              "652544564408220715/1152921504606846976",
+              "3602879701896397/36028797018963968",
+              "7877528376340110727844850539745569861182989440262545195118831929530039/13873954018610117364348516157061329947093141267728607947923931311112192"
+            ]
+          },
+          "upper": "-616243664463090191312666683343/9007199254740992000000000000000",
+          "upper_float": -0.06841679050663022,
+          "required": "1/1000000"
+        }
+      ],
+      "best": {
+        "K0": "1",
+        "K8": "4"
+      }
+    }
+  ],
+  "limits": "Readback tool SHA and byte counts; exact rational recomputation of stored combinations, not independent regeneration of all affine interval/zonotope enclosures."
+}
