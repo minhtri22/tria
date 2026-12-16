@@ -531,3 +531,15 @@ Nguồn: [TRIA_K3_ACS_ANISOTROPIC_DISPLACEMENT_NECESSARY_CONDITION_ADJUDICATION_
 
   > ACS-K13 — FAIL_SCOPED: Exact anisotropic coupled-margin bounds on the fixed CP202 strict witnesses prove six rectangular exclusion regions even after relaxing L1. For S227, U_H must exceed .0506 with routing fixed, .0242 with routing bounded by original exact cap (~.01), and .0200 with U_R<=.0199. For S349, corresponding necessary lower bounds are .0713, .0379, .0299 with last U_R<=.0300. Routing-only updates under each tested routing radius also excluded. The adjacent grid radii not excluded by these upper bounds are not feasible witnesses. All CP204 routing/representation certificates inherit in R by subset; its functional certificates do not extend automatically to the larger head boxes. No proof that routing changes are necessary, that head-only acquisition is possible, or that larger radii preserve K1/K2/K3 jointly.
 
+
+## ACS-K14 – ACS-K15
+
+Nguồn: [TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_V01_SCIENTIFIC_LINEAGE_VI.md](TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_V01_SCIENTIFIC_LINEAGE_VI.md) · tích lũy 98/98.
+
+- **[ACS-K14](TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_V01_SCIENTIFIC_LINEAGE_VI.md)**
+
+  > ACS-K14 — FAIL_SCOPED: Exact rational endpoint necessary bounds on the sealed CP202 strict K3 witness pair extend two of CP205's anisotropic exclusion rectangles to their previously non-excluded adjacent grid points. S227 fixed routing with U_H<=0.0507: shared-affine ReLU pair zonotope upper -0.0006046175610302389; S349 with U_R<=720575939834989/72057594037927936 and U_H<=0.0380: dominant-mass refined coupled direct upper -0.07897179690763696. Both upper bounds lie below the strict necessary target/protected difference >1e-6, even without L1. Proof is on the actual real-arithmetic softmax/ReLU function, not a sufficient update envelope. Four other tested adjacent rectangles are not excluded by these bounds. No unrestricted architecture incapacity, mandatory routing change, or universal larger-head conflict established.
+
+- **[ACS-K15](TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_V01_SCIENTIFIC_LINEAGE_VI.md)**
+
+  > ACS-K15 — UNRESOLVED: Across six CP205 adjacent analysis rectangles, 384 exact source-defined same-role K1/K2 reference-point necessary pair tests (64 per rectangle, all four q; negative reference versus locked positive K3 target and positive reference versus locked strict negative K3 witness) and six tightened zonotope tests on the smallest direct upper-minus-threshold pair yield zero K1/K2 contradictions. Native margin G and strict/weak comparisons applied; output bias cancels, q coefficients cancel only for equal q. This does not establish joint K1/K2/K3 retention or show that K1/K2 is the binding cause of the two K3 exclusions. Cross-role pairs, remaining K3 regions, full-domain function floors and multi-witness joint support remain outside this focused adjudication; no observer reads or updates.

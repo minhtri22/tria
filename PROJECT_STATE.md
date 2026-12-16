@@ -1,5 +1,8 @@
 # TRIA — trạng thái CP194 (2026-12-14)
 
+> **CP206:** two additional anisotropic exclusion rectangles: S227 fixed routing U_H<=.0507; S349 original routing cap U_H<=.0380. Actual K3 strict witness contradiction. 384 same-role K1/K2 necessary point pair checks plus 6 tightened checks, zero K1/K2 contradiction; joint feasibility remains UNRESOLVED. 98 scientific IDs, no model calls, LP, updates, observer, architecture or cap changes. [Report](TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_V01_SCIENTIFIC_LINEAGE_VI.md) · [CP206](checkpoints/CP206.json).
+
+
 > **CP205:** anisotropic necessary exclusions certified; fixed routing requires head radius >.0506/.0713, original routing cap requires >.0242/.0379. Joint actual feasibility unresolved. 96 IDs; zero LP, cap changes or updates. [Report](TRIA_K3_ACS_ANISOTROPIC_DISPLACEMENT_NECESSARY_CONDITION_ADJUDICATION_V01_SCIENTIFIC_LINEAGE_VI.md) · [CP205](checkpoints/CP205.json).
 
 
