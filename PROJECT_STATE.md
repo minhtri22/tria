@@ -1,5 +1,8 @@
 # TRIA — trạng thái CP194 (2026-12-14)
 
+> **CP209:** external V02 exit 0, 9 inherited circuits, 448 circuit-unit rows, 387 stable Jensen-zero rows, useful nonlinear upper concentrated in 4/32 S227 and 7/32 S349 units; 3180/3401 masks pruned, 50/96 joint-tightened units. All 3 group bounds tightened, zero contradictions, three rectangles unresolved, 104 scientific IDs. No LP/model calls/updates/replays/cap/B306 changes. [Report](TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_HIDDEN_V02_SCIENTIFIC_LINEAGE_VI.md) · [CP209](checkpoints/CP209.json).
+
+
 > **CP208:** 607/607 strict negative source regions represented, all 64 target corners and 384 q3 reference points, 256 convex hull queries, 9 distinct nominal barycentric K3 circuits. 576 pair and 14 Jensen circuit evaluations, all 14 joint bounds tightened, zero contradictions; three rectangles unresolved, 102 scientific IDs. No LP/model calls/updates/observer/actual cap or B306 changes. [Report](TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_CIRCUIT_V01_SCIENTIFIC_LINEAGE_VI.md) · [CP208](checkpoints/CP208.json).
 
 

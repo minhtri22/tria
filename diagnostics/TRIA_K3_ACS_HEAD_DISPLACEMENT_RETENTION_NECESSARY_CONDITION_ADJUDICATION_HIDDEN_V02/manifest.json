@@ -1,0 +1,26 @@
+{
+  "parent": 208,
+  "operation": "TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION",
+  "members": [
+    {
+      "path": "TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_HIDDEN_V02.py",
+      "git_blob": "6843047f1a28d125a03fd179e2e3c84852653f6d",
+      "sha256": "994a0e69cfa8316e7bb3e73a3117e360bb6abbe2b9e3f2122676ba9613cf8dc1",
+      "bytes": 18503
+    },
+    {
+      "path": "diagnostics/TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_HIDDEN_V02/terminal.json",
+      "git_blob": "6956c7bd99ae53c0da80b60979fef253c977aff4",
+      "sha256": "5be24c7e31f2530137d32cb47a6261a48b8803f11e29e25699d808f2ef8f68b6",
+      "bytes": 548080
+    },
+    {
+      "path": "diagnostics/TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_HIDDEN_V02/arithmetic_self_qa_v01.json",
+      "git_blob": "3ddb4770b0dba3d85bee470af15e898c46949753",
+      "bytes": 36400
+    }
+  ],
+  "execution": "USER_EXTERNAL_POWERSHELL",
+  "exit_code": 0,
+  "terminal_readback": true
+}
