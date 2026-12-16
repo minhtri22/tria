@@ -1,5 +1,8 @@
 # TRIA — trạng thái CP194 (2026-12-14)
 
+> **CP208:** 607/607 strict negative source regions represented, all 64 target corners and 384 q3 reference points, 256 convex hull queries, 9 distinct nominal barycentric K3 circuits. 576 pair and 14 Jensen circuit evaluations, all 14 joint bounds tightened, zero contradictions; three rectangles unresolved, 102 scientific IDs. No LP/model calls/updates/observer/actual cap or B306 changes. [Report](TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_CIRCUIT_V01_SCIENTIFIC_LINEAGE_VI.md) · [CP208](checkpoints/CP208.json).
+
+
 > **CP207:** 180 joint necessary combinations, 128 tightened vs summed independent bounds, 143 affine tightenings vs shared-readout; one new actual K3 rectangle excluded (S349 fixed R, H≤.0714), two independently sufficient strict witnesses. Seven excluded K3-only combinations, zero joint-only or mixed K3/K1/K2 contradictions. Three adjacent rectangles unresolved; 100 scientific IDs. B306 unchanged, no LP/model calls/updates/observer/cap changes. [Report](TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_JOINT_V01_SCIENTIFIC_LINEAGE_VI.md) · [CP207](checkpoints/CP207.json).
 
 

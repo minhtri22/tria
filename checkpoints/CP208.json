@@ -1,0 +1,118 @@
+{
+  "checkpoint": 208,
+  "parent_checkpoint": 207,
+  "operation": "TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION",
+  "status": "SOURCE_EXPANDED_CONVEX_CIRCUITS_ESTABLISHED_JOINT_COMPATIBILITY_UNRESOLVED",
+  "scientific_base": "80b89325afb505082420de91ea1a46b439b7dd87",
+  "knowledge_ids": 102,
+  "new_ids": [
+    "ACS-K18",
+    "ACS-K19"
+  ],
+  "inherited_ids": 100,
+  "inherited_lineage_blob": "ba041e04a1d39bdfc57acc8087ea809ce3fce5d8",
+  "technical_preflight_event": 7276,
+  "main_event": 7282,
+  "source_receipt_pins": [
+    {
+      "path": "TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_CIRCUIT_V02.py",
+      "git_blob": "f88b0295cbf474436f999d23f66924453a1acb30",
+      "sha256": "22f32aa6c18d206efb7bf8ea96c2278f12dcfc7007f9e1259fad49b7c030e9e2",
+      "bytes": 14238
+    },
+    {
+      "path": "diagnostics/TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_CIRCUIT_V01/terminal.json",
+      "git_blob": "765f5a55ec91b8a9582e2c2a2dfcdd145a9e0cb2",
+      "sha256": "259d29717ac6cd27461505be354884110778006263283fbd06d0bb7ee3c703fe",
+      "bytes": 1433580
+    },
+    {
+      "path": "diagnostics/TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_CIRCUIT_V01/arithmetic_self_qa_v01.json",
+      "git_blob": "71208f2c14d4916603763c0cb5beff70d992d320"
+    }
+  ],
+  "source_coverage": {
+    "S227": {
+      "regions": 295,
+      "whole": 235,
+      "partial": 60,
+      "strict_protected": 295,
+      "target_corners": 32,
+      "q3_references": 192,
+      "hull_queries": 128,
+      "distinct_circuits": 5
+    },
+    "S349": {
+      "regions": 312,
+      "whole": 228,
+      "partial": 84,
+      "strict_protected": 312,
+      "target_corners": 32,
+      "q3_references": 192,
+      "hull_queries": 128,
+      "distinct_circuits": 4
+    },
+    "total_points": 1055,
+    "skipped_regions": 0
+  },
+  "results": {
+    "S227_original": {
+      "U_R": "45035994025661/4503599627370496",
+      "U_H": "243/10000",
+      "pairs": 192,
+      "circuits": 5,
+      "jensen_improved": 5,
+      "pair_excluded": 0,
+      "circuit_excluded": 0,
+      "best_pair_upper": 0.0655619070000884,
+      "best_circuit_gap": 0.27803689431526185,
+      "verdict": "UNRESOLVED"
+    },
+    "S227_CP204": {
+      "U_R": "199/10000",
+      "U_H": "201/10000",
+      "pairs": 192,
+      "circuits": 5,
+      "jensen_improved": 5,
+      "pair_excluded": 0,
+      "circuit_excluded": 0,
+      "best_pair_upper": 0.16878384820723083,
+      "best_circuit_gap": 0.369035978107401,
+      "verdict": "UNRESOLVED"
+    },
+    "S349_CP204": {
+      "U_R": "3/100",
+      "U_H": "3/100",
+      "pairs": 192,
+      "circuits": 4,
+      "jensen_improved": 4,
+      "pair_excluded": 0,
+      "circuit_excluded": 0,
+      "best_pair_upper": 0.23021699363539327,
+      "best_circuit_gap": 0.7569549744140729,
+      "verdict": "UNRESOLVED"
+    }
+  },
+  "hull_queries": 256,
+  "distinct_circuits": 9,
+  "circuit_evaluations": 14,
+  "jensen_improved": 14,
+  "pair_checks": 576,
+  "pair_contradictions": 0,
+  "circuit_contradictions": 0,
+  "joint_only_contradictions": 0,
+  "mixed_selected_circuits": 0,
+  "new_excluded_rectangles": 0,
+  "remaining_rectangles_unresolved": 3,
+  "actual_joint_feasibility": "UNRESOLVED",
+  "LP": 0,
+  "model_calls": 0,
+  "updates": 0,
+  "observer_reads": 0,
+  "candidates": 0,
+  "actual_cap_changed": false,
+  "architecture_changed": false,
+  "raw_CP198_external_replica": false,
+  "lineage_append_only": true,
+  "next": "TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION"
+}

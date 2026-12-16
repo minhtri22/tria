@@ -1,0 +1,24 @@
+{
+  "parent": 207,
+  "operation": "TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION",
+  "members": [
+    {
+      "path": "TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_CIRCUIT_V02.py",
+      "git_blob": "f88b0295cbf474436f999d23f66924453a1acb30",
+      "sha256": "22f32aa6c18d206efb7bf8ea96c2278f12dcfc7007f9e1259fad49b7c030e9e2",
+      "bytes": 14238
+    },
+    {
+      "path": "diagnostics/TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_CIRCUIT_V01/terminal.json",
+      "git_blob": "765f5a55ec91b8a9582e2c2a2dfcdd145a9e0cb2",
+      "sha256": "259d29717ac6cd27461505be354884110778006263283fbd06d0bb7ee3c703fe",
+      "bytes": 1433580
+    },
+    {
+      "path": "diagnostics/TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_CIRCUIT_V01/arithmetic_self_qa_v01.json",
+      "git_blob": "71208f2c14d4916603763c0cb5beff70d992d320"
+    }
+  ],
+  "terminal_event": 7282,
+  "terminal_readback": true
+}

@@ -1,0 +1,55 @@
+{
+  "operation": "TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION",
+  "parent": 207,
+  "status": "AUTHOR_SELF_QA_PASS_SCOPED",
+  "source_sha256": "22f32aa6c18d206efb7bf8ea96c2278f12dcfc7007f9e1259fad49b7c030e9e2",
+  "terminal_sha256": "259d29717ac6cd27461505be354884110778006263283fbd06d0bb7ee3c703fe",
+  "terminal_bytes": 1433580,
+  "witnesses": 1055,
+  "strict_anchor_checks": 607,
+  "pair_threshold_verdict_checks": 576,
+  "circuit_identity_threshold_minimum_verdict_checks": 14,
+  "barycentric_checks": 14,
+  "rows": [
+    {
+      "seed": "227",
+      "name": "CP204",
+      "summary": {
+        "circuit_excluded": 0,
+        "circuits": 5,
+        "jensen_improved": 5,
+        "joint_improved": 5,
+        "joint_only": 0,
+        "pair_excluded": 0,
+        "pairs": 192
+      }
+    },
+    {
+      "seed": "227",
+      "name": "original",
+      "summary": {
+        "circuit_excluded": 0,
+        "circuits": 5,
+        "jensen_improved": 5,
+        "joint_improved": 5,
+        "joint_only": 0,
+        "pair_excluded": 0,
+        "pairs": 192
+      }
+    },
+    {
+      "seed": "349",
+      "name": "CP204",
+      "summary": {
+        "circuit_excluded": 0,
+        "circuits": 4,
+        "jensen_improved": 4,
+        "joint_improved": 4,
+        "joint_only": 0,
+        "pair_excluded": 0,
+        "pairs": 192
+      }
+    }
+  ],
+  "limits": "Exact rational stored arithmetic and source sign checks; no independent interval reconstruction."
+}
