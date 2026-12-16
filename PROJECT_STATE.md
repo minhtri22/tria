@@ -1,5 +1,8 @@
 # TRIA — trạng thái CP194 (2026-12-14)
 
+> **CP219:** shared normalized negative-readout geometric hinge (1,−1), target-centered offset, coattains 5/5 exact nominal maxima of two inherited curvature circuits and R617/R734 contrast; robust positive component lowers .02683014/.09383017/.79792464. Necessary actual negative gradient budget >.06968676 and shared signed budget inequality; native realization and full compensation unresolved. 124 IDs; no new triangles/radii/mask lock/solver/model calls/updates/replays/cap/B306 changes. [Report](TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_SHARED_CURVATURE_BUDGET_V01_SCIENTIFIC_LINEAGE_VI.md) · [CP219](checkpoints/CP219.json).
+
+
 > **CP218:** exact conditional common-bias functional retention interval and signed escape-credit/compensation inequality; 192 reference slacks, 127 inherited triangle weight sets. New S349 R734/B42284/R622 triangle forces net curvature >.011379268743931945 at unchanged CP216 radius; old reference mass ≥.22761089660273762. 122 IDs; actual compensation compatibility unresolved; no mask lock, radius expansion, solver/model calls/updates/replays/cap/B306 changes. [Report](TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_FUNCTIONAL_COMPENSATION_V01_SCIENTIFIC_LINEAGE_VI.md) · [CP218](checkpoints/CP218.json).
 
 

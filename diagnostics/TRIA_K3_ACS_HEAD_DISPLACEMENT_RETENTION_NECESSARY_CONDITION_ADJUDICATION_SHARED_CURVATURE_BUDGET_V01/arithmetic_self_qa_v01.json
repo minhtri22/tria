@@ -1,0 +1,205 @@
+{
+  "status": "AUTHOR_SELF_QA_PASS_SCOPED",
+  "parent": 218,
+  "source_sha256": "1051c3def3c95e5fba85c1f5e7296a033854e3016ca37026594eced349aef806",
+  "terminal_sha256": "5201c6a496092f2bf39163d69166b4d32c56681d81d3725a49457bcd5139de34",
+  "checks": {
+    "source_pins": 4,
+    "point_feature_error_rows": 8,
+    "circuit_weight_sets": 2,
+    "nominal_direction_count": 61,
+    "offset_knots_per_direction": 8,
+    "exact_rational_support_rows": 488,
+    "signed_objective_maxima": 10,
+    "common_exact_maxima": 5
+  },
+  "exact": {
+    "negative": {
+      "C1": {
+        "nominal_exact": [
+          "485560243365602843371157569357117491586229519487560410359113415709303",
+          "14409058641994014879548600397090064519940069328"
+        ],
+        "nominal_grid": [
+          "33698262699166030053305",
+          "33698262699166030053306"
+        ],
+        "nominal_approx": 0.03369826269916603,
+        "robust_upper": "40566380611967039899787"
+      },
+      "C2": {
+        "nominal_exact": [
+          "3801715673530478597731916601151541441152255995740742792371017581730",
+          "29571315110775341443210502537019005543106701"
+        ],
+        "nominal_grid": [
+          "128560926671306232051649",
+          "128560926671306232051650"
+        ],
+        "nominal_approx": 0.12856092667130622,
+        "robust_upper": "163291679046933128675913"
+      },
+      "C1_C2": {
+        "nominal_exact": [
+          "69137799041917443159114265334742215067832255020394599601232120408282420267815883020123434348705700456839233516843",
+          "426094813552045633059948760196089474845996981659469351832332059492576287455378410441366928"
+        ],
+        "nominal_grid": [
+          "162259189370472262104955",
+          "162259189370472262104956"
+        ],
+        "nominal_approx": 0.16225918937047226,
+        "robust_upper": "203858059658900168575700"
+      },
+      "retention_pair": {
+        "nominal_exact": [
+          "803346890537516425867879",
+          "1"
+        ],
+        "nominal_grid": [
+          "803346890537516425867879",
+          "803346890537516425867879"
+        ],
+        "nominal_approx": 0.8033468905375164,
+        "robust_upper": "808769143131509339141423"
+      },
+      "C1_C2_retention": {
+        "nominal_exact": [
+          "411439742583116116877241146207607765085316742735486002928309429688559488513069578354484049289472203184074721622555",
+          "426094813552045633059948760196089474845996981659469351832332059492576287455378410441366928"
+        ],
+        "nominal_grid": [
+          "965606079907988687972834",
+          "965606079907988687972835"
+        ],
+        "nominal_approx": 0.9656060799079887,
+        "robust_upper": "1012627202790409507717121"
+      }
+    },
+    "positive": {
+      "C1": {
+        "nominal_exact": [
+          "0",
+          "1"
+        ],
+        "nominal_grid": [
+          "0",
+          "0"
+        ],
+        "nominal_approx": 0,
+        "robust_upper": "6868117912801009846484"
+      },
+      "C2": {
+        "nominal_exact": [
+          "0",
+          "1"
+        ],
+        "nominal_grid": [
+          "0",
+          "0"
+        ],
+        "nominal_approx": 0,
+        "robust_upper": "34730752375626896624266"
+      },
+      "C1_C2": {
+        "nominal_exact": [
+          "0",
+          "1"
+        ],
+        "nominal_grid": [
+          "0",
+          "0"
+        ],
+        "nominal_approx": 0,
+        "robust_upper": "41598870288427906470749"
+      },
+      "retention_pair": {
+        "nominal_exact": [
+          "803346890537516425867879",
+          "1"
+        ],
+        "nominal_grid": [
+          "803346890537516425867879",
+          "803346890537516425867879"
+        ],
+        "nominal_approx": 0.8033468905375164,
+        "robust_upper": "808769143131509339141423"
+      },
+      "C1_C2_retention": {
+        "nominal_exact": [
+          "803346890537516425867879",
+          "1"
+        ],
+        "nominal_grid": [
+          "803346890537516425867879",
+          "803346890537516425867879"
+        ],
+        "nominal_approx": 0.8033468905375164,
+        "robust_upper": "850368013419937245612169"
+      }
+    }
+  },
+  "common_support": {
+    "direction": [
+      1,
+      -1
+    ],
+    "offset": "target preactivation zero",
+    "nominal_exact": [
+      [
+        "485560243365602843371157569357117491586229519487560410359113415709303",
+        "14409058641994014879548600397090064519940069328"
+      ],
+      [
+        "3801715673530478597731916601151541441152255995740742792371017581730",
+        "29571315110775341443210502537019005543106701"
+      ],
+      [
+        "69137799041917443159114265334742215067832255020394599601232120408282420267815883020123434348705700456839233516843",
+        "426094813552045633059948760196089474845996981659469351832332059492576287455378410441366928"
+      ],
+      [
+        "803346890537516425867879",
+        "1"
+      ],
+      [
+        "411439742583116116877241146207607765085316742735486002928309429688559488513069578354484049289472203184074721622555",
+        "426094813552045633059948760196089474845996981659469351832332059492576287455378410441366928"
+      ]
+    ],
+    "robust_lower": [
+      "26830144786365020206825",
+      "93830174295679335427387",
+      "120660319082044355634213",
+      "797924637943523512594335",
+      "918584957025567868228548"
+    ],
+    "robust_lower_approx": [
+      0.02683014478636502,
+      0.09383017429567933,
+      0.12066031908204436,
+      0.7979246379435235,
+      0.9185849570255679
+    ],
+    "interpretation": "One normalized geometric hinge simultaneously attains all five nominal negative-readout maxima; its three component scores have positive lower enclosures over inherited routing domain with offset centered on actual T. Not actual model parameters, actual allowed head or proof of compensation."
+  },
+  "necessary_budget": {
+    "negative_gradient_budget_lower_bounds": [
+      "24650954433558734710",
+      "69686764263482928538801",
+      "55824472983671393651076"
+    ],
+    "negative_gradient_budget_lower_approx": [
+      0.000024650954433558733,
+      0.06968676426348293,
+      0.05582447298367139
+    ],
+    "max_lower": "69686764263482928538801",
+    "negative_joint_upper": "1012627202790409507717121",
+    "positive_joint_upper": "808769143131509339141423",
+    "strict_joint_required": "111360268943931945760534",
+    "positive_curvature_upper": "0 exact by Jensen",
+    "meaning": "B_- and B_+ are sums |actual readout| times infinity norm of actual two-feature gradient, over respective signs. These are necessary bounds, not measured head budget, not new caps."
+  },
+  "limits": "Reconstructs source feature and weight error bounds and exact rational maxima over complete finite support partition. Inherited geometry determinants and anchor probability enclosures not regenerated. Does not show native realization under existing caps or simultaneous full retention."
+}
