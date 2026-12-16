@@ -1,0 +1,329 @@
+{
+  "status": "AUTHOR_SELF_QA_PASS_SCOPED",
+  "parent": 219,
+  "source_sha256": "f8a9c79057ca224b99e4f4935f348030c6e9c7f688dcf74f9c42aca61bea3e5a",
+  "units_sha256": "baa008a3906afe2c1e1834c12d89bcd01b75ca4a2c7697ca7fa9b92c7bceeba0",
+  "terminal_sha256": "c4b83cd905bfc0452558b47cf033af67a3926e98a64d702339cb43aed7542057",
+  "checks": {
+    "source_pins": 6,
+    "anchor_head_rows": 32,
+    "normalized_direction_rows": 32,
+    "alignment_bounds": 32,
+    "abstract_centered_support_rows": 32,
+    "archived_circuit_point_contributions": 256,
+    "reference_unit_contributions": 6144,
+    "group_reference_obligations": 192
+  },
+  "summary": {
+    "negative_budget": [
+      "85173149236551354401314143",
+      "85173149236551354401314340"
+    ],
+    "positive_budget": [
+      "144306482729167965637213213",
+      "144306482729167965637213598"
+    ],
+    "negative_correct_orthant": [],
+    "compatible": [
+      2,
+      9,
+      31
+    ],
+    "compatible_budget": [
+      "13248864365507945088670944",
+      "13248864365507945088670963"
+    ],
+    "anchor_C1_exact_zero": true,
+    "minimum_aligned_head_lower_all": "122790483376125043984885",
+    "minimum_aligned_head_lower_negative": "131925988282067391255125",
+    "group_dependency_counts": [
+      48,
+      0
+    ],
+    "group_removal_deficit_min_lower": "6325232741895818054363134",
+    "group_removal_deficit_max_upper": "8324616945498146385454780",
+    "group_max_reference": [
+      "R734"
+    ]
+  },
+  "archived_anchor_mixed_circuit": {
+    "weights": [
+      [
+        "144467840207783580159552",
+        "144467840207783580159809"
+      ],
+      [
+        "742440384715175604299000",
+        "742440384715175604299547"
+      ],
+      [
+        "113091775077040815540824",
+        "113091775077040815541267"
+      ]
+    ],
+    "unit_contrasts": [
+      {
+        "unit": 0,
+        "sign": "positive",
+        "contrast": [
+          "-1211",
+          "1210"
+        ]
+      },
+      {
+        "unit": 1,
+        "sign": "negative",
+        "contrast": [
+          "-1149",
+          "1143"
+        ]
+      },
+      {
+        "unit": 2,
+        "sign": "negative",
+        "contrast": [
+          "-1648",
+          "1644"
+        ]
+      },
+      {
+        "unit": 3,
+        "sign": "negative",
+        "contrast": [
+          "84549770455696461823743",
+          "84549770455696461824253"
+        ]
+      },
+      {
+        "unit": 4,
+        "sign": "positive",
+        "contrast": [
+          "-333",
+          "333"
+        ]
+      },
+      {
+        "unit": 5,
+        "sign": "positive",
+        "contrast": [
+          "0",
+          "0"
+        ]
+      },
+      {
+        "unit": 6,
+        "sign": "negative",
+        "contrast": [
+          "53913978455047246070027",
+          "53913978455047246070246"
+        ]
+      },
+      {
+        "unit": 7,
+        "sign": "negative",
+        "contrast": [
+          "0",
+          "0"
+        ]
+      },
+      {
+        "unit": 8,
+        "sign": "positive",
+        "contrast": [
+          "-24",
+          "24"
+        ]
+      },
+      {
+        "unit": 9,
+        "sign": "negative",
+        "contrast": [
+          "-1475",
+          "1465"
+        ]
+      },
+      {
+        "unit": 10,
+        "sign": "negative",
+        "contrast": [
+          "0",
+          "0"
+        ]
+      },
+      {
+        "unit": 11,
+        "sign": "positive",
+        "contrast": [
+          "-238",
+          "239"
+        ]
+      },
+      {
+        "unit": 12,
+        "sign": "positive",
+        "contrast": [
+          "-6",
+          "7"
+        ]
+      },
+      {
+        "unit": 13,
+        "sign": "negative",
+        "contrast": [
+          "-1212",
+          "1216"
+        ]
+      },
+      {
+        "unit": 14,
+        "sign": "positive",
+        "contrast": [
+          "-712",
+          "715"
+        ]
+      },
+      {
+        "unit": 15,
+        "sign": "positive",
+        "contrast": [
+          "0",
+          "0"
+        ]
+      },
+      {
+        "unit": 16,
+        "sign": "positive",
+        "contrast": [
+          "-732",
+          "729"
+        ]
+      },
+      {
+        "unit": 17,
+        "sign": "negative",
+        "contrast": [
+          "-848",
+          "850"
+        ]
+      },
+      {
+        "unit": 18,
+        "sign": "positive",
+        "contrast": [
+          "0",
+          "0"
+        ]
+      },
+      {
+        "unit": 19,
+        "sign": "negative",
+        "contrast": [
+          "14778997932220919675970",
+          "14778997932220919676075"
+        ]
+      },
+      {
+        "unit": 20,
+        "sign": "negative",
+        "contrast": [
+          "0",
+          "0"
+        ]
+      },
+      {
+        "unit": 21,
+        "sign": "positive",
+        "contrast": [
+          "-106",
+          "108"
+        ]
+      },
+      {
+        "unit": 22,
+        "sign": "positive",
+        "contrast": [
+          "-1001",
+          "998"
+        ]
+      },
+      {
+        "unit": 23,
+        "sign": "positive",
+        "contrast": [
+          "-1322",
+          "1329"
+        ]
+      },
+      {
+        "unit": 24,
+        "sign": "negative",
+        "contrast": [
+          "0",
+          "0"
+        ]
+      },
+      {
+        "unit": 25,
+        "sign": "negative",
+        "contrast": [
+          "46951265192853871445150",
+          "46951265192853871445467"
+        ]
+      },
+      {
+        "unit": 26,
+        "sign": "positive",
+        "contrast": [
+          "-1497",
+          "1501"
+        ]
+      },
+      {
+        "unit": 27,
+        "sign": "negative",
+        "contrast": [
+          "0",
+          "0"
+        ]
+      },
+      {
+        "unit": 28,
+        "sign": "negative",
+        "contrast": [
+          "48691071695330544322673",
+          "48691071695330544325184"
+        ]
+      },
+      {
+        "unit": 29,
+        "sign": "negative",
+        "contrast": [
+          "60294295519316553359622",
+          "60294295519316553360294"
+        ]
+      },
+      {
+        "unit": 30,
+        "sign": "negative",
+        "contrast": [
+          "52320899960915375948226",
+          "52320899960915375948439"
+        ]
+      },
+      {
+        "unit": 31,
+        "sign": "negative",
+        "contrast": [
+          "5362827220919188795851",
+          "5362827220919188795863"
+        ]
+      }
+    ],
+    "sum": [
+      "366863106432300161427748",
+      "366863106432300161459332"
+    ],
+    "meaning": "Archived anchor ReLU contributions only; output bias cancels. This is contrast, not absolute acquisition or a new forward."
+  },
+  "limits": "Reconstructs interval arithmetic from exact binary anchor, CP216/217 archived signs and CP219 feature/weight bounds. No candidate or model forward; no claim of exact-ray necessity for general acquisition. Removal dependency assumes every other anchor contribution fixed, and does not prove irreplaceability."
+}

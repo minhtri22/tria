@@ -1,5 +1,8 @@
 # TRIA — trạng thái CP194 (2026-12-14)
 
+> **CP220:** actual S349 B_-≈85.17315, B_+≈144.30648; C1 anchor exactly zero despite abundant mass; no anchor-negative direction in (+,−) orthant; abstract centered compatibility of units 2/9/31. Conditional algebraic group removal deficit at 48 references, largest R734; native compensation not proven. 126 IDs; no new directions/triangles/radii/LP/model calls/updates/candidates/replays/cap/B306 changes. [Report](TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_NATIVE_DIRECTIONAL_REALIZABILITY_V01_SCIENTIFIC_LINEAGE_VI.md) · [CP220](checkpoints/CP220.json).
+
+
 > **CP219:** shared normalized negative-readout geometric hinge (1,−1), target-centered offset, coattains 5/5 exact nominal maxima of two inherited curvature circuits and R617/R734 contrast; robust positive component lowers .02683014/.09383017/.79792464. Necessary actual negative gradient budget >.06968676 and shared signed budget inequality; native realization and full compensation unresolved. 124 IDs; no new triangles/radii/mask lock/solver/model calls/updates/replays/cap/B306 changes. [Report](TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_SHARED_CURVATURE_BUDGET_V01_SCIENTIFIC_LINEAGE_VI.md) · [CP219](checkpoints/CP219.json).
 
 
