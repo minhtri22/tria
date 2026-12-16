@@ -1,0 +1,153 @@
+{
+  "checkpoint": 211,
+  "parent_checkpoint": 210,
+  "operation": "TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION",
+  "status": "CRITICAL_HEAD_RETENTION_OBLIGATIONS_LOCALIZED_JOINT_COMPATIBILITY_UNRESOLVED",
+  "scientific_base": "314c657c6b77d037350db7c0dcee4852512a777d",
+  "knowledge_ids": 108,
+  "new_ids": [
+    "ACS-K24",
+    "ACS-K25"
+  ],
+  "inherited_ids": 106,
+  "inherited_lineage_blob": "07ca0ad38f427cb64309cad9c7c1946eb6dd992a",
+  "execution": {
+    "route": "CONNECTOR_ANALYSIS_EXACT_SOURCE_ALGEBRA",
+    "remote_scientific_job": false,
+    "user_powershell": false,
+    "source_pins_verified": true
+  },
+  "source_receipt_pins": [
+    {
+      "path": "TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_HEAD_RETENTION_V01.js",
+      "git_blob": "5ffccde4c95a0b7995089aa69816b662899e9d89",
+      "sha256": "6c44c492239b56f2296235c5f7d4edf2740de936ca01275f0df8dd96ef7fe4e0",
+      "bytes": 16504
+    },
+    {
+      "path": "diagnostics/TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_HEAD_RETENTION_V01/terminal.json",
+      "git_blob": "9814ec35bb6b98ed132092191d510788b53897eb",
+      "sha256": "6df5b72c7f0ad1636a5159e9822064ceaa00af2e7d37a92bd2f7b6722fd817d0",
+      "bytes": 2137999
+    },
+    {
+      "path": "diagnostics/TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_HEAD_RETENTION_V01/arithmetic_self_qa_v01.json",
+      "git_blob": "97851066194133d3820b3f6d04715d154a34c24e",
+      "bytes": 8953
+    }
+  ],
+  "results": {
+    "S227_CP204": {
+      "U_R": "199/10000",
+      "U_H": "201/10000",
+      "critical_units": [
+        11,
+        13,
+        16,
+        29
+      ],
+      "reference_rows": 192,
+      "anchor_required": 48,
+      "rectangle_required": 12,
+      "rectangle_required_max": 0.545987373176565,
+      "mixed_tests": 12,
+      "unit_head_rows": 384,
+      "readout_tightened": 20,
+      "affine_tightened": 48,
+      "critical_affine_tightened": 48,
+      "mixed_improved": 12,
+      "mixed_contradictions": 0,
+      "min_mixed_upper": 7.6244496906626456,
+      "required": 0.09998500020000001,
+      "max_reduction": 0.6785706180008515,
+      "verdict": "UNRESOLVED"
+    },
+    "S227_original": {
+      "U_R": "45035994025661/4503599627370496",
+      "U_H": "243/10000",
+      "critical_units": [
+        11,
+        13,
+        16,
+        29
+      ],
+      "reference_rows": 192,
+      "anchor_required": 48,
+      "rectangle_required": 11,
+      "rectangle_required_max": 0.29254901972766023,
+      "mixed_tests": 12,
+      "unit_head_rows": 384,
+      "readout_tightened": 35,
+      "affine_tightened": 48,
+      "critical_affine_tightened": 48,
+      "mixed_improved": 12,
+      "mixed_contradictions": 0,
+      "min_mixed_upper": 7.644524754206484,
+      "required": 0.09998500020000001,
+      "max_reduction": 0.781174997227123,
+      "verdict": "UNRESOLVED"
+    },
+    "S349_CP204": {
+      "U_R": "3/100",
+      "U_H": "3/100",
+      "critical_units": [
+        3,
+        19,
+        20,
+        24,
+        25,
+        29,
+        31
+      ],
+      "reference_rows": 192,
+      "anchor_required": 1,
+      "rectangle_required": 0,
+      "rectangle_required_max": -3.612279522754975,
+      "mixed_tests": 12,
+      "unit_head_rows": 384,
+      "readout_tightened": 26,
+      "affine_tightened": 30,
+      "critical_affine_tightened": 30,
+      "mixed_improved": 12,
+      "mixed_contradictions": 0,
+      "min_mixed_upper": 11.693544438083798,
+      "required": 0.09998400019999999,
+      "max_reduction": 0.12404851828803092,
+      "verdict": "UNRESOLVED"
+    }
+  },
+  "distinct_circuits": 9,
+  "hidden_rows_inherited": 448,
+  "shared_routing_support_inherited": 36,
+  "reference_case_rows": 576,
+  "distinct_reference_seed_identities": 384,
+  "anchor_critical_necessity_case_rows": 97,
+  "anchor_critical_necessity_distinct": 49,
+  "rectangle_critical_necessity_case_rows": 23,
+  "rectangle_critical_necessity_distinct": 12,
+  "rectangle_reference_exclusions": 0,
+  "mixed_head_unit_rows": 1152,
+  "common_readout_tightened_rows": 81,
+  "shared_affine_tightened_rows": 126,
+  "critical_affine_tightened_rows": 126,
+  "mixed_tests": 36,
+  "mixed_upper_improved": 36,
+  "mixed_contradictions": 0,
+  "remaining_rectangles_unresolved": 3,
+  "actual_joint_feasibility": "UNRESOLVED",
+  "architecture_capacity": "UNRESOLVED",
+  "full_K12_retention": "NOT_ADJUDICATED",
+  "LP": 0,
+  "model_calls": 0,
+  "updates": 0,
+  "observer_reads": 0,
+  "candidates": 0,
+  "prior_pair_replays": 0,
+  "prior_circuit_replays": 0,
+  "prior_hidden_replays": 0,
+  "prior_routing_replays": 0,
+  "actual_cap_changed": false,
+  "architecture_changed": false,
+  "lineage_append_only": true,
+  "next": "TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION"
+}

@@ -1,0 +1,356 @@
+{
+  "status": "AUTHOR_SELF_QA_PASS_SCOPED",
+  "operation": "TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION",
+  "parent": 210,
+  "source_sha256": "6c44c492239b56f2296235c5f7d4edf2740de936ca01275f0df8dd96ef7fe4e0",
+  "terminal_sha256": "6df5b72c7f0ad1636a5159e9822064ceaa00af2e7d37a92bd2f7b6722fd817d0",
+  "terminal_bytes": 2137999,
+  "exact_checks": {
+    "reference_rows": 576,
+    "mixed_head_unit_rows": 1152,
+    "mixed_tests": 36,
+    "hidden_rows_inherited": 448,
+    "distinct_circuits": 9,
+    "readout_tightened_rows": 81,
+    "affine_tightened_rows": 126,
+    "rectangle_critical_needed_rows": 23,
+    "anchor_critical_needed_case_rows": 97,
+    "mixed_upper_improved": 36
+  },
+  "cases": [
+    {
+      "seed": "227",
+      "name": "CP204",
+      "summary": {
+        "critical_units": [
+          11,
+          13,
+          16,
+          29
+        ],
+        "reference_rows": 192,
+        "anchor_critical_needed": 48,
+        "rectangle_critical_needed": 12,
+        "rectangle_reference_exclusions": 0,
+        "anchor_need_max": 2.2663194057585145,
+        "rectangle_need_max": 0.545987373176565,
+        "mixed_tests": 12,
+        "unit_head_rows": 384,
+        "readout_tightened_unit_rows": 20,
+        "affine_tightened_unit_rows": 48,
+        "critical_affine_tightened_unit_rows": 48,
+        "mixed_upper_improved": 12,
+        "new_nominal_pair_improved": 0,
+        "mixed_excluded": 0,
+        "min_mixed_upper": 7.6244496906626456,
+        "max_reduction": 0.6785706180008515
+      },
+      "anchor_needed_labels": {
+        "0": 48
+      },
+      "rectangle_needed_labels": {
+        "0": 12
+      },
+      "rectangle_needed_refs": [
+        {
+          "key": "R590",
+          "label": 0,
+          "roles": [
+            0,
+            1
+          ],
+          "required_critical_lower": "350947771727167096040274"
+        },
+        {
+          "key": "R606",
+          "label": 0,
+          "roles": [
+            0,
+            2
+          ],
+          "required_critical_lower": "410429507962207246302089"
+        },
+        {
+          "key": "R622",
+          "label": 0,
+          "roles": [
+            0,
+            3
+          ],
+          "required_critical_lower": "404091002874985201712267"
+        },
+        {
+          "key": "R637",
+          "label": 0,
+          "roles": [
+            1,
+            0
+          ],
+          "required_critical_lower": "527490495543648257504453"
+        },
+        {
+          "key": "R653",
+          "label": 0,
+          "roles": [
+            1,
+            2
+          ],
+          "required_critical_lower": "545987373176565016132375"
+        },
+        {
+          "key": "R669",
+          "label": 0,
+          "roles": [
+            1,
+            3
+          ],
+          "required_critical_lower": "462051433959989786064718"
+        },
+        {
+          "key": "R683",
+          "label": 0,
+          "roles": [
+            2,
+            0
+          ],
+          "required_critical_lower": "302032165073648212521054"
+        },
+        {
+          "key": "R699",
+          "label": 0,
+          "roles": [
+            2,
+            1
+          ],
+          "required_critical_lower": "418477780411736945698812"
+        },
+        {
+          "key": "R715",
+          "label": 0,
+          "roles": [
+            2,
+            3
+          ],
+          "required_critical_lower": "433907204479963084785323"
+        },
+        {
+          "key": "R727",
+          "label": 0,
+          "roles": [
+            3,
+            0
+          ],
+          "required_critical_lower": "503237424745183006110681"
+        },
+        {
+          "key": "R743",
+          "label": 0,
+          "roles": [
+            3,
+            1
+          ],
+          "required_critical_lower": "220396337236928572679248"
+        },
+        {
+          "key": "R759",
+          "label": 0,
+          "roles": [
+            3,
+            2
+          ],
+          "required_critical_lower": "482957015910666999459227"
+        }
+      ],
+      "best_mixed": {
+        "a": "R579",
+        "b": "R589",
+        "upper": 7.6244496906626456,
+        "required": 0.09998500020000001
+      }
+    },
+    {
+      "seed": "227",
+      "name": "original",
+      "summary": {
+        "critical_units": [
+          11,
+          13,
+          16,
+          29
+        ],
+        "reference_rows": 192,
+        "anchor_critical_needed": 48,
+        "rectangle_critical_needed": 11,
+        "rectangle_reference_exclusions": 0,
+        "anchor_need_max": 2.2663194057585145,
+        "rectangle_need_max": 0.29254901972766023,
+        "mixed_tests": 12,
+        "unit_head_rows": 384,
+        "readout_tightened_unit_rows": 35,
+        "affine_tightened_unit_rows": 48,
+        "critical_affine_tightened_unit_rows": 48,
+        "mixed_upper_improved": 12,
+        "new_nominal_pair_improved": 0,
+        "mixed_excluded": 0,
+        "min_mixed_upper": 7.644524754206484,
+        "max_reduction": 0.781174997227123
+      },
+      "anchor_needed_labels": {
+        "0": 48
+      },
+      "rectangle_needed_labels": {
+        "0": 11
+      },
+      "rectangle_needed_refs": [
+        {
+          "key": "R590",
+          "label": 0,
+          "roles": [
+            0,
+            1
+          ],
+          "required_critical_lower": "118537904231151591332796"
+        },
+        {
+          "key": "R606",
+          "label": 0,
+          "roles": [
+            0,
+            2
+          ],
+          "required_critical_lower": "170595338769021129289623"
+        },
+        {
+          "key": "R622",
+          "label": 0,
+          "roles": [
+            0,
+            3
+          ],
+          "required_critical_lower": "166695625028545323762909"
+        },
+        {
+          "key": "R637",
+          "label": 0,
+          "roles": [
+            1,
+            0
+          ],
+          "required_critical_lower": "274372198426981721066680"
+        },
+        {
+          "key": "R653",
+          "label": 0,
+          "roles": [
+            1,
+            2
+          ],
+          "required_critical_lower": "292549019727660216315168"
+        },
+        {
+          "key": "R669",
+          "label": 0,
+          "roles": [
+            1,
+            3
+          ],
+          "required_critical_lower": "207008379217645809170888"
+        },
+        {
+          "key": "R683",
+          "label": 0,
+          "roles": [
+            2,
+            0
+          ],
+          "required_critical_lower": "64794214602627766202516"
+        },
+        {
+          "key": "R699",
+          "label": 0,
+          "roles": [
+            2,
+            1
+          ],
+          "required_critical_lower": "184971245582385380464847"
+        },
+        {
+          "key": "R715",
+          "label": 0,
+          "roles": [
+            2,
+            3
+          ],
+          "required_critical_lower": "195837024015382829518354"
+        },
+        {
+          "key": "R727",
+          "label": 0,
+          "roles": [
+            3,
+            0
+          ],
+          "required_critical_lower": "264215765924599716732870"
+        },
+        {
+          "key": "R759",
+          "label": 0,
+          "roles": [
+            3,
+            2
+          ],
+          "required_critical_lower": "242437700180579481232171"
+        }
+      ],
+      "best_mixed": {
+        "a": "R579",
+        "b": "R589",
+        "upper": 7.644524754206484,
+        "required": 0.09998500020000001
+      }
+    },
+    {
+      "seed": "349",
+      "name": "CP204",
+      "summary": {
+        "critical_units": [
+          3,
+          19,
+          20,
+          24,
+          25,
+          29,
+          31
+        ],
+        "reference_rows": 192,
+        "anchor_critical_needed": 1,
+        "rectangle_critical_needed": 0,
+        "rectangle_reference_exclusions": 0,
+        "anchor_need_max": 0.03680281636844507,
+        "rectangle_need_max": -3.612279522754975,
+        "mixed_tests": 12,
+        "unit_head_rows": 384,
+        "readout_tightened_unit_rows": 26,
+        "affine_tightened_unit_rows": 30,
+        "critical_affine_tightened_unit_rows": 30,
+        "mixed_upper_improved": 12,
+        "new_nominal_pair_improved": 10,
+        "mixed_excluded": 0,
+        "min_mixed_upper": 11.693544438083798,
+        "max_reduction": 0.12404851828803092
+      },
+      "anchor_needed_labels": {
+        "0": 1
+      },
+      "rectangle_needed_labels": {},
+      "rectangle_needed_refs": [],
+      "best_mixed": {
+        "a": "R694",
+        "b": "R701",
+        "upper": 11.693544438083798,
+        "required": 0.09998400019999999
+      }
+    }
+  ],
+  "limits": "Separate stored exact fixed-grid arithmetic and source identity verification, including inherited readout/Jensen/route enclosures, complement obligations, common readout and group upper/threshold settlements. Does not independently regenerate all preactivation intervals or affine slope residual support. No scientific replay."
+}

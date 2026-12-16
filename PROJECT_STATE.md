@@ -1,5 +1,8 @@
 # TRIA — trạng thái CP194 (2026-12-14)
 
+> **CP211:** shared head retention coupling; 576 q3 reference-case rows, 49 distinct anchor group-necessity identities, 23 rectangle-case necessity rows (12 distinct S227 references). 1152 shared head unit-pair rows, 81 readout and 126 affine tightenings (all affine on critical units), 36/36 mixed upper improvements, zero exclusions, three rectangles unresolved, 108 IDs. No LP/model calls/updates/replays/cap/B306 changes. [Report](TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_HEAD_RETENTION_V01_SCIENTIFIC_LINEAGE_VI.md) · [CP211](checkpoints/CP211.json).
+
+
 > **CP210:** exact source algebra, 2110 nominal projection identities, 9 circuits and 448 hidden rows inherited. Common routing support reduces prior route bounds 87.53%, 87.57%, 93.54%; same-method aggregation reduces 49.01%, 48.68%, 36.87%. All 3 group and 36 mixed K1/K2/K3 upper bounds tighten, zero exclusions; three rectangles unresolved, 106 IDs. No LP/model calls/updates/replays/cap/B306 changes. [Report](TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_SHARED_ROUTING_V01_SCIENTIFIC_LINEAGE_VI.md) · [CP210](checkpoints/CP210.json).
 
 
