@@ -1,5 +1,8 @@
 # TRIA — trạng thái CP194 (2026-12-14)
 
+> **CP212:** S227 critical coexistence: all 23 inherited positive necessity rows and all 12 selected references in both rectangles have uniform full retention. 96 new sign rows fix unit 11 inactive and 13,16,29 active at all selected references; favorable Jensen lower positive on 3/5 and 2/5 circuits, all five positive at anchor. All five anchor contrasts pass but three absolute targets fail. Q3 robust 190/192 and 188/192. Three rectangles unresolved, S349 unchanged, 110 IDs. No LP/model calls/updates/replays/cap/B306 changes. [Report](TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_CRITICAL_COEXISTENCE_V01_SCIENTIFIC_LINEAGE_VI.md) · [CP212](checkpoints/CP212.json).
+
+
 > **CP211:** shared head retention coupling; 576 q3 reference-case rows, 49 distinct anchor group-necessity identities, 23 rectangle-case necessity rows (12 distinct S227 references). 1152 shared head unit-pair rows, 81 readout and 126 affine tightenings (all affine on critical units), 36/36 mixed upper improvements, zero exclusions, three rectangles unresolved, 108 IDs. No LP/model calls/updates/replays/cap/B306 changes. [Report](TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_HEAD_RETENTION_V01_SCIENTIFIC_LINEAGE_VI.md) · [CP211](checkpoints/CP211.json).
 
 

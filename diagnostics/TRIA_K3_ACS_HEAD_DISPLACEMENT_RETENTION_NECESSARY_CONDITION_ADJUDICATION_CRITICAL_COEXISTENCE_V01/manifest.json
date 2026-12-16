@@ -1,0 +1,25 @@
+{
+  "parent": 211,
+  "operation": "TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION",
+  "members": [
+    {
+      "path": "TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_CRITICAL_COEXISTENCE_V01.js",
+      "git_blob": "3cdd5bb4e3c8abd6f525ccafac7e1c9a164f8684",
+      "sha256": "612c865f7e40005cdf63cb3d7435ed1dc13ac4f2c6a272735f583ce8405c9196",
+      "bytes": 13269
+    },
+    {
+      "path": "diagnostics/TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_CRITICAL_COEXISTENCE_V01/terminal.json",
+      "git_blob": "358f722f4164e6026ffca723819e27a21436bed8",
+      "sha256": "63434d671b9f24c8a92d3703d36207d0fd1055208b5c428102c418a025b28599",
+      "bytes": 484754
+    },
+    {
+      "path": "diagnostics/TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_CRITICAL_COEXISTENCE_V01/arithmetic_self_qa_v01.json",
+      "git_blob": "625641fd0ac8b41ae21b18e894fddcfe8e48943e",
+      "bytes": 4095
+    }
+  ],
+  "execution": "CONNECTOR_ANALYSIS_EXACT_SOURCE_ALGEBRA",
+  "terminal_blob_readback_sha_verified": true
+}

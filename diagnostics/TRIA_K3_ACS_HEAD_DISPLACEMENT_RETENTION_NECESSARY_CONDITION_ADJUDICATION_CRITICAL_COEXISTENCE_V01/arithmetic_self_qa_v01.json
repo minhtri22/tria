@@ -1,0 +1,138 @@
+{
+  "status": "AUTHOR_SELF_QA_PASS_SCOPED",
+  "operation": "TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION",
+  "parent": 211,
+  "source_sha256": "612c865f7e40005cdf63cb3d7435ed1dc13ac4f2c6a272735f583ce8405c9196",
+  "terminal_sha256": "63434d671b9f24c8a92d3703d36207d0fd1055208b5c428102c418a025b28599",
+  "terminal_bytes": 484754,
+  "exact_checks": {
+    "reference_case_rows": 384,
+    "retention_certificate_rows": 23,
+    "robust_certificate_rows": 23,
+    "new_reference_activation_unit_rows": 96,
+    "inherited_circuit_summaries": 10,
+    "critical_Jensen_unit_rows": 40,
+    "anchor_contrasts": 5,
+    "anchor_absolute_target_failures": 3
+  },
+  "summaries": [
+    {
+      "name": "CP204",
+      "summary": {
+        "certificates_inherited": 12,
+        "certificates_automatic": 12,
+        "certificates_full_retention_robust": 12,
+        "union_reference_full_robust": 12,
+        "all_q3_full_robust": 190,
+        "all_q3_unresolved": [
+          "R589",
+          "R701"
+        ],
+        "certificate_min_allocated_slack": 3.8829537590881906,
+        "certificate_min_full_retention_slack": 0.41568684351979085,
+        "union_min_full_retention_slack": 0.41568684351979085,
+        "strict_active_reference_unit_rows": 36,
+        "strict_inactive_reference_unit_rows": 12,
+        "not_fixed_reference_unit_rows": 0,
+        "anchor_positive_jensen_circuits": 5,
+        "uniform_positive_jensen_circuits": 3,
+        "uniform_positive_jensen_centers": [
+          "T0_08",
+          "T0_10",
+          "T1_00"
+        ],
+        "positive_critical_full_quota_circuits": 0,
+        "positive_jensen_quota_circuits": 0
+      },
+      "unresolved": [
+        {
+          "key": "R589",
+          "label": 0,
+          "roles": [
+            0,
+            1
+          ],
+          "lower_margin_slack": -0.0004043979624494067
+        },
+        {
+          "key": "R701",
+          "label": 0,
+          "roles": [
+            2,
+            1
+          ],
+          "lower_margin_slack": -0.007827585501485409
+        }
+      ]
+    },
+    {
+      "name": "original",
+      "summary": {
+        "certificates_inherited": 11,
+        "certificates_automatic": 11,
+        "certificates_full_retention_robust": 11,
+        "union_reference_full_robust": 12,
+        "all_q3_full_robust": 188,
+        "all_q3_unresolved": [
+          "R589",
+          "R615",
+          "R701",
+          "R749"
+        ],
+        "certificate_min_allocated_slack": 4.067926135929621,
+        "certificate_min_full_retention_slack": 0.07975878621759343,
+        "union_min_full_retention_slack": 0.07975878621759343,
+        "strict_active_reference_unit_rows": 36,
+        "strict_inactive_reference_unit_rows": 12,
+        "not_fixed_reference_unit_rows": 0,
+        "anchor_positive_jensen_circuits": 5,
+        "uniform_positive_jensen_circuits": 2,
+        "uniform_positive_jensen_centers": [
+          "T0_10",
+          "T1_00"
+        ],
+        "positive_critical_full_quota_circuits": 0,
+        "positive_jensen_quota_circuits": 0
+      },
+      "unresolved": [
+        {
+          "key": "R589",
+          "label": 0,
+          "roles": [
+            0,
+            1
+          ],
+          "lower_margin_slack": -0.2345772117527784
+        },
+        {
+          "key": "R615",
+          "label": 0,
+          "roles": [
+            0,
+            3
+          ],
+          "lower_margin_slack": -0.014621370869696785
+        },
+        {
+          "key": "R701",
+          "label": 0,
+          "roles": [
+            2,
+            1
+          ],
+          "lower_margin_slack": -0.2429986520463772
+        },
+        {
+          "key": "R749",
+          "label": 0,
+          "roles": [
+            3,
+            1
+          ],
+          "lower_margin_slack": -0.19415364858876002
+        }
+      ]
+    }
+  ],
+  "limits": "Separate stored exact arithmetic, source identity and classification verification; did not independently regenerate preactivation enclosures from anchor weights or prior CP209/CP211 interval enclosures. No old scientific replay."
+}
