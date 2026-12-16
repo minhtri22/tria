@@ -1,5 +1,8 @@
 # TRIA — trạng thái CP194 (2026-12-14)
 
+> **CP215:** both remaining rectangles EXCLUDED by four direct absolute stable/mixed pair contradictions. S227 original upper −.02776259/−.02657710; S349 CP204 −.06792141/−.03619481 vs required >1e-6. All six adjacent CP206 rectangles excluded; 0 unresolved among them. R615 newly uniform, S227 original 189/192 q3 points, CP214 preserved. 116 IDs; global acquisition/architecture unresolved. No solver/model calls/updates/replays/cap/B306 changes. [Report](TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_STABLE_MIXED_V01_SCIENTIFIC_LINEAGE_VI.md) · [CP215](checkpoints/CP215.json).
+
+
 > **CP214:** S227 CP204 rectangle EXCLUDED by two independent stable-affine pair contradictions (T0_00/B41850, T0_00/B39044); 13 common active and 19 inactive units; joint upper .09200899/.09180954 < strict required .09760328/.09713241. R589/R701 uniform, all 192 q3 reference points robust. Two rectangles unresolved, 114 IDs. No solver/model calls/updates/replays/cap/B306 changes. [Report](TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_JOINT_SECANT_V02_SCIENTIFIC_LINEAGE_VI.md) · [CP214](checkpoints/CP214.json).
 
 
