@@ -1,5 +1,8 @@
 # TRIA — trạng thái CP194 (2026-12-14)
 
+> **CP216:** six excluded rectangles preserved; continuous affine+escape necessary support; S349 same-mask triangle proves strict activation escape necessary for r≤.0016391342243096648 independent of h; S227 same-mask finite subset separable. 609 point records, 19488 sign rows, 118 IDs. Global acquisition/architecture unresolved; no model calls/updates/replays/cap/B306 changes. [Report](TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_NECESSARY_ENVELOPE_V01_SCIENTIFIC_LINEAGE_VI.md) · [CP216](checkpoints/CP216.json).
+
+
 > **CP215:** both remaining rectangles EXCLUDED by four direct absolute stable/mixed pair contradictions. S227 original upper −.02776259/−.02657710; S349 CP204 −.06792141/−.03619481 vs required >1e-6. All six adjacent CP206 rectangles excluded; 0 unresolved among them. R615 newly uniform, S227 original 189/192 q3 points, CP214 preserved. 116 IDs; global acquisition/architecture unresolved. No solver/model calls/updates/replays/cap/B306 changes. [Report](TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_STABLE_MIXED_V01_SCIENTIFIC_LINEAGE_VI.md) · [CP215](checkpoints/CP215.json).
 
 

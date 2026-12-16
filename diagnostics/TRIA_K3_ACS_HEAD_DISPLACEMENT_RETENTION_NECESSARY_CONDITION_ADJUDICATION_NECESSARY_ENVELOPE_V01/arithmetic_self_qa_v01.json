@@ -1,0 +1,71 @@
+{
+  "status": "AUTHOR_SELF_QA_PASS_SCOPED",
+  "parent": 215,
+  "source_sha256": "b5842b1fe0dc1639509eda1b74abb28ff73b00cc80378b3104cb29c994ba8bc7",
+  "terminal_sha256": "4384624c66c143f7c7cb53fc3c4abed3395816d2c001b16bde3f72c67d35302e",
+  "checks": {
+    "inherited_certificates": 6,
+    "point_records": 609,
+    "anchor_sign_rows": 19488,
+    "hinge_coefficients": 256,
+    "affine_pair_polynomials": 4,
+    "separator_supports": 97,
+    "robust_triangle_edges": 3
+  },
+  "cases": {
+    "227": {
+      "points": 296,
+      "same_mask": 97,
+      "pairs": [
+        {
+          "b": "B41850",
+          "no_switch_fixed_routing_lower": 0.04655407192620567,
+          "first_escape_lower": 0.02325098793163712
+        },
+        {
+          "b": "B39044",
+          "no_switch_fixed_routing_lower": 0.04499815360367284,
+          "first_escape_lower": 0.02325098793163712
+        }
+      ],
+      "geometry": {
+        "gap": 0.000713182921664211,
+        "normal": [
+          0.02241614819895482,
+          0.10397580045082683
+        ],
+        "same_mask": 97
+      }
+    },
+    "349": {
+      "points": 313,
+      "same_mask": 72,
+      "pairs": [
+        {
+          "b": "B41683",
+          "no_switch_fixed_routing_lower": 0.1046025485564132,
+          "first_escape_lower": 0.013324569221727431
+        },
+        {
+          "b": "B39987",
+          "no_switch_fixed_routing_lower": 0.11484365845070323,
+          "first_escape_lower": 0.013324569221727431
+        }
+      ],
+      "geometry": {
+        "triangle": [
+          "B43246",
+          "B41055",
+          "B39987"
+        ],
+        "radius": 0.0016391342243096648,
+        "edge_lower": [
+          0.0336164149064639,
+          1.0000000000000001e-24,
+          0.008264525956026399
+        ]
+      }
+    }
+  },
+  "limits": "Reconstructs new anchor sign/feature intervals and analytic coefficients from exact anchors and inherited CP210 probability intervals; verifies selected geometric certificates, not exhaustive optimality of hull or radius selection. No model logit evaluation, old rectangle rerun, LP or updates."
+}
