@@ -1,0 +1,130 @@
+{
+  "checkpoint": 214,
+  "parent_checkpoint": 213,
+  "operation": "TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION",
+  "status": "S227_CP204_RECTANGLE_EXCLUDED_SHARED_AFFINE_PAIR_Q3_REFERENCE_RETENTION_CERTIFIED",
+  "scientific_base": "91c95b2c659c08a180d0332e7efbee58dcfde533",
+  "knowledge_ids": 114,
+  "new_ids": [
+    "ACS-K30",
+    "ACS-K31"
+  ],
+  "inherited_ids": 112,
+  "inherited_lineage_blob": "00669985ccdec1e48b2e70141ceaff47e23c7645",
+  "execution": {
+    "route": "CONNECTOR_ANALYSIS_EXACT_SOURCE_ALGEBRA",
+    "remote_scientific_job": false,
+    "user_powershell": false,
+    "source_pins_verified": true
+  },
+  "source_receipt_pins": [
+    {
+      "path": "TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_JOINT_SECANT_V02.js",
+      "git_blob": "4848e300b5bfb3efc67f826f1e9c5f3b93454cf7",
+      "sha256": "eb27a9fea1cd81f10bf17c76cebd168db9e2b409b9700a887171189bd440e6d9",
+      "bytes": 8181
+    },
+    {
+      "path": "diagnostics/TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_JOINT_SECANT_V02/terminal.json",
+      "git_blob": "5a98239f8d1292a1cffa0d12dad70a0945ff8b7f",
+      "sha256": "3a67777aa323452d942eaa9e50b6fefd8070a4214d039e7b2e6c386165c3cc61",
+      "bytes": 117628
+    },
+    {
+      "path": "diagnostics/TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_JOINT_SECANT_V02/arithmetic_self_qa_v01.json",
+      "git_blob": "88f0a2bd939e39d9fbf0dd81dc73845f53398e63",
+      "sha256": "380310631bbd047b9e829bf2a4e6e6ed4d87d5f6cd25350e02bd359bd5b7c124",
+      "bytes": 2112
+    }
+  ],
+  "results": {
+    "S227_CP204": {
+      "U_R": "199/10000",
+      "U_H": "201/10000",
+      "verdict": "FAIL_SCOPED",
+      "excluded": true,
+      "strict_pair_contradictions": 2,
+      "active_units": [
+        0,
+        1,
+        3,
+        4,
+        9,
+        15,
+        17,
+        20,
+        23,
+        26,
+        28,
+        30,
+        31
+      ],
+      "inactive_units": 19,
+      "unfixed_units": 0,
+      "pairs": [
+        {
+          "target": "T0_00",
+          "protected": "B41850",
+          "prior_upper": 0.10830994318607466,
+          "new_upper": 0.09200898726496737,
+          "strict_required": 0.097603278854951,
+          "exclusion_gap": 0.0055942915899836266
+        },
+        {
+          "target": "T0_00",
+          "protected": "B39044",
+          "prior_upper": 0.10872213579579683,
+          "new_upper": 0.09180954228102021,
+          "strict_required": 0.09713240615233486,
+          "exclusion_gap": 0.005322863871314659
+        }
+      ],
+      "residual_references": [
+        {
+          "key": "R589",
+          "upper": -0.08327693051579821,
+          "required": -0.0499900001
+        },
+        {
+          "key": "R701",
+          "upper": -0.07454232618327862,
+          "required": -0.0499900001
+        }
+      ],
+      "q3_reference_retention": 192,
+      "q3_reference_total": 192,
+      "full_K12_domain": "NOT_ADJUDICATED"
+    },
+    "S227_original": {
+      "status": "INHERITED_NOT_REOPENED",
+      "verdict": "UNRESOLVED"
+    },
+    "S349_CP204": {
+      "status": "INHERITED_NOT_REOPENED",
+      "verdict": "UNRESOLVED"
+    }
+  },
+  "retention_certificates_inherited": 23,
+  "certified_reference_identities_inherited": 12,
+  "new_rectangle_exclusions": 1,
+  "remaining_rectangles_unresolved": 2,
+  "new_pair_contradictions": 2,
+  "new_residual_reference_certificates": 2,
+  "projection_vertices": 160,
+  "preactivation_unit_point_rows": 160,
+  "stable_pair_feature_corners": 8,
+  "common_head_unit_corner_supports": 104,
+  "residual_unit_supports": 64,
+  "actual_joint_acquisition": "UNRESOLVED_OTHER_RECTANGLES",
+  "full_K12_retention": "NOT_ADJUDICATED",
+  "architecture_capacity": "UNRESOLVED",
+  "LP": 0,
+  "model_calls": 0,
+  "updates": 0,
+  "candidates": 0,
+  "prior_scientific_replays": 0,
+  "actual_cap_changed": false,
+  "architecture_changed": false,
+  "lineage_append_only": true,
+  "next": "TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION"
+}

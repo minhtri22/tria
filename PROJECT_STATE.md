@@ -1,5 +1,8 @@
 # TRIA — trạng thái CP194 (2026-12-14)
 
+> **CP214:** S227 CP204 rectangle EXCLUDED by two independent stable-affine pair contradictions (T0_00/B41850, T0_00/B39044); 13 common active and 19 inactive units; joint upper .09200899/.09180954 < strict required .09760328/.09713241. R589/R701 uniform, all 192 q3 reference points robust. Two rectangles unresolved, 114 IDs. No solver/model calls/updates/replays/cap/B306 changes. [Report](TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_JOINT_SECANT_V02_SCIENTIFIC_LINEAGE_VI.md) · [CP214](checkpoints/CP214.json).
+
+
 > **CP213:** bias-only excluded, T0_00 nonrouting head term necessary ≥.02539115/.03183362; 32 absolute and 36 relative tests, all 36 tightened. Closest CP204 T0_00/B41850 required >.09760328 vs upper .10830994. Zero new rectangle exclusions, S349 unchanged, 112 IDs. No LP/model calls/updates/replays/cap/B306 changes. [Report](TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_ABSOLUTE_MARGIN_V03_SCIENTIFIC_LINEAGE_VI.md) · [CP213](checkpoints/CP213.json).
 
 

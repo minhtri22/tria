@@ -1,0 +1,82 @@
+{
+  "status": "AUTHOR_SELF_QA_PASS_SCOPED",
+  "parent": 213,
+  "operation": "TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION",
+  "source_sha256": "eb27a9fea1cd81f10bf17c76cebd168db9e2b409b9700a887171189bd440e6d9",
+  "terminal_sha256": "3a67777aa323452d942eaa9e50b6fefd8070a4214d039e7b2e6c386165c3cc61",
+  "checks": {
+    "exp_taylor_exact": 1,
+    "projection_vertices": 160,
+    "preactivation_unit_point_rows": 160,
+    "stable_pair_feature_corners": 8,
+    "common_head_unit_corner_supports": 104,
+    "residual_unit_supports": 64
+  },
+  "pairs": [
+    {
+      "a": "T0_00",
+      "b": "B41850",
+      "prior": 0.10830994318607466,
+      "new_upper": 0.09200898726496737,
+      "required": 0.097603278854951,
+      "exclusion_slack": 0.0055942915899836266,
+      "excluded": true,
+      "active_units": [
+        0,
+        1,
+        3,
+        4,
+        9,
+        15,
+        17,
+        20,
+        23,
+        26,
+        28,
+        30,
+        31
+      ]
+    },
+    {
+      "a": "T0_00",
+      "b": "B39044",
+      "prior": 0.10872213579579683,
+      "new_upper": 0.09180954228102021,
+      "required": 0.09713240615233486,
+      "exclusion_slack": 0.005322863871314659,
+      "excluded": true,
+      "active_units": [
+        0,
+        1,
+        3,
+        4,
+        9,
+        15,
+        17,
+        20,
+        23,
+        26,
+        28,
+        30,
+        31
+      ]
+    }
+  ],
+  "residual": [
+    {
+      "key": "R589",
+      "upper": -0.08327693051579821,
+      "required": -0.0499900001,
+      "slack": 0.033286930415798215,
+      "uniform": true
+    },
+    {
+      "key": "R701",
+      "upper": -0.07454232618327862,
+      "required": -0.0499900001,
+      "slack": 0.024552326083278612,
+      "uniform": true
+    }
+  ],
+  "limits": "New source arithmetic reconstructed from pinned anchor, CP210 probability enclosures and CP208 input records; exact rational Taylor remainder cross-check. CP210 inherited anchor softmax enclosure not regenerated; no prior scientific replay, no candidate/model forward. Proof of exclusion in CP204 displacement rectangle only."
+}
