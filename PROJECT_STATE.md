@@ -1,5 +1,8 @@
 # TRIA — trạng thái CP194 (2026-12-14)
 
+> **CP213:** bias-only excluded, T0_00 nonrouting head term necessary ≥.02539115/.03183362; 32 absolute and 36 relative tests, all 36 tightened. Closest CP204 T0_00/B41850 required >.09760328 vs upper .10830994. Zero new rectangle exclusions, S349 unchanged, 112 IDs. No LP/model calls/updates/replays/cap/B306 changes. [Report](TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_ABSOLUTE_MARGIN_V03_SCIENTIFIC_LINEAGE_VI.md) · [CP213](checkpoints/CP213.json).
+
+
 > **CP212:** S227 critical coexistence: all 23 inherited positive necessity rows and all 12 selected references in both rectangles have uniform full retention. 96 new sign rows fix unit 11 inactive and 13,16,29 active at all selected references; favorable Jensen lower positive on 3/5 and 2/5 circuits, all five positive at anchor. All five anchor contrasts pass but three absolute targets fail. Q3 robust 190/192 and 188/192. Three rectangles unresolved, S349 unchanged, 110 IDs. No LP/model calls/updates/replays/cap/B306 changes. [Report](TRIA_K3_ACS_HEAD_DISPLACEMENT_RETENTION_NECESSARY_CONDITION_ADJUDICATION_CRITICAL_COEXISTENCE_V01_SCIENTIFIC_LINEAGE_VI.md) · [CP212](checkpoints/CP212.json).
 
 
